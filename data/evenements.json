@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04",
+ "maj": "2026-12-05",
  "version": 2,
  "groupes": [
   {
@@ -200,8 +200,80 @@
    ]
   },
   {
+   "sujet": "Rachat d'ADT par Apollo et Thrive Holdings",
+   "ids": [
+    "26bc737be5c29b73",
+    "1b908e5f3e81b12a",
+    "8925b06a5c707e36",
+    "8697030bf4f66dce"
+   ]
+  },
+  {
+   "sujet": "Caméras dans les lycées d'Île-de-France après tirs de mortiers",
+   "ids": [
+    "4242e7055222482c",
+    "569197260ddf3236"
+   ]
+  },
+  {
+   "sujet": "Sécurité de stade par G4S et vidéo IA",
+   "ids": [
+    "afd30897e3723e46",
+    "4428be6742db56c4"
+   ]
+  },
+  {
+   "sujet": "Série YouTube Les Chroniques de la Sécurité de Verisure",
+   "ids": [
+    "4d9ab44a91443e1d",
+    "4e59d88575c076cf"
+   ]
+  },
+  {
+   "sujet": "Fin anticipée du délai antitrust FTC pour le rachat d'ADT",
+   "ids": [
+    "13f316a58a631567",
+    "0b40bd28b150213c",
+    "3814a02de59f0b55",
+    "1a96b094e115feca"
+   ]
+  },
+  {
+   "sujet": "Vote des actionnaires sur le rachat d'ADT",
+   "ids": [
+    "09e53558878780b9",
+    "754442fcf5b04188",
+    "b832af5744fa18e8"
+   ]
+  },
+  {
+   "sujet": "Note Fitch BB pour ADT",
+   "ids": [
+    "9cb366667cf7a42c",
+    "a6872804a198d6c8"
+   ]
+  },
+  {
+   "sujet": "Sollicitation de consentement d'Abode Parent sur les obligations ADT",
+   "ids": [
+    "9209463a7c80f0b5",
+    "fbd3674bada9be8c",
+    "8d81e8c348ffd8ec",
+    "327ed95723430601",
+    "157911d291d56b83"
+   ]
+  },
+  {
+   "sujet": "Licence type 1A en Australie pour ADT Security et IMG",
+   "ids": [
+    "6e47a07155c5b53b",
+    "4492c59a8e42e443"
+   ]
+  },
+  {
    "sujet": "Partenariat Alarm.com et CHeKT pour la vidéosurveillance à distance",
    "ids": [
+    "0c6f28e8395ca8ae",
     "1406d93edb96098c",
     "2ca36fa7a9760e0c",
     "08b6215266f62fcf"
@@ -215,10 +287,20 @@
    ]
   },
   {
+   "sujet": "Limerick : avenir du service de vidéosurveillance de Moyross",
+   "ids": [
+    "64463f370afc09a8",
+    "cd1e06a769cfdb66",
+    "58ce16065b71e4bc",
+    "3cc691d7b6c65f7c"
+   ]
+  },
+  {
    "sujet": "Sanction de Sicuritalia pour géolocalisation des agents",
    "ids": [
     "3a615018c94eed6c",
-    "d589a2c50b515622"
+    "d589a2c50b515622",
+    "a076919722305b2d"
    ]
   },
   {
@@ -226,20 +308,20 @@
    "ids": [
     "1873ac4d574a1cd0",
     "1cc695ead6a080d6",
+    "fa648798b0050816",
     "ffa2f304c7e7b75c",
     "9220cadbbde8d4ef",
     "d6cf1b849c6f1f50",
     "cb885534d4f215b3",
-    "2ee3fb1ab7bae867",
-    "c4b243c1e655d8df",
     "d6987bc864774605",
     "2fc56835b4c0498a",
     "773a8f04f092bfa3",
     "906ef32592b05500",
     "d32b0eabf516b874",
     "d29f994c288f52d8",
+    "c4b243c1e655d8df",
     "fbe4bd074601f9a0",
-    "d50493249335beca"
+    "2ee3fb1ab7bae867"
    ]
   },
   {
@@ -250,33 +332,27 @@
    ]
   },
   {
-   "sujet": "Référendum sur la vidéoprotection à Quimperlé",
+   "sujet": "Interdiction du paiement des rançongiciels par le secteur public britannique",
    "ids": [
-    "591405be04aec536",
-    "8362bc30be2abe33",
-    "4bcf03ce271e8476",
-    "fc62bee80999f7d3",
-    "12227c1206648651",
-    "d6641c5ec8cda695",
-    "c5dd7c584a271fc2",
-    "c530aecac4dccd68",
-    "c9e9b6497d12c9ae",
-    "803e2cc5db9e4fb4"
+    "7162a96d8a92f96a",
+    "2d0ec44ace156574",
+    "5ad14b8858b04360",
+    "4ecf02a3eb8bd370"
    ]
   },
   {
-   "sujet": "Grève des agents de vidéoprotection à Nantes",
+   "sujet": "Contrôles de la SIA au Royaume-Uni : 50 infractions présumées",
    "ids": [
-    "1afc4699de658e71",
-    "0fe8e2e177dd9783"
+    "a2f1790e76feb296",
+    "9282e38c706ae1ea"
    ]
   },
   {
-   "sujet": "Réduction d'effectifs et de coûts chez Knightscope",
+   "sujet": "Réseau de 87 caméras départementales de l'Eure relié à la gendarmerie",
    "ids": [
-    "441793b2a74e1ae0",
-    "ed05d84337e0e499",
-    "61c1e083fbdbfbd1"
+    "702a3ed8e7d3b19f",
+    "6015c694904b7504",
+    "2bdd910870e1dca5"
    ]
   },
   {
@@ -286,40 +362,6 @@
     "7fd4355083f44cd3",
     "fc720144e152f50a",
     "fdb254200f023b61"
-   ]
-  },
-  {
-   "sujet": "Vote des actionnaires sur le rachat d'ADT",
-   "ids": [
-    "754442fcf5b04188",
-    "b832af5744fa18e8",
-    "09e53558878780b9"
-   ]
-  },
-  {
-   "sujet": "Note Fitch BB pour ADT",
-   "ids": [
-    "9cb366667cf7a42c",
-    "a6872804a198d6c8"
-   ]
-  },
-  {
-   "sujet": "Sollicitation de consentement d'Abode Parent sur les obligations ADT",
-   "ids": [
-    "fbd3674bada9be8c",
-    "8d81e8c348ffd8ec",
-    "327ed95723430601",
-    "157911d291d56b83",
-    "9209463a7c80f0b5"
-   ]
-  },
-  {
-   "sujet": "Rachat d'ADT par Apollo et Thrive Holdings",
-   "ids": [
-    "26bc737be5c29b73",
-    "1b908e5f3e81b12a",
-    "8925b06a5c707e36",
-    "8697030bf4f66dce"
    ]
   },
   {
@@ -337,25 +379,33 @@
    ]
   },
   {
+   "sujet": "Référendum sur la vidéoprotection à Quimperlé",
+   "ids": [
+    "d6641c5ec8cda695",
+    "803e2cc5db9e4fb4",
+    "591405be04aec536",
+    "8362bc30be2abe33",
+    "4bcf03ce271e8476",
+    "fc62bee80999f7d3",
+    "12227c1206648651",
+    "c530aecac4dccd68",
+    "c9e9b6497d12c9ae",
+    "c5dd7c584a271fc2"
+   ]
+  },
+  {
+   "sujet": "Réduction d'effectifs et de coûts chez Knightscope",
+   "ids": [
+    "441793b2a74e1ae0",
+    "ed05d84337e0e499",
+    "61c1e083fbdbfbd1"
+   ]
+  },
+  {
    "sujet": "Accord Securitas et syndicat polonais OPZZ KP",
    "ids": [
     "2ec77d9bce721527",
     "b03bff494ec9824c"
-   ]
-  },
-  {
-   "sujet": "Station de supervision XpertEye d'AMA",
-   "ids": [
-    "82f9f7038c5a7b20",
-    "0f389bdad1780c9e",
-    "318b5884319a73ce"
-   ]
-  },
-  {
-   "sujet": "Acquisition d'Atlantic Security Systems par Pye-Barker",
-   "ids": [
-    "e0f344732588ebf5",
-    "da08347ec3acac42"
    ]
   },
   {
@@ -366,72 +416,33 @@
    ]
   },
   {
-   "sujet": "Piratage du cloud Cloud One de l'US Air Force",
+   "sujet": "Acquisition d'Atlantic Security Systems par Pye-Barker",
    "ids": [
-    "eb61a81b570f7d07",
-    "6cadfb2b3f6021cf"
+    "e0f344732588ebf5",
+    "da08347ec3acac42"
    ]
   },
   {
-   "sujet": "Huntress Managed ESPM",
+   "sujet": "Station de supervision XpertEye d'AMA",
    "ids": [
-    "a128e61c3bec120b",
-    "aba87e844764ab2d"
+    "318b5884319a73ce",
+    "82f9f7038c5a7b20",
+    "0f389bdad1780c9e"
    ]
   },
   {
-   "sujet": "Lumières déclenchées par IA chez Cloudastructure",
+   "sujet": "Violences alléguées d'agents de sécurité privée contre des étudiants à Grenoble",
    "ids": [
-    "a5b57f40f716dc6f",
-    "1a575fec0676ba87",
-    "69f112a064d12749"
+    "1b75b77740194f46",
+    "1ef0d606849113ae",
+    "73f89052639e2b1e"
    ]
   },
   {
-   "sujet": "Fuite de données chez Septeo",
+   "sujet": "Grève des agents de vidéoprotection à Nantes",
    "ids": [
-    "59fbcf869910f7a2",
-    "0999ff45b11316d9"
-   ]
-  },
-  {
-   "sujet": "Grève à Industeel au Creusot",
-   "ids": [
-    "4094d5fdeb04abba",
-    "59185e01704aa236"
-   ]
-  },
-  {
-   "sujet": "Pilote irlandais de surveillance électronique par bracelet",
-   "ids": [
-    "7f9f6c5db2925819",
-    "590eb6f329f9b48f",
-    "55c0a513ed1e1363",
-    "e54806befbe8a2bc",
-    "93bd0dd4e314207e",
-    "afd34f2a9d6a1c1a",
-    "17f2c4f3e270f530"
-   ]
-  },
-  {
-   "sujet": "Limerick : avenir du service de vidéosurveillance de Moyross",
-   "ids": [
-    "64463f370afc09a8",
-    "cd1e06a769cfdb66"
-   ]
-  },
-  {
-   "sujet": "Mobilisation des agents de sécurité privée du 1er décembre",
-   "ids": [
-    "6046c5bc7023eb9c",
-    "721db7e8582842ae"
-   ]
-  },
-  {
-   "sujet": "Vingt-deux mesures de sûreté pour les transports d'Île-de-France",
-   "ids": [
-    "56ccf9ba7fb5b0ce",
-    "d94206a359205081"
+    "1afc4699de658e71",
+    "0fe8e2e177dd9783"
    ]
   },
   {
@@ -453,20 +464,24 @@
    ]
   },
   {
-   "sujet": "Caméras dans les lycées d'Île-de-France après tirs de mortiers",
+   "sujet": "Vingt-deux mesures de sûreté pour les transports d'Île-de-France",
    "ids": [
-    "4242e7055222482c",
-    "569197260ddf3236"
+    "d94206a359205081",
+    "56ccf9ba7fb5b0ce"
    ]
   },
   {
-   "sujet": "Protocole de sécurité des JO d'hiver 2030",
+   "sujet": "Vidéoprotection à Baud",
    "ids": [
-    "0e3721e5c1f4ce4b",
-    "c6893afefc451780",
-    "018e5e8e0a0309dd",
-    "5356041b167d6053",
-    "04ae1b842d95495a"
+    "fcbdc915cdafdb2e",
+    "856e38fae477328e"
+   ]
+  },
+  {
+   "sujet": "Fête des Lumières à Lyon : dispositif de sécurité et agents privés",
+   "ids": [
+    "04ab2cb1d6d01282",
+    "c9ac4a608db00ba8"
    ]
   },
   {
@@ -477,20 +492,23 @@
    ]
   },
   {
-   "sujet": "Licence type 1A en Australie pour ADT Security et IMG",
+   "sujet": "Lumières déclenchées par IA chez Cloudastructure",
    "ids": [
-    "6e47a07155c5b53b",
-    "4492c59a8e42e443"
+    "a5b57f40f716dc6f",
+    "1a575fec0676ba87",
+    "69f112a064d12749"
    ]
   },
   {
-   "sujet": "Caméras de vidéoprotection aux urgences des HUG (Genève)",
+   "sujet": "Pilote irlandais de surveillance électronique par bracelet",
    "ids": [
-    "eacfb3e6ed595ad4",
-    "35c06bdb607b6447",
-    "1dc626c67c670791",
-    "64252f7aebb18db8",
-    "0b0cafb959498748"
+    "7f9f6c5db2925819",
+    "590eb6f329f9b48f",
+    "55c0a513ed1e1363",
+    "e54806befbe8a2bc",
+    "93bd0dd4e314207e",
+    "afd34f2a9d6a1c1a",
+    "17f2c4f3e270f530"
    ]
   },
   {
@@ -501,6 +519,20 @@
    ]
   },
   {
+   "sujet": "Mobilisation des agents de sécurité privée du 1er décembre",
+   "ids": [
+    "6046c5bc7023eb9c",
+    "721db7e8582842ae"
+   ]
+  },
+  {
+   "sujet": "Grève à Industeel au Creusot",
+   "ids": [
+    "4094d5fdeb04abba",
+    "59185e01704aa236"
+   ]
+  },
+  {
    "sujet": "Suisse : tasers et vidéosurveillance dans la police des transports",
    "ids": [
     "ee3d083cb4a28d54",
@@ -508,24 +540,25 @@
    ]
   },
   {
-   "sujet": "Extension du parc de vidéoprotection de Mende",
+   "sujet": "Protocole de sécurité des JO d'hiver 2030",
    "ids": [
-    "e47b5944102c9419",
-    "b813a7634742668d"
+    "0e3721e5c1f4ce4b",
+    "c6893afefc451780",
+    "018e5e8e0a0309dd"
    ]
   },
   {
-   "sujet": "ONCF et schéma directeur de vidéosurveillance avec Ingenios",
+   "sujet": "Piratage du cloud Cloud One de l'US Air Force",
    "ids": [
-    "fa07e51348d73843",
-    "88df5862d2bf14c0"
+    "6cadfb2b3f6021cf",
+    "eb61a81b570f7d07"
    ]
   },
   {
-   "sujet": "Sécurité de stade par G4S et vidéo IA",
+   "sujet": "Fuite de données chez Septeo",
    "ids": [
-    "afd30897e3723e46",
-    "4428be6742db56c4"
+    "59fbcf869910f7a2",
+    "0999ff45b11316d9"
    ]
   },
   {
@@ -536,6 +569,13 @@
    ]
   },
   {
+   "sujet": "Pont-l'Abbé : vidéoprotection et accès de la gendarmerie",
+   "ids": [
+    "12e3526b0c5f709a",
+    "9f5988da8f6018f1"
+   ]
+  },
+  {
    "sujet": "Innovation Days de Prosegur",
    "ids": [
     "78e1f7026e1e3dbc",
@@ -543,17 +583,20 @@
    ]
   },
   {
-   "sujet": "Série YouTube Les Chroniques de la Sécurité de Verisure",
+   "sujet": "ONCF et schéma directeur de vidéosurveillance avec Ingenios",
    "ids": [
-    "4d9ab44a91443e1d",
-    "4e59d88575c076cf"
+    "fa07e51348d73843",
+    "88df5862d2bf14c0"
    ]
   },
   {
-   "sujet": "Fête des Lumières à Lyon : dispositif de sécurité et agents privés",
+   "sujet": "Caméras de vidéoprotection aux urgences des HUG (Genève)",
    "ids": [
-    "c9ac4a608db00ba8",
-    "04ab2cb1d6d01282"
+    "eacfb3e6ed595ad4",
+    "35c06bdb607b6447",
+    "1dc626c67c670791",
+    "64252f7aebb18db8",
+    "0b0cafb959498748"
    ]
   }
  ]
