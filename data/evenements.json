@@ -230,12 +230,56 @@
    ]
   },
   {
+   "sujet": "Cyberattaque des systèmes de froid des supermarchés, attribution à l'Iran",
+   "ids": [
+    "fa648798b0050816",
+    "1873ac4d574a1cd0",
+    "1cc695ead6a080d6",
+    "ffa2f304c7e7b75c",
+    "9220cadbbde8d4ef",
+    "d6cf1b849c6f1f50",
+    "cb885534d4f215b3",
+    "2ee3fb1ab7bae867",
+    "fbe4bd074601f9a0",
+    "d6987bc864774605",
+    "2fc56835b4c0498a",
+    "906ef32592b05500",
+    "d32b0eabf516b874",
+    "c4b243c1e655d8df",
+    "773a8f04f092bfa3",
+    "d29f994c288f52d8"
+   ]
+  },
+  {
+   "sujet": "Piratage de chambres froides d'une usine slovène",
+   "ids": [
+    "470e2aad3c281259",
+    "eb435b1522b9c222"
+   ]
+  },
+  {
    "sujet": "Fin anticipée du délai antitrust FTC pour le rachat d'ADT",
    "ids": [
     "13f316a58a631567",
     "0b40bd28b150213c",
     "3814a02de59f0b55",
     "1a96b094e115feca"
+   ]
+  },
+  {
+   "sujet": "Contrôles de la SIA au Royaume-Uni : 50 infractions présumées",
+   "ids": [
+    "a2f1790e76feb296",
+    "9282e38c706ae1ea"
+   ]
+  },
+  {
+   "sujet": "Partenariat Alarm.com et CHeKT pour la vidéosurveillance à distance",
+   "ids": [
+    "0c6f28e8395ca8ae",
+    "1406d93edb96098c",
+    "2ca36fa7a9760e0c",
+    "08b6215266f62fcf"
    ]
   },
   {
@@ -271,64 +315,42 @@
    ]
   },
   {
-   "sujet": "Partenariat Alarm.com et CHeKT pour la vidéosurveillance à distance",
-   "ids": [
-    "0c6f28e8395ca8ae",
-    "1406d93edb96098c",
-    "2ca36fa7a9760e0c",
-    "08b6215266f62fcf"
-   ]
-  },
-  {
-   "sujet": "Intégration TotalMedia et CHeKT",
-   "ids": [
-    "be96d1073fef9063",
-    "5b1da32f6e765f10"
-   ]
-  },
-  {
    "sujet": "Limerick : avenir du service de vidéosurveillance de Moyross",
    "ids": [
-    "64463f370afc09a8",
-    "cd1e06a769cfdb66",
     "58ce16065b71e4bc",
-    "3cc691d7b6c65f7c"
+    "3cc691d7b6c65f7c",
+    "64463f370afc09a8",
+    "cd1e06a769cfdb66"
    ]
   },
   {
    "sujet": "Sanction de Sicuritalia pour géolocalisation des agents",
    "ids": [
+    "a076919722305b2d",
     "3a615018c94eed6c",
-    "d589a2c50b515622",
-    "a076919722305b2d"
+    "d589a2c50b515622"
    ]
   },
   {
-   "sujet": "Cyberattaque des systèmes de froid des supermarchés, attribution à l'Iran",
+   "sujet": "Réseau de 87 caméras départementales de l'Eure relié à la gendarmerie",
    "ids": [
-    "1873ac4d574a1cd0",
-    "1cc695ead6a080d6",
-    "fa648798b0050816",
-    "ffa2f304c7e7b75c",
-    "9220cadbbde8d4ef",
-    "d6cf1b849c6f1f50",
-    "cb885534d4f215b3",
-    "d6987bc864774605",
-    "2fc56835b4c0498a",
-    "773a8f04f092bfa3",
-    "906ef32592b05500",
-    "d32b0eabf516b874",
-    "d29f994c288f52d8",
-    "c4b243c1e655d8df",
-    "fbe4bd074601f9a0",
-    "2ee3fb1ab7bae867"
+    "702a3ed8e7d3b19f",
+    "2bdd910870e1dca5",
+    "6015c694904b7504"
    ]
   },
   {
-   "sujet": "Piratage de chambres froides d'une usine slovène",
+   "sujet": "Vidéoprotection à Baud",
    "ids": [
-    "470e2aad3c281259",
-    "eb435b1522b9c222"
+    "fcbdc915cdafdb2e",
+    "856e38fae477328e"
+   ]
+  },
+  {
+   "sujet": "Pont-l'Abbé : vidéoprotection et accès de la gendarmerie",
+   "ids": [
+    "12e3526b0c5f709a",
+    "9f5988da8f6018f1"
    ]
   },
   {
@@ -341,18 +363,33 @@
    ]
   },
   {
-   "sujet": "Contrôles de la SIA au Royaume-Uni : 50 infractions présumées",
+   "sujet": "Intégration TotalMedia et CHeKT",
    "ids": [
-    "a2f1790e76feb296",
-    "9282e38c706ae1ea"
+    "be96d1073fef9063",
+    "5b1da32f6e765f10"
    ]
   },
   {
-   "sujet": "Réseau de 87 caméras départementales de l'Eure relié à la gendarmerie",
+   "sujet": "Violences alléguées d'agents de sécurité privée contre des étudiants à Grenoble",
    "ids": [
-    "702a3ed8e7d3b19f",
-    "6015c694904b7504",
-    "2bdd910870e1dca5"
+    "73f89052639e2b1e",
+    "1b75b77740194f46",
+    "1ef0d606849113ae"
+   ]
+  },
+  {
+   "sujet": "Station de supervision XpertEye d'AMA",
+   "ids": [
+    "318b5884319a73ce",
+    "82f9f7038c5a7b20",
+    "0f389bdad1780c9e"
+   ]
+  },
+  {
+   "sujet": "Acquisition d'Atlantic Security Systems par Pye-Barker",
+   "ids": [
+    "e0f344732588ebf5",
+    "da08347ec3acac42"
    ]
   },
   {
@@ -362,6 +399,14 @@
     "7fd4355083f44cd3",
     "fc720144e152f50a",
     "fdb254200f023b61"
+   ]
+  },
+  {
+   "sujet": "Réduction d'effectifs et de coûts chez Knightscope",
+   "ids": [
+    "441793b2a74e1ae0",
+    "ed05d84337e0e499",
+    "61c1e083fbdbfbd1"
    ]
   },
   {
@@ -379,29 +424,6 @@
    ]
   },
   {
-   "sujet": "Référendum sur la vidéoprotection à Quimperlé",
-   "ids": [
-    "d6641c5ec8cda695",
-    "803e2cc5db9e4fb4",
-    "591405be04aec536",
-    "8362bc30be2abe33",
-    "4bcf03ce271e8476",
-    "fc62bee80999f7d3",
-    "12227c1206648651",
-    "c530aecac4dccd68",
-    "c9e9b6497d12c9ae",
-    "c5dd7c584a271fc2"
-   ]
-  },
-  {
-   "sujet": "Réduction d'effectifs et de coûts chez Knightscope",
-   "ids": [
-    "441793b2a74e1ae0",
-    "ed05d84337e0e499",
-    "61c1e083fbdbfbd1"
-   ]
-  },
-  {
    "sujet": "Accord Securitas et syndicat polonais OPZZ KP",
    "ids": [
     "2ec77d9bce721527",
@@ -409,33 +431,18 @@
    ]
   },
   {
-   "sujet": "Cyberattaque contre Eurexpo Lyon",
+   "sujet": "Référendum sur la vidéoprotection à Quimperlé",
    "ids": [
-    "e1eabbc79e1b0ca9",
-    "ba01466c1765adc9"
-   ]
-  },
-  {
-   "sujet": "Acquisition d'Atlantic Security Systems par Pye-Barker",
-   "ids": [
-    "e0f344732588ebf5",
-    "da08347ec3acac42"
-   ]
-  },
-  {
-   "sujet": "Station de supervision XpertEye d'AMA",
-   "ids": [
-    "318b5884319a73ce",
-    "82f9f7038c5a7b20",
-    "0f389bdad1780c9e"
-   ]
-  },
-  {
-   "sujet": "Violences alléguées d'agents de sécurité privée contre des étudiants à Grenoble",
-   "ids": [
-    "1b75b77740194f46",
-    "1ef0d606849113ae",
-    "73f89052639e2b1e"
+    "c530aecac4dccd68",
+    "c9e9b6497d12c9ae",
+    "803e2cc5db9e4fb4",
+    "d6641c5ec8cda695",
+    "c5dd7c584a271fc2",
+    "591405be04aec536",
+    "8362bc30be2abe33",
+    "4bcf03ce271e8476",
+    "fc62bee80999f7d3",
+    "12227c1206648651"
    ]
   },
   {
@@ -446,38 +453,6 @@
    ]
   },
   {
-   "sujet": "Expérimentation de la reconnaissance faciale dans les transports franciliens",
-   "ids": [
-    "5b8e25f360500ed7",
-    "bfab8d3c43f20fb1",
-    "f4a8a1b241b6c8cc"
-   ]
-  },
-  {
-   "sujet": "Annulation du bouclier sécurité de la région Île-de-France",
-   "ids": [
-    "2f1123e5a6cad118",
-    "99e05d7017340bf1",
-    "65658998c25ad8fd",
-    "276f924570aa3226",
-    "b1384066bd67fa2c"
-   ]
-  },
-  {
-   "sujet": "Vingt-deux mesures de sûreté pour les transports d'Île-de-France",
-   "ids": [
-    "d94206a359205081",
-    "56ccf9ba7fb5b0ce"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection à Baud",
-   "ids": [
-    "fcbdc915cdafdb2e",
-    "856e38fae477328e"
-   ]
-  },
-  {
    "sujet": "Fête des Lumières à Lyon : dispositif de sécurité et agents privés",
    "ids": [
     "04ab2cb1d6d01282",
@@ -485,18 +460,10 @@
    ]
   },
   {
-   "sujet": "Hanouka : renforcement de la sécurité par le ministre de l'Intérieur",
+   "sujet": "Projet de loi belge élargissant les missions des agents de gardiennage",
    "ids": [
-    "05113ffb9cc78731",
-    "cf2dcfd3407cb39e"
-   ]
-  },
-  {
-   "sujet": "Lumières déclenchées par IA chez Cloudastructure",
-   "ids": [
-    "a5b57f40f716dc6f",
-    "1a575fec0676ba87",
-    "69f112a064d12749"
+    "d9e0588272f96d7a",
+    "5a055d6541315c4d"
    ]
   },
   {
@@ -512,10 +479,57 @@
    ]
   },
   {
-   "sujet": "Projet de loi belge élargissant les missions des agents de gardiennage",
+   "sujet": "Lumières déclenchées par IA chez Cloudastructure",
    "ids": [
-    "d9e0588272f96d7a",
-    "5a055d6541315c4d"
+    "a5b57f40f716dc6f",
+    "1a575fec0676ba87",
+    "69f112a064d12749"
+   ]
+  },
+  {
+   "sujet": "Piratage du cloud Cloud One de l'US Air Force",
+   "ids": [
+    "eb61a81b570f7d07",
+    "6cadfb2b3f6021cf"
+   ]
+  },
+  {
+   "sujet": "Cyberattaque contre Eurexpo Lyon",
+   "ids": [
+    "e1eabbc79e1b0ca9",
+    "ba01466c1765adc9"
+   ]
+  },
+  {
+   "sujet": "Fuite de données chez Septeo",
+   "ids": [
+    "59fbcf869910f7a2",
+    "0999ff45b11316d9"
+   ]
+  },
+  {
+   "sujet": "Expérimentation de la reconnaissance faciale dans les transports franciliens",
+   "ids": [
+    "5b8e25f360500ed7",
+    "bfab8d3c43f20fb1",
+    "f4a8a1b241b6c8cc"
+   ]
+  },
+  {
+   "sujet": "Vingt-deux mesures de sûreté pour les transports d'Île-de-France",
+   "ids": [
+    "56ccf9ba7fb5b0ce",
+    "d94206a359205081"
+   ]
+  },
+  {
+   "sujet": "Annulation du bouclier sécurité de la région Île-de-France",
+   "ids": [
+    "99e05d7017340bf1",
+    "65658998c25ad8fd",
+    "276f924570aa3226",
+    "b1384066bd67fa2c",
+    "2f1123e5a6cad118"
    ]
   },
   {
@@ -548,45 +562,10 @@
    ]
   },
   {
-   "sujet": "Piratage du cloud Cloud One de l'US Air Force",
+   "sujet": "Hanouka : renforcement de la sécurité par le ministre de l'Intérieur",
    "ids": [
-    "6cadfb2b3f6021cf",
-    "eb61a81b570f7d07"
-   ]
-  },
-  {
-   "sujet": "Fuite de données chez Septeo",
-   "ids": [
-    "59fbcf869910f7a2",
-    "0999ff45b11316d9"
-   ]
-  },
-  {
-   "sujet": "Cyberattaque contre la Commission européenne par l'outil ARTEX",
-   "ids": [
-    "57c634e545d2ed37",
-    "f39f585a99e7e534"
-   ]
-  },
-  {
-   "sujet": "Pont-l'Abbé : vidéoprotection et accès de la gendarmerie",
-   "ids": [
-    "12e3526b0c5f709a",
-    "9f5988da8f6018f1"
-   ]
-  },
-  {
-   "sujet": "Innovation Days de Prosegur",
-   "ids": [
-    "78e1f7026e1e3dbc",
-    "8bae169fd4940eda"
-   ]
-  },
-  {
-   "sujet": "ONCF et schéma directeur de vidéosurveillance avec Ingenios",
-   "ids": [
-    "fa07e51348d73843",
-    "88df5862d2bf14c0"
+    "05113ffb9cc78731",
+    "cf2dcfd3407cb39e"
    ]
   },
   {
@@ -597,6 +576,27 @@
     "1dc626c67c670791",
     "64252f7aebb18db8",
     "0b0cafb959498748"
+   ]
+  },
+  {
+   "sujet": "Cyberattaque contre la Commission européenne par l'outil ARTEX",
+   "ids": [
+    "57c634e545d2ed37",
+    "f39f585a99e7e534"
+   ]
+  },
+  {
+   "sujet": "ONCF et schéma directeur de vidéosurveillance avec Ingenios",
+   "ids": [
+    "fa07e51348d73843",
+    "88df5862d2bf14c0"
+   ]
+  },
+  {
+   "sujet": "Innovation Days de Prosegur",
+   "ids": [
+    "78e1f7026e1e3dbc",
+    "8bae169fd4940eda"
    ]
   }
  ]
