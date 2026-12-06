@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05",
+ "maj": "2026-12-06",
  "version": 2,
  "groupes": [
   {
@@ -230,24 +230,57 @@
    ]
   },
   {
+   "sujet": "Licence type 1A en Australie pour ADT Security et IMG",
+   "ids": [
+    "6e47a07155c5b53b",
+    "4492c59a8e42e443"
+   ]
+  },
+  {
+   "sujet": "Hanouka : renforcement de la sécurité par le ministre de l'Intérieur",
+   "ids": [
+    "05113ffb9cc78731",
+    "cf2dcfd3407cb39e"
+   ]
+  },
+  {
+   "sujet": "Caméras de vidéoprotection aux urgences des HUG (Genève)",
+   "ids": [
+    "eacfb3e6ed595ad4",
+    "35c06bdb607b6447",
+    "1dc626c67c670791",
+    "64252f7aebb18db8",
+    "0b0cafb959498748"
+   ]
+  },
+  {
+   "sujet": "Cyberattaque contre la Commission européenne par l'outil ARTEX",
+   "ids": [
+    "57c634e545d2ed37",
+    "f39f585a99e7e534"
+   ]
+  },
+  {
    "sujet": "Cyberattaque des systèmes de froid des supermarchés, attribution à l'Iran",
    "ids": [
+    "7a72bb00895efd7e",
     "fa648798b0050816",
     "1873ac4d574a1cd0",
     "1cc695ead6a080d6",
-    "ffa2f304c7e7b75c",
     "9220cadbbde8d4ef",
     "d6cf1b849c6f1f50",
     "cb885534d4f215b3",
-    "2ee3fb1ab7bae867",
     "fbe4bd074601f9a0",
+    "2ee3fb1ab7bae867",
     "d6987bc864774605",
-    "2fc56835b4c0498a",
+    "773a8f04f092bfa3",
     "906ef32592b05500",
     "d32b0eabf516b874",
+    "2fc56835b4c0498a",
+    "d29f994c288f52d8",
     "c4b243c1e655d8df",
-    "773a8f04f092bfa3",
-    "d29f994c288f52d8"
+    "ffa2f304c7e7b75c",
+    "a2cb1b80d63ed32a"
    ]
   },
   {
@@ -255,6 +288,14 @@
    "ids": [
     "470e2aad3c281259",
     "eb435b1522b9c222"
+   ]
+  },
+  {
+   "sujet": "Cyberattaque contre les systèmes de l'État grec",
+   "ids": [
+    "84a07708f46b46f4",
+    "46300e8fd569e1ab",
+    "23a055b4bf1a8af8"
    ]
   },
   {
@@ -267,10 +308,28 @@
    ]
   },
   {
-   "sujet": "Contrôles de la SIA au Royaume-Uni : 50 infractions présumées",
+   "sujet": "Vote des actionnaires sur le rachat d'ADT",
    "ids": [
-    "a2f1790e76feb296",
-    "9282e38c706ae1ea"
+    "09e53558878780b9",
+    "754442fcf5b04188",
+    "b832af5744fa18e8"
+   ]
+  },
+  {
+   "sujet": "Sollicitation de consentement d'Abode Parent sur les obligations ADT",
+   "ids": [
+    "fbd3674bada9be8c",
+    "8d81e8c348ffd8ec",
+    "327ed95723430601",
+    "157911d291d56b83",
+    "9209463a7c80f0b5"
+   ]
+  },
+  {
+   "sujet": "Note Fitch BB pour ADT",
+   "ids": [
+    "9cb366667cf7a42c",
+    "a6872804a198d6c8"
    ]
   },
   {
@@ -283,35 +342,10 @@
    ]
   },
   {
-   "sujet": "Vote des actionnaires sur le rachat d'ADT",
+   "sujet": "Intégration TotalMedia et CHeKT",
    "ids": [
-    "09e53558878780b9",
-    "754442fcf5b04188",
-    "b832af5744fa18e8"
-   ]
-  },
-  {
-   "sujet": "Note Fitch BB pour ADT",
-   "ids": [
-    "9cb366667cf7a42c",
-    "a6872804a198d6c8"
-   ]
-  },
-  {
-   "sujet": "Sollicitation de consentement d'Abode Parent sur les obligations ADT",
-   "ids": [
-    "9209463a7c80f0b5",
-    "fbd3674bada9be8c",
-    "8d81e8c348ffd8ec",
-    "327ed95723430601",
-    "157911d291d56b83"
-   ]
-  },
-  {
-   "sujet": "Licence type 1A en Australie pour ADT Security et IMG",
-   "ids": [
-    "6e47a07155c5b53b",
-    "4492c59a8e42e443"
+    "be96d1073fef9063",
+    "5b1da32f6e765f10"
    ]
   },
   {
@@ -321,6 +355,13 @@
     "3cc691d7b6c65f7c",
     "64463f370afc09a8",
     "cd1e06a769cfdb66"
+   ]
+  },
+  {
+   "sujet": "Contrôles de la SIA au Royaume-Uni : 50 infractions présumées",
+   "ids": [
+    "a2f1790e76feb296",
+    "9282e38c706ae1ea"
    ]
   },
   {
@@ -347,26 +388,12 @@
    ]
   },
   {
-   "sujet": "Pont-l'Abbé : vidéoprotection et accès de la gendarmerie",
-   "ids": [
-    "12e3526b0c5f709a",
-    "9f5988da8f6018f1"
-   ]
-  },
-  {
    "sujet": "Interdiction du paiement des rançongiciels par le secteur public britannique",
    "ids": [
     "7162a96d8a92f96a",
     "2d0ec44ace156574",
     "5ad14b8858b04360",
     "4ecf02a3eb8bd370"
-   ]
-  },
-  {
-   "sujet": "Intégration TotalMedia et CHeKT",
-   "ids": [
-    "be96d1073fef9063",
-    "5b1da32f6e765f10"
    ]
   },
   {
@@ -378,6 +405,13 @@
    ]
   },
   {
+   "sujet": "Acquisition d'Atlantic Security Systems par Pye-Barker",
+   "ids": [
+    "e0f344732588ebf5",
+    "da08347ec3acac42"
+   ]
+  },
+  {
    "sujet": "Station de supervision XpertEye d'AMA",
    "ids": [
     "318b5884319a73ce",
@@ -386,10 +420,11 @@
    ]
   },
   {
-   "sujet": "Acquisition d'Atlantic Security Systems par Pye-Barker",
+   "sujet": "Réduction d'effectifs et de coûts chez Knightscope",
    "ids": [
-    "e0f344732588ebf5",
-    "da08347ec3acac42"
+    "441793b2a74e1ae0",
+    "ed05d84337e0e499",
+    "61c1e083fbdbfbd1"
    ]
   },
   {
@@ -402,47 +437,18 @@
    ]
   },
   {
-   "sujet": "Réduction d'effectifs et de coûts chez Knightscope",
-   "ids": [
-    "441793b2a74e1ae0",
-    "ed05d84337e0e499",
-    "61c1e083fbdbfbd1"
-   ]
-  },
-  {
-   "sujet": "Enquête Verisure sur le sentiment d'insécurité des entrepreneurs",
-   "ids": [
-    "a1ab71fe70080635",
-    "686c6aadb4c5edfd"
-   ]
-  },
-  {
-   "sujet": "Enquête Verisure sur les cambriolages en décembre",
-   "ids": [
-    "9acace9ec86042ae",
-    "d382bafecb7c4a7a"
-   ]
-  },
-  {
-   "sujet": "Accord Securitas et syndicat polonais OPZZ KP",
-   "ids": [
-    "2ec77d9bce721527",
-    "b03bff494ec9824c"
-   ]
-  },
-  {
    "sujet": "Référendum sur la vidéoprotection à Quimperlé",
    "ids": [
-    "c530aecac4dccd68",
-    "c9e9b6497d12c9ae",
     "803e2cc5db9e4fb4",
     "d6641c5ec8cda695",
-    "c5dd7c584a271fc2",
     "591405be04aec536",
     "8362bc30be2abe33",
     "4bcf03ce271e8476",
+    "c5dd7c584a271fc2",
     "fc62bee80999f7d3",
-    "12227c1206648651"
+    "12227c1206648651",
+    "c530aecac4dccd68",
+    "c9e9b6497d12c9ae"
    ]
   },
   {
@@ -453,37 +459,10 @@
    ]
   },
   {
-   "sujet": "Fête des Lumières à Lyon : dispositif de sécurité et agents privés",
+   "sujet": "Cyberattaque contre Eurexpo Lyon",
    "ids": [
-    "04ab2cb1d6d01282",
-    "c9ac4a608db00ba8"
-   ]
-  },
-  {
-   "sujet": "Projet de loi belge élargissant les missions des agents de gardiennage",
-   "ids": [
-    "d9e0588272f96d7a",
-    "5a055d6541315c4d"
-   ]
-  },
-  {
-   "sujet": "Pilote irlandais de surveillance électronique par bracelet",
-   "ids": [
-    "7f9f6c5db2925819",
-    "590eb6f329f9b48f",
-    "55c0a513ed1e1363",
-    "e54806befbe8a2bc",
-    "93bd0dd4e314207e",
-    "afd34f2a9d6a1c1a",
-    "17f2c4f3e270f530"
-   ]
-  },
-  {
-   "sujet": "Lumières déclenchées par IA chez Cloudastructure",
-   "ids": [
-    "a5b57f40f716dc6f",
-    "1a575fec0676ba87",
-    "69f112a064d12749"
+    "e1eabbc79e1b0ca9",
+    "ba01466c1765adc9"
    ]
   },
   {
@@ -491,13 +470,6 @@
    "ids": [
     "eb61a81b570f7d07",
     "6cadfb2b3f6021cf"
-   ]
-  },
-  {
-   "sujet": "Cyberattaque contre Eurexpo Lyon",
-   "ids": [
-    "e1eabbc79e1b0ca9",
-    "ba01466c1765adc9"
    ]
   },
   {
@@ -527,9 +499,26 @@
    "ids": [
     "99e05d7017340bf1",
     "65658998c25ad8fd",
-    "276f924570aa3226",
-    "b1384066bd67fa2c",
     "2f1123e5a6cad118"
+   ]
+  },
+  {
+   "sujet": "Pilote irlandais de surveillance électronique par bracelet",
+   "ids": [
+    "7f9f6c5db2925819",
+    "590eb6f329f9b48f",
+    "55c0a513ed1e1363",
+    "e54806befbe8a2bc",
+    "93bd0dd4e314207e",
+    "afd34f2a9d6a1c1a",
+    "17f2c4f3e270f530"
+   ]
+  },
+  {
+   "sujet": "Projet de loi belge élargissant les missions des agents de gardiennage",
+   "ids": [
+    "d9e0588272f96d7a",
+    "5a055d6541315c4d"
    ]
   },
   {
@@ -547,6 +536,27 @@
    ]
   },
   {
+   "sujet": "Enquête Verisure sur le sentiment d'insécurité des entrepreneurs",
+   "ids": [
+    "a1ab71fe70080635",
+    "686c6aadb4c5edfd"
+   ]
+  },
+  {
+   "sujet": "Enquête Verisure sur les cambriolages en décembre",
+   "ids": [
+    "9acace9ec86042ae",
+    "d382bafecb7c4a7a"
+   ]
+  },
+  {
+   "sujet": "Fête des Lumières à Lyon : dispositif de sécurité et agents privés",
+   "ids": [
+    "c9ac4a608db00ba8",
+    "04ab2cb1d6d01282"
+   ]
+  },
+  {
    "sujet": "Suisse : tasers et vidéosurveillance dans la police des transports",
    "ids": [
     "ee3d083cb4a28d54",
@@ -554,49 +564,24 @@
    ]
   },
   {
-   "sujet": "Protocole de sécurité des JO d'hiver 2030",
-   "ids": [
-    "0e3721e5c1f4ce4b",
-    "c6893afefc451780",
-    "018e5e8e0a0309dd"
-   ]
-  },
-  {
-   "sujet": "Hanouka : renforcement de la sécurité par le ministre de l'Intérieur",
-   "ids": [
-    "05113ffb9cc78731",
-    "cf2dcfd3407cb39e"
-   ]
-  },
-  {
-   "sujet": "Caméras de vidéoprotection aux urgences des HUG (Genève)",
-   "ids": [
-    "eacfb3e6ed595ad4",
-    "35c06bdb607b6447",
-    "1dc626c67c670791",
-    "64252f7aebb18db8",
-    "0b0cafb959498748"
-   ]
-  },
-  {
-   "sujet": "Cyberattaque contre la Commission européenne par l'outil ARTEX",
-   "ids": [
-    "57c634e545d2ed37",
-    "f39f585a99e7e534"
-   ]
-  },
-  {
-   "sujet": "ONCF et schéma directeur de vidéosurveillance avec Ingenios",
-   "ids": [
-    "fa07e51348d73843",
-    "88df5862d2bf14c0"
-   ]
-  },
-  {
    "sujet": "Innovation Days de Prosegur",
    "ids": [
     "78e1f7026e1e3dbc",
     "8bae169fd4940eda"
+   ]
+  },
+  {
+   "sujet": "Accord Securitas et syndicat polonais OPZZ KP",
+   "ids": [
+    "2ec77d9bce721527",
+    "b03bff494ec9824c"
+   ]
+  },
+  {
+   "sujet": "Pont-l'Abbé : vidéoprotection et accès de la gendarmerie",
+   "ids": [
+    "12e3526b0c5f709a",
+    "9f5988da8f6018f1"
    ]
   }
  ]
