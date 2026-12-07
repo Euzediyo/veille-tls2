@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06",
+ "maj": "2026-12-07",
  "version": 2,
  "groupes": [
   {
@@ -261,26 +261,33 @@
    ]
   },
   {
+   "sujet": "Fuite de données chez Septeo",
+   "ids": [
+    "59fbcf869910f7a2",
+    "0999ff45b11316d9"
+   ]
+  },
+  {
    "sujet": "Cyberattaque des systèmes de froid des supermarchés, attribution à l'Iran",
    "ids": [
     "7a72bb00895efd7e",
+    "a2cb1b80d63ed32a",
     "fa648798b0050816",
     "1873ac4d574a1cd0",
     "1cc695ead6a080d6",
+    "ffa2f304c7e7b75c",
     "9220cadbbde8d4ef",
     "d6cf1b849c6f1f50",
     "cb885534d4f215b3",
-    "fbe4bd074601f9a0",
     "2ee3fb1ab7bae867",
     "d6987bc864774605",
+    "2fc56835b4c0498a",
     "773a8f04f092bfa3",
     "906ef32592b05500",
     "d32b0eabf516b874",
-    "2fc56835b4c0498a",
-    "d29f994c288f52d8",
     "c4b243c1e655d8df",
-    "ffa2f304c7e7b75c",
-    "a2cb1b80d63ed32a"
+    "fbe4bd074601f9a0",
+    "d29f994c288f52d8"
    ]
   },
   {
@@ -299,15 +306,6 @@
    ]
   },
   {
-   "sujet": "Fin anticipée du délai antitrust FTC pour le rachat d'ADT",
-   "ids": [
-    "13f316a58a631567",
-    "0b40bd28b150213c",
-    "3814a02de59f0b55",
-    "1a96b094e115feca"
-   ]
-  },
-  {
    "sujet": "Vote des actionnaires sur le rachat d'ADT",
    "ids": [
     "09e53558878780b9",
@@ -316,13 +314,12 @@
    ]
   },
   {
-   "sujet": "Sollicitation de consentement d'Abode Parent sur les obligations ADT",
+   "sujet": "Fin anticipée du délai antitrust FTC pour le rachat d'ADT",
    "ids": [
-    "fbd3674bada9be8c",
-    "8d81e8c348ffd8ec",
-    "327ed95723430601",
-    "157911d291d56b83",
-    "9209463a7c80f0b5"
+    "13f316a58a631567",
+    "0b40bd28b150213c",
+    "3814a02de59f0b55",
+    "1a96b094e115feca"
    ]
   },
   {
@@ -333,12 +330,24 @@
    ]
   },
   {
+   "sujet": "Sollicitation de consentement d'Abode Parent sur les obligations ADT",
+   "ids": [
+    "fbd3674bada9be8c",
+    "8d81e8c348ffd8ec",
+    "327ed95723430601",
+    "157911d291d56b83",
+    "bcc9af6f90ccdfd2",
+    "9209463a7c80f0b5"
+   ]
+  },
+  {
    "sujet": "Partenariat Alarm.com et CHeKT pour la vidéosurveillance à distance",
    "ids": [
-    "0c6f28e8395ca8ae",
+    "08b6215266f62fcf",
     "1406d93edb96098c",
     "2ca36fa7a9760e0c",
-    "08b6215266f62fcf"
+    "0c6f28e8395ca8ae",
+    "fc7d510e0ac37c15"
    ]
   },
   {
@@ -346,6 +355,14 @@
    "ids": [
     "be96d1073fef9063",
     "5b1da32f6e765f10"
+   ]
+  },
+  {
+   "sujet": "Station de supervision XpertEye d'AMA",
+   "ids": [
+    "318b5884319a73ce",
+    "82f9f7038c5a7b20",
+    "0f389bdad1780c9e"
    ]
   },
   {
@@ -358,18 +375,11 @@
    ]
   },
   {
-   "sujet": "Contrôles de la SIA au Royaume-Uni : 50 infractions présumées",
-   "ids": [
-    "a2f1790e76feb296",
-    "9282e38c706ae1ea"
-   ]
-  },
-  {
    "sujet": "Sanction de Sicuritalia pour géolocalisation des agents",
    "ids": [
-    "a076919722305b2d",
     "3a615018c94eed6c",
-    "d589a2c50b515622"
+    "d589a2c50b515622",
+    "a076919722305b2d"
    ]
   },
   {
@@ -388,12 +398,32 @@
    ]
   },
   {
-   "sujet": "Interdiction du paiement des rançongiciels par le secteur public britannique",
+   "sujet": "Pont-l'Abbé : vidéoprotection et accès de la gendarmerie",
    "ids": [
-    "7162a96d8a92f96a",
-    "2d0ec44ace156574",
-    "5ad14b8858b04360",
-    "4ecf02a3eb8bd370"
+    "12e3526b0c5f709a",
+    "9f5988da8f6018f1"
+   ]
+  },
+  {
+   "sujet": "Référendum sur la vidéoprotection à Quimperlé",
+   "ids": [
+    "803e2cc5db9e4fb4",
+    "d6641c5ec8cda695",
+    "c5dd7c584a271fc2",
+    "591405be04aec536",
+    "8362bc30be2abe33",
+    "4bcf03ce271e8476",
+    "fc62bee80999f7d3",
+    "12227c1206648651",
+    "c530aecac4dccd68",
+    "c9e9b6497d12c9ae"
+   ]
+  },
+  {
+   "sujet": "Grève des agents de vidéoprotection à Nantes",
+   "ids": [
+    "1afc4699de658e71",
+    "0fe8e2e177dd9783"
    ]
   },
   {
@@ -412,14 +442,6 @@
    ]
   },
   {
-   "sujet": "Station de supervision XpertEye d'AMA",
-   "ids": [
-    "318b5884319a73ce",
-    "82f9f7038c5a7b20",
-    "0f389bdad1780c9e"
-   ]
-  },
-  {
    "sujet": "Réduction d'effectifs et de coûts chez Knightscope",
    "ids": [
     "441793b2a74e1ae0",
@@ -428,111 +450,10 @@
    ]
   },
   {
-   "sujet": "Westfield et exploitation des données de vidéosurveillance des clients",
+   "sujet": "Accord Securitas et syndicat polonais OPZZ KP",
    "ids": [
-    "4ed266667d181a64",
-    "7fd4355083f44cd3",
-    "fc720144e152f50a",
-    "fdb254200f023b61"
-   ]
-  },
-  {
-   "sujet": "Référendum sur la vidéoprotection à Quimperlé",
-   "ids": [
-    "803e2cc5db9e4fb4",
-    "d6641c5ec8cda695",
-    "591405be04aec536",
-    "8362bc30be2abe33",
-    "4bcf03ce271e8476",
-    "c5dd7c584a271fc2",
-    "fc62bee80999f7d3",
-    "12227c1206648651",
-    "c530aecac4dccd68",
-    "c9e9b6497d12c9ae"
-   ]
-  },
-  {
-   "sujet": "Grève des agents de vidéoprotection à Nantes",
-   "ids": [
-    "1afc4699de658e71",
-    "0fe8e2e177dd9783"
-   ]
-  },
-  {
-   "sujet": "Cyberattaque contre Eurexpo Lyon",
-   "ids": [
-    "e1eabbc79e1b0ca9",
-    "ba01466c1765adc9"
-   ]
-  },
-  {
-   "sujet": "Piratage du cloud Cloud One de l'US Air Force",
-   "ids": [
-    "eb61a81b570f7d07",
-    "6cadfb2b3f6021cf"
-   ]
-  },
-  {
-   "sujet": "Fuite de données chez Septeo",
-   "ids": [
-    "59fbcf869910f7a2",
-    "0999ff45b11316d9"
-   ]
-  },
-  {
-   "sujet": "Expérimentation de la reconnaissance faciale dans les transports franciliens",
-   "ids": [
-    "5b8e25f360500ed7",
-    "bfab8d3c43f20fb1",
-    "f4a8a1b241b6c8cc"
-   ]
-  },
-  {
-   "sujet": "Vingt-deux mesures de sûreté pour les transports d'Île-de-France",
-   "ids": [
-    "56ccf9ba7fb5b0ce",
-    "d94206a359205081"
-   ]
-  },
-  {
-   "sujet": "Annulation du bouclier sécurité de la région Île-de-France",
-   "ids": [
-    "99e05d7017340bf1",
-    "65658998c25ad8fd",
-    "2f1123e5a6cad118"
-   ]
-  },
-  {
-   "sujet": "Pilote irlandais de surveillance électronique par bracelet",
-   "ids": [
-    "7f9f6c5db2925819",
-    "590eb6f329f9b48f",
-    "55c0a513ed1e1363",
-    "e54806befbe8a2bc",
-    "93bd0dd4e314207e",
-    "afd34f2a9d6a1c1a",
-    "17f2c4f3e270f530"
-   ]
-  },
-  {
-   "sujet": "Projet de loi belge élargissant les missions des agents de gardiennage",
-   "ids": [
-    "d9e0588272f96d7a",
-    "5a055d6541315c4d"
-   ]
-  },
-  {
-   "sujet": "Mobilisation des agents de sécurité privée du 1er décembre",
-   "ids": [
-    "6046c5bc7023eb9c",
-    "721db7e8582842ae"
-   ]
-  },
-  {
-   "sujet": "Grève à Industeel au Creusot",
-   "ids": [
-    "4094d5fdeb04abba",
-    "59185e01704aa236"
+    "2ec77d9bce721527",
+    "b03bff494ec9824c"
    ]
   },
   {
@@ -550,10 +471,80 @@
    ]
   },
   {
+   "sujet": "Interdiction du paiement des rançongiciels par le secteur public britannique",
+   "ids": [
+    "7162a96d8a92f96a",
+    "2d0ec44ace156574",
+    "5ad14b8858b04360",
+    "4ecf02a3eb8bd370"
+   ]
+  },
+  {
+   "sujet": "Piratage du cloud Cloud One de l'US Air Force",
+   "ids": [
+    "eb61a81b570f7d07",
+    "6cadfb2b3f6021cf"
+   ]
+  },
+  {
+   "sujet": "Cyberattaque contre Eurexpo Lyon",
+   "ids": [
+    "e1eabbc79e1b0ca9",
+    "ba01466c1765adc9"
+   ]
+  },
+  {
+   "sujet": "Westfield et exploitation des données de vidéosurveillance des clients",
+   "ids": [
+    "4ed266667d181a64",
+    "7fd4355083f44cd3",
+    "fc720144e152f50a",
+    "fdb254200f023b61"
+   ]
+  },
+  {
+   "sujet": "Expérimentation de la reconnaissance faciale dans les transports franciliens",
+   "ids": [
+    "5b8e25f360500ed7",
+    "bfab8d3c43f20fb1",
+    "f4a8a1b241b6c8cc"
+   ]
+  },
+  {
+   "sujet": "Annulation du bouclier sécurité de la région Île-de-France",
+   "ids": [
+    "99e05d7017340bf1",
+    "65658998c25ad8fd",
+    "2f1123e5a6cad118"
+   ]
+  },
+  {
+   "sujet": "Vingt-deux mesures de sûreté pour les transports d'Île-de-France",
+   "ids": [
+    "d94206a359205081",
+    "56ccf9ba7fb5b0ce"
+   ]
+  },
+  {
    "sujet": "Fête des Lumières à Lyon : dispositif de sécurité et agents privés",
    "ids": [
-    "c9ac4a608db00ba8",
-    "04ab2cb1d6d01282"
+    "04ab2cb1d6d01282",
+    "c9ac4a608db00ba8"
+   ]
+  },
+  {
+   "sujet": "Projet de loi belge élargissant les missions des agents de gardiennage",
+   "ids": [
+    "d9e0588272f96d7a",
+    "5a055d6541315c4d"
+   ]
+  },
+  {
+   "sujet": "Pilote irlandais de surveillance électronique par bracelet",
+   "ids": [
+    "7f9f6c5db2925819",
+    "590eb6f329f9b48f",
+    "55c0a513ed1e1363"
    ]
   },
   {
@@ -564,24 +555,10 @@
    ]
   },
   {
-   "sujet": "Innovation Days de Prosegur",
+   "sujet": "Vidéoprotection à Nogent-sur-Seine",
    "ids": [
-    "78e1f7026e1e3dbc",
-    "8bae169fd4940eda"
-   ]
-  },
-  {
-   "sujet": "Accord Securitas et syndicat polonais OPZZ KP",
-   "ids": [
-    "2ec77d9bce721527",
-    "b03bff494ec9824c"
-   ]
-  },
-  {
-   "sujet": "Pont-l'Abbé : vidéoprotection et accès de la gendarmerie",
-   "ids": [
-    "12e3526b0c5f709a",
-    "9f5988da8f6018f1"
+    "c3d171cae7b8d656",
+    "437a1bd0a878631b"
    ]
   }
  ]
