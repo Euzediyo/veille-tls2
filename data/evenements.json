@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07",
+ "maj": "2026-12-08",
  "version": 2,
  "groupes": [
   {
@@ -268,6 +268,13 @@
    ]
   },
   {
+   "sujet": "Suisse : tasers et vidéosurveillance dans la police des transports",
+   "ids": [
+    "ee3d083cb4a28d54",
+    "d0ce21b9e164dc59"
+   ]
+  },
+  {
    "sujet": "Cyberattaque des systèmes de froid des supermarchés, attribution à l'Iran",
    "ids": [
     "7a72bb00895efd7e",
@@ -275,19 +282,13 @@
     "fa648798b0050816",
     "1873ac4d574a1cd0",
     "1cc695ead6a080d6",
+    "2ee3fb1ab7bae867",
     "ffa2f304c7e7b75c",
     "9220cadbbde8d4ef",
     "d6cf1b849c6f1f50",
     "cb885534d4f215b3",
-    "2ee3fb1ab7bae867",
-    "d6987bc864774605",
-    "2fc56835b4c0498a",
-    "773a8f04f092bfa3",
-    "906ef32592b05500",
-    "d32b0eabf516b874",
-    "c4b243c1e655d8df",
     "fbe4bd074601f9a0",
-    "d29f994c288f52d8"
+    "61a576410c7282a3"
    ]
   },
   {
@@ -306,11 +307,23 @@
    ]
   },
   {
-   "sujet": "Vote des actionnaires sur le rachat d'ADT",
+   "sujet": "Interdiction du paiement des rançongiciels par le secteur public britannique",
    "ids": [
-    "09e53558878780b9",
-    "754442fcf5b04188",
-    "b832af5744fa18e8"
+    "7162a96d8a92f96a",
+    "2d0ec44ace156574",
+    "5ad14b8858b04360",
+    "4ecf02a3eb8bd370"
+   ]
+  },
+  {
+   "sujet": "Sollicitation de consentement d'Abode Parent sur les obligations ADT",
+   "ids": [
+    "bcc9af6f90ccdfd2",
+    "9209463a7c80f0b5",
+    "fbd3674bada9be8c",
+    "8d81e8c348ffd8ec",
+    "327ed95723430601",
+    "157911d291d56b83"
    ]
   },
   {
@@ -323,31 +336,21 @@
    ]
   },
   {
-   "sujet": "Note Fitch BB pour ADT",
+   "sujet": "Vote des actionnaires sur le rachat d'ADT",
    "ids": [
-    "9cb366667cf7a42c",
-    "a6872804a198d6c8"
-   ]
-  },
-  {
-   "sujet": "Sollicitation de consentement d'Abode Parent sur les obligations ADT",
-   "ids": [
-    "fbd3674bada9be8c",
-    "8d81e8c348ffd8ec",
-    "327ed95723430601",
-    "157911d291d56b83",
-    "bcc9af6f90ccdfd2",
-    "9209463a7c80f0b5"
+    "09e53558878780b9",
+    "754442fcf5b04188",
+    "b832af5744fa18e8"
    ]
   },
   {
    "sujet": "Partenariat Alarm.com et CHeKT pour la vidéosurveillance à distance",
    "ids": [
-    "08b6215266f62fcf",
-    "1406d93edb96098c",
-    "2ca36fa7a9760e0c",
+    "fc7d510e0ac37c15",
     "0c6f28e8395ca8ae",
-    "fc7d510e0ac37c15"
+    "2ca36fa7a9760e0c",
+    "08b6215266f62fcf",
+    "1406d93edb96098c"
    ]
   },
   {
@@ -358,11 +361,11 @@
    ]
   },
   {
-   "sujet": "Station de supervision XpertEye d'AMA",
+   "sujet": "Sanction de Sicuritalia pour géolocalisation des agents",
    "ids": [
-    "318b5884319a73ce",
-    "82f9f7038c5a7b20",
-    "0f389bdad1780c9e"
+    "a076919722305b2d",
+    "3a615018c94eed6c",
+    "d589a2c50b515622"
    ]
   },
   {
@@ -375,11 +378,17 @@
    ]
   },
   {
-   "sujet": "Sanction de Sicuritalia pour géolocalisation des agents",
+   "sujet": "Vidéoprotection à Nogent-sur-Seine",
    "ids": [
-    "3a615018c94eed6c",
-    "d589a2c50b515622",
-    "a076919722305b2d"
+    "c3d171cae7b8d656",
+    "437a1bd0a878631b"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Baud",
+   "ids": [
+    "fcbdc915cdafdb2e",
+    "856e38fae477328e"
    ]
   },
   {
@@ -388,13 +397,6 @@
     "702a3ed8e7d3b19f",
     "2bdd910870e1dca5",
     "6015c694904b7504"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection à Baud",
-   "ids": [
-    "fcbdc915cdafdb2e",
-    "856e38fae477328e"
    ]
   },
   {
@@ -429,16 +431,25 @@
   {
    "sujet": "Violences alléguées d'agents de sécurité privée contre des étudiants à Grenoble",
    "ids": [
-    "73f89052639e2b1e",
+    "1ef0d606849113ae",
     "1b75b77740194f46",
-    "1ef0d606849113ae"
+    "73f89052639e2b1e"
    ]
   },
   {
-   "sujet": "Acquisition d'Atlantic Security Systems par Pye-Barker",
+   "sujet": "Fête des Lumières à Lyon : dispositif de sécurité et agents privés",
    "ids": [
-    "e0f344732588ebf5",
-    "da08347ec3acac42"
+    "c9ac4a608db00ba8",
+    "04ab2cb1d6d01282"
+   ]
+  },
+  {
+   "sujet": "Westfield et exploitation des données de vidéosurveillance des clients",
+   "ids": [
+    "4ed266667d181a64",
+    "7fd4355083f44cd3",
+    "fc720144e152f50a",
+    "fdb254200f023b61"
    ]
   },
   {
@@ -447,13 +458,6 @@
     "441793b2a74e1ae0",
     "ed05d84337e0e499",
     "61c1e083fbdbfbd1"
-   ]
-  },
-  {
-   "sujet": "Accord Securitas et syndicat polonais OPZZ KP",
-   "ids": [
-    "2ec77d9bce721527",
-    "b03bff494ec9824c"
    ]
   },
   {
@@ -471,65 +475,25 @@
    ]
   },
   {
-   "sujet": "Interdiction du paiement des rançongiciels par le secteur public britannique",
+   "sujet": "Accord Securitas et syndicat polonais OPZZ KP",
    "ids": [
-    "7162a96d8a92f96a",
-    "2d0ec44ace156574",
-    "5ad14b8858b04360",
-    "4ecf02a3eb8bd370"
+    "2ec77d9bce721527",
+    "b03bff494ec9824c"
    ]
   },
   {
-   "sujet": "Piratage du cloud Cloud One de l'US Air Force",
+   "sujet": "Acquisition d'Atlantic Security Systems par Pye-Barker",
    "ids": [
-    "eb61a81b570f7d07",
-    "6cadfb2b3f6021cf"
+    "e0f344732588ebf5",
+    "da08347ec3acac42"
    ]
   },
   {
-   "sujet": "Cyberattaque contre Eurexpo Lyon",
+   "sujet": "Station de supervision XpertEye d'AMA",
    "ids": [
-    "e1eabbc79e1b0ca9",
-    "ba01466c1765adc9"
-   ]
-  },
-  {
-   "sujet": "Westfield et exploitation des données de vidéosurveillance des clients",
-   "ids": [
-    "4ed266667d181a64",
-    "7fd4355083f44cd3",
-    "fc720144e152f50a",
-    "fdb254200f023b61"
-   ]
-  },
-  {
-   "sujet": "Expérimentation de la reconnaissance faciale dans les transports franciliens",
-   "ids": [
-    "5b8e25f360500ed7",
-    "bfab8d3c43f20fb1",
-    "f4a8a1b241b6c8cc"
-   ]
-  },
-  {
-   "sujet": "Annulation du bouclier sécurité de la région Île-de-France",
-   "ids": [
-    "99e05d7017340bf1",
-    "65658998c25ad8fd",
-    "2f1123e5a6cad118"
-   ]
-  },
-  {
-   "sujet": "Vingt-deux mesures de sûreté pour les transports d'Île-de-France",
-   "ids": [
-    "d94206a359205081",
-    "56ccf9ba7fb5b0ce"
-   ]
-  },
-  {
-   "sujet": "Fête des Lumières à Lyon : dispositif de sécurité et agents privés",
-   "ids": [
-    "04ab2cb1d6d01282",
-    "c9ac4a608db00ba8"
+    "318b5884319a73ce",
+    "82f9f7038c5a7b20",
+    "0f389bdad1780c9e"
    ]
   },
   {
@@ -540,25 +504,77 @@
    ]
   },
   {
-   "sujet": "Pilote irlandais de surveillance électronique par bracelet",
+   "sujet": "Expérimentation de la reconnaissance faciale dans les transports franciliens",
    "ids": [
-    "7f9f6c5db2925819",
-    "590eb6f329f9b48f",
-    "55c0a513ed1e1363"
+    "5b8e25f360500ed7",
+    "c434abb7f17071f1",
+    "3edced1e0ff5a541"
    ]
   },
   {
-   "sujet": "Suisse : tasers et vidéosurveillance dans la police des transports",
+   "sujet": "Rapport IDFM sur la sûreté des transports et vingt-deux mesures",
    "ids": [
-    "ee3d083cb4a28d54",
-    "d0ce21b9e164dc59"
+    "56ccf9ba7fb5b0ce",
+    "06ee892a4b142518",
+    "9b0b548d458c0351"
    ]
   },
   {
-   "sujet": "Vidéoprotection à Nogent-sur-Seine",
+   "sujet": "Annulation du bouclier sécurité de la région Île-de-France",
    "ids": [
-    "c3d171cae7b8d656",
-    "437a1bd0a878631b"
+    "c9c7a3f676fba552",
+    "99e05d7017340bf1",
+    "65658998c25ad8fd"
+   ]
+  },
+  {
+   "sujet": "Note Fitch BB pour ADT",
+   "ids": [
+    "9cb366667cf7a42c",
+    "a6872804a198d6c8"
+   ]
+  },
+  {
+   "sujet": "Eurexpo Lyon : cyberattaque",
+   "ids": [
+    "e1eabbc79e1b0ca9",
+    "ba01466c1765adc9"
+   ]
+  },
+  {
+   "sujet": "Piratage du cloud Cloud One de l'US Air Force",
+   "ids": [
+    "eb61a81b570f7d07",
+    "6cadfb2b3f6021cf"
+   ]
+  },
+  {
+   "sujet": "Prosegur et ses Innovation Days",
+   "ids": [
+    "78e1f7026e1e3dbc",
+    "8bae169fd4940eda",
+    "8ab09f74bcefb776"
+   ]
+  },
+  {
+   "sujet": "Contrôles de la SIA au Royaume-Uni",
+   "ids": [
+    "a2f1790e76feb296",
+    "9282e38c706ae1ea"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Seyssuel",
+   "ids": [
+    "10d33911f3683dd3",
+    "e00e0333ae993a77"
+   ]
+  },
+  {
+   "sujet": "Licence obligatoire pour les agents de sécurité privée",
+   "ids": [
+    "ef1466de729be7e6",
+    "44120421a64a3d94"
    ]
   }
  ]
