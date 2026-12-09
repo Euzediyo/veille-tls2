@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08",
+ "maj": "2026-12-09",
  "version": 2,
  "groupes": [
   {
@@ -275,23 +275,6 @@
    ]
   },
   {
-   "sujet": "Cyberattaque des systèmes de froid des supermarchés, attribution à l'Iran",
-   "ids": [
-    "7a72bb00895efd7e",
-    "a2cb1b80d63ed32a",
-    "fa648798b0050816",
-    "1873ac4d574a1cd0",
-    "1cc695ead6a080d6",
-    "2ee3fb1ab7bae867",
-    "ffa2f304c7e7b75c",
-    "9220cadbbde8d4ef",
-    "d6cf1b849c6f1f50",
-    "cb885534d4f215b3",
-    "fbe4bd074601f9a0",
-    "61a576410c7282a3"
-   ]
-  },
-  {
    "sujet": "Piratage de chambres froides d'une usine slovène",
    "ids": [
     "470e2aad3c281259",
@@ -299,20 +282,145 @@
    ]
   },
   {
-   "sujet": "Cyberattaque contre les systèmes de l'État grec",
+   "sujet": "Projet de loi belge élargissant les missions des agents de gardiennage",
    "ids": [
-    "84a07708f46b46f4",
-    "46300e8fd569e1ab",
-    "23a055b4bf1a8af8"
+    "d9e0588272f96d7a",
+    "5a055d6541315c4d"
    ]
   },
   {
-   "sujet": "Interdiction du paiement des rançongiciels par le secteur public britannique",
+   "sujet": "Prosegur et ses Innovation Days",
    "ids": [
-    "7162a96d8a92f96a",
-    "2d0ec44ace156574",
-    "5ad14b8858b04360",
-    "4ecf02a3eb8bd370"
+    "78e1f7026e1e3dbc",
+    "8bae169fd4940eda",
+    "8ab09f74bcefb776"
+   ]
+  },
+  {
+   "sujet": "Rapport IDFM sur la sûreté des transports et vingt-deux mesures",
+   "ids": [
+    "06ee892a4b142518",
+    "9b0b548d458c0351",
+    "56ccf9ba7fb5b0ce"
+   ]
+  },
+  {
+   "sujet": "Cyberattaque des systèmes de froid des supermarchés, attribution à l'Iran",
+   "ids": [
+    "61a576410c7282a3",
+    "a2cb1b80d63ed32a",
+    "7a72bb00895efd7e",
+    "fa648798b0050816",
+    "1873ac4d574a1cd0",
+    "1cc695ead6a080d6",
+    "ffa2f304c7e7b75c",
+    "d6cf1b849c6f1f50",
+    "cb885534d4f215b3",
+    "9220cadbbde8d4ef"
+   ]
+  },
+  {
+   "sujet": "Annulation du bouclier de sécurité régional en Île-de-France",
+   "ids": [
+    "c9c7a3f676fba552",
+    "99e05d7017340bf1",
+    "65658998c25ad8fd",
+    "a8f793d6e8a8d774",
+    "fa8622da246a6bb7"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Seyssuel et convention avec Vienne",
+   "ids": [
+    "10d33911f3683dd3",
+    "e00e0333ae993a77"
+   ]
+  },
+  {
+   "sujet": "Partenariat Alarm.com et CHeKT pour la vidéosurveillance à distance",
+   "ids": [
+    "fc7d510e0ac37c15",
+    "0c6f28e8395ca8ae",
+    "1406d93edb96098c",
+    "2ca36fa7a9760e0c",
+    "08b6215266f62fcf"
+   ]
+  },
+  {
+   "sujet": "Intégration TotalMedia et CHeKT",
+   "ids": [
+    "0996201a6c0e0c0c",
+    "be96d1073fef9063",
+    "5b1da32f6e765f10"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Nogent-sur-Seine",
+   "ids": [
+    "c3d171cae7b8d656",
+    "437a1bd0a878631b"
+   ]
+  },
+  {
+   "sujet": "Cahors : vidéoprotection et conseil municipal du 7 décembre",
+   "ids": [
+    "a3ae974338afc5df",
+    "dcd709e1fc30ec7f",
+    "385f9a06670ce064"
+   ]
+  },
+  {
+   "sujet": "Limerick : avenir du service de vidéosurveillance de Moyross",
+   "ids": [
+    "58ce16065b71e4bc",
+    "3cc691d7b6c65f7c",
+    "64463f370afc09a8",
+    "cd1e06a769cfdb66"
+   ]
+  },
+  {
+   "sujet": "Violences alléguées d'agents de sécurité privée contre des étudiants à Grenoble",
+   "ids": [
+    "af7fdd066b68d38e",
+    "73f89052639e2b1e",
+    "1b75b77740194f46",
+    "1ef0d606849113ae"
+   ]
+  },
+  {
+   "sujet": "Grève des agents de vidéoprotection à Nantes",
+   "ids": [
+    "1afc4699de658e71",
+    "0fe8e2e177dd9783"
+   ]
+  },
+  {
+   "sujet": "Référendum sur la vidéoprotection à Quimperlé",
+   "ids": [
+    "803e2cc5db9e4fb4",
+    "d6641c5ec8cda695",
+    "591405be04aec536",
+    "8362bc30be2abe33",
+    "4bcf03ce271e8476",
+    "fc62bee80999f7d3",
+    "12227c1206648651",
+    "c5dd7c584a271fc2"
+   ]
+  },
+  {
+   "sujet": "Réseau de 87 caméras départementales de l'Eure relié à la gendarmerie",
+   "ids": [
+    "702a3ed8e7d3b19f",
+    "6015c694904b7504",
+    "2bdd910870e1dca5"
+   ]
+  },
+  {
+   "sujet": "Sanction de Sicuritalia pour géolocalisation des agents",
+   "ids": [
+    "a076919722305b2d",
+    "3a615018c94eed6c",
+    "d589a2c50b515622"
    ]
   },
   {
@@ -336,7 +444,7 @@
    ]
   },
   {
-   "sujet": "Vote des actionnaires sur le rachat d'ADT",
+   "sujet": "Vote des actionnaires sur le rachat d'ADT par Thrive",
    "ids": [
     "09e53558878780b9",
     "754442fcf5b04188",
@@ -344,112 +452,34 @@
    ]
   },
   {
-   "sujet": "Partenariat Alarm.com et CHeKT pour la vidéosurveillance à distance",
+   "sujet": "Note Fitch BB pour ADT",
    "ids": [
-    "fc7d510e0ac37c15",
-    "0c6f28e8395ca8ae",
-    "2ca36fa7a9760e0c",
-    "08b6215266f62fcf",
-    "1406d93edb96098c"
+    "9cb366667cf7a42c",
+    "a6872804a198d6c8"
    ]
   },
   {
-   "sujet": "Intégration TotalMedia et CHeKT",
+   "sujet": "Interdiction du paiement des rançongiciels par le secteur public britannique",
    "ids": [
-    "be96d1073fef9063",
-    "5b1da32f6e765f10"
+    "7162a96d8a92f96a",
+    "2d0ec44ace156574",
+    "5ad14b8858b04360",
+    "4ecf02a3eb8bd370"
    ]
   },
   {
-   "sujet": "Sanction de Sicuritalia pour géolocalisation des agents",
+   "sujet": "Cyberattaque contre les systèmes de l'État grec",
    "ids": [
-    "a076919722305b2d",
-    "3a615018c94eed6c",
-    "d589a2c50b515622"
+    "84a07708f46b46f4",
+    "46300e8fd569e1ab",
+    "23a055b4bf1a8af8"
    ]
   },
   {
-   "sujet": "Limerick : avenir du service de vidéosurveillance de Moyross",
+   "sujet": "Remorques solaires IA pour un tournoi de golf à Garden City",
    "ids": [
-    "58ce16065b71e4bc",
-    "3cc691d7b6c65f7c",
-    "64463f370afc09a8",
-    "cd1e06a769cfdb66"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection à Nogent-sur-Seine",
-   "ids": [
-    "c3d171cae7b8d656",
-    "437a1bd0a878631b"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection à Baud",
-   "ids": [
-    "fcbdc915cdafdb2e",
-    "856e38fae477328e"
-   ]
-  },
-  {
-   "sujet": "Réseau de 87 caméras départementales de l'Eure relié à la gendarmerie",
-   "ids": [
-    "702a3ed8e7d3b19f",
-    "2bdd910870e1dca5",
-    "6015c694904b7504"
-   ]
-  },
-  {
-   "sujet": "Pont-l'Abbé : vidéoprotection et accès de la gendarmerie",
-   "ids": [
-    "12e3526b0c5f709a",
-    "9f5988da8f6018f1"
-   ]
-  },
-  {
-   "sujet": "Référendum sur la vidéoprotection à Quimperlé",
-   "ids": [
-    "803e2cc5db9e4fb4",
-    "d6641c5ec8cda695",
-    "c5dd7c584a271fc2",
-    "591405be04aec536",
-    "8362bc30be2abe33",
-    "4bcf03ce271e8476",
-    "fc62bee80999f7d3",
-    "12227c1206648651",
-    "c530aecac4dccd68",
-    "c9e9b6497d12c9ae"
-   ]
-  },
-  {
-   "sujet": "Grève des agents de vidéoprotection à Nantes",
-   "ids": [
-    "1afc4699de658e71",
-    "0fe8e2e177dd9783"
-   ]
-  },
-  {
-   "sujet": "Violences alléguées d'agents de sécurité privée contre des étudiants à Grenoble",
-   "ids": [
-    "1ef0d606849113ae",
-    "1b75b77740194f46",
-    "73f89052639e2b1e"
-   ]
-  },
-  {
-   "sujet": "Fête des Lumières à Lyon : dispositif de sécurité et agents privés",
-   "ids": [
-    "c9ac4a608db00ba8",
-    "04ab2cb1d6d01282"
-   ]
-  },
-  {
-   "sujet": "Westfield et exploitation des données de vidéosurveillance des clients",
-   "ids": [
-    "4ed266667d181a64",
-    "7fd4355083f44cd3",
-    "fc720144e152f50a",
-    "fdb254200f023b61"
+    "5ba3bf56bd7b633d",
+    "acc3044fd69818a3"
    ]
   },
   {
@@ -475,10 +505,11 @@
    ]
   },
   {
-   "sujet": "Accord Securitas et syndicat polonais OPZZ KP",
+   "sujet": "Station de supervision XpertEye d'AMA",
    "ids": [
-    "2ec77d9bce721527",
-    "b03bff494ec9824c"
+    "318b5884319a73ce",
+    "82f9f7038c5a7b20",
+    "0f389bdad1780c9e"
    ]
   },
   {
@@ -489,18 +520,12 @@
    ]
   },
   {
-   "sujet": "Station de supervision XpertEye d'AMA",
+   "sujet": "Westfield et exploitation des données de vidéosurveillance des clients",
    "ids": [
-    "318b5884319a73ce",
-    "82f9f7038c5a7b20",
-    "0f389bdad1780c9e"
-   ]
-  },
-  {
-   "sujet": "Projet de loi belge élargissant les missions des agents de gardiennage",
-   "ids": [
-    "d9e0588272f96d7a",
-    "5a055d6541315c4d"
+    "4ed266667d181a64",
+    "7fd4355083f44cd3",
+    "fc720144e152f50a",
+    "fdb254200f023b61"
    ]
   },
   {
@@ -512,26 +537,38 @@
    ]
   },
   {
-   "sujet": "Rapport IDFM sur la sûreté des transports et vingt-deux mesures",
+   "sujet": "Accord Securitas et syndicat polonais OPZZ KP",
    "ids": [
-    "56ccf9ba7fb5b0ce",
-    "06ee892a4b142518",
-    "9b0b548d458c0351"
+    "2ec77d9bce721527",
+    "b03bff494ec9824c"
    ]
   },
   {
-   "sujet": "Annulation du bouclier sécurité de la région Île-de-France",
+   "sujet": "Fête des Lumières à Lyon : dispositif de sécurité et agents privés",
    "ids": [
-    "c9c7a3f676fba552",
-    "99e05d7017340bf1",
-    "65658998c25ad8fd"
+    "04ab2cb1d6d01282",
+    "c9ac4a608db00ba8"
    ]
   },
   {
-   "sujet": "Note Fitch BB pour ADT",
+   "sujet": "Vidéoprotection à Baud",
    "ids": [
-    "9cb366667cf7a42c",
-    "a6872804a198d6c8"
+    "fcbdc915cdafdb2e",
+    "856e38fae477328e"
+   ]
+  },
+  {
+   "sujet": "Pont-l'Abbé : vidéoprotection et accès de la gendarmerie",
+   "ids": [
+    "12e3526b0c5f709a",
+    "9f5988da8f6018f1"
+   ]
+  },
+  {
+   "sujet": "Licence obligatoire pour les agents de sécurité privée",
+   "ids": [
+    "44120421a64a3d94",
+    "ef1466de729be7e6"
    ]
   },
   {
@@ -542,18 +579,17 @@
    ]
   },
   {
-   "sujet": "Piratage du cloud Cloud One de l'US Air Force",
+   "sujet": "Huntress Managed ESPM",
    "ids": [
-    "eb61a81b570f7d07",
-    "6cadfb2b3f6021cf"
+    "a128e61c3bec120b",
+    "aba87e844764ab2d"
    ]
   },
   {
-   "sujet": "Prosegur et ses Innovation Days",
+   "sujet": "Vidéoprotection à Ergué-Gabéric",
    "ids": [
-    "78e1f7026e1e3dbc",
-    "8bae169fd4940eda",
-    "8ab09f74bcefb776"
+    "53258f83d25a83d6",
+    "021753cf8719401a"
    ]
   },
   {
@@ -561,20 +597,6 @@
    "ids": [
     "a2f1790e76feb296",
     "9282e38c706ae1ea"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection à Seyssuel",
-   "ids": [
-    "10d33911f3683dd3",
-    "e00e0333ae993a77"
-   ]
-  },
-  {
-   "sujet": "Licence obligatoire pour les agents de sécurité privée",
-   "ids": [
-    "ef1466de729be7e6",
-    "44120421a64a3d94"
    ]
   }
  ]
