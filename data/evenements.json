@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10",
+ "maj": "2026-12-11",
  "version": 2,
  "groupes": [
   {
@@ -297,23 +297,47 @@
    ]
   },
   {
-   "sujet": "Beauvau de la sécurité privée",
-   "ids": [
-    "e0f50143de43a4ae",
-    "465b68fb52614e63"
-   ]
-  },
-  {
    "sujet": "Cyberattaque des systèmes de froid des supermarchés, attribution à l'Iran",
    "ids": [
-    "61a576410c7282a3",
+    "9ec9d32946fd9b31",
+    "1a571395eaaffe10",
+    "021871fedcfe047a",
+    "883bcea7a8b52bdd",
+    "d85503e75dd3cfa5",
+    "b87eeead312dda11",
     "7a72bb00895efd7e",
     "a2cb1b80d63ed32a",
     "fa648798b0050816",
     "1873ac4d574a1cd0",
     "1cc695ead6a080d6",
-    "ffa2f304c7e7b75c",
-    "9220cadbbde8d4ef"
+    "61a576410c7282a3"
+   ]
+  },
+  {
+   "sujet": "Beauvau de la sécurité privée",
+   "ids": [
+    "609998e79413741a",
+    "edac8178fb52bcc3",
+    "e0f50143de43a4ae",
+    "465b68fb52614e63"
+   ]
+  },
+  {
+   "sujet": "Nomination de Rémi Bastille à la direction du CNAPS",
+   "ids": [
+    "adaa316f84c4d64a",
+    "0e1ecb0dd908ad39"
+   ]
+  },
+  {
+   "sujet": "Rumeur et annonce de rachat d'ADT par Thrive Holdings, financement par dette via Abode Parent",
+   "ids": [
+    "cf15f43e89e84603",
+    "979b2b762be9225d",
+    "43c9c76931a5a300",
+    "489348dbbdc5e82e",
+    "f54576962a93c585",
+    "ef3a37175692bd32"
    ]
   },
   {
@@ -329,28 +353,28 @@
    ]
   },
   {
-   "sujet": "Financement par dette du rachat d'ADT par Abode Parent",
-   "ids": [
-    "979b2b762be9225d",
-    "43c9c76931a5a300",
-    "489348dbbdc5e82e",
-    "ef3a37175692bd32",
-    "f54576962a93c585"
-   ]
-  },
-  {
    "sujet": "Sollicitations de consentement des porteurs d'obligations ADT",
    "ids": [
+    "2d3d780223f74181",
+    "85140ba2f1d02d23",
+    "48981e52655d8e72",
+    "3d7a0726cc9da97c",
     "bcc9af6f90ccdfd2",
     "fbd3674bada9be8c",
     "8d81e8c348ffd8ec",
     "327ed95723430601",
     "157911d291d56b83",
-    "9209463a7c80f0b5",
-    "2d3d780223f74181",
-    "85140ba2f1d02d23",
-    "48981e52655d8e72",
-    "3d7a0726cc9da97c"
+    "9209463a7c80f0b5"
+   ]
+  },
+  {
+   "sujet": "Vote des actionnaires et suites du rachat d'ADT par Thrive Holdings",
+   "ids": [
+    "3735f64c1ddba61b",
+    "03a09853af87136d",
+    "09e53558878780b9",
+    "754442fcf5b04188",
+    "b832af5744fa18e8"
    ]
   },
   {
@@ -363,21 +387,18 @@
    ]
   },
   {
-   "sujet": "Vote des actionnaires et suites du rachat d'ADT par Thrive Holdings",
+   "sujet": "Note Fitch BB pour ADT après le rachat",
    "ids": [
-    "09e53558878780b9",
-    "754442fcf5b04188",
-    "b832af5744fa18e8",
-    "3735f64c1ddba61b",
-    "03a09853af87136d"
+    "18f61b0687b587bb",
+    "9cb366667cf7a42c",
+    "a6872804a198d6c8"
    ]
   },
   {
-   "sujet": "Note Fitch BB pour ADT après le rachat",
+   "sujet": "Grève des agents de sécurité G4S en Écosse",
    "ids": [
-    "9cb366667cf7a42c",
-    "a6872804a198d6c8",
-    "18f61b0687b587bb"
+    "e05428a03d0ccced",
+    "51752e895c3d735e"
    ]
   },
   {
@@ -385,6 +406,40 @@
    "ids": [
     "6118f86d21864d72",
     "e70d1c7d98ade583"
+   ]
+  },
+  {
+   "sujet": "Violences alléguées d'agents de sécurité privée contre des étudiants à Grenoble",
+   "ids": [
+    "af7fdd066b68d38e",
+    "73f89052639e2b1e",
+    "1b75b77740194f46",
+    "1ef0d606849113ae"
+   ]
+  },
+  {
+   "sujet": "Remorques solaires IA pour un tournoi de golf à Garden City",
+   "ids": [
+    "5ba3bf56bd7b633d",
+    "acc3044fd69818a3"
+   ]
+  },
+  {
+   "sujet": "Intégration TotalMedia et CHeKT",
+   "ids": [
+    "0996201a6c0e0c0c",
+    "be96d1073fef9063",
+    "5b1da32f6e765f10"
+   ]
+  },
+  {
+   "sujet": "Partenariat Alarm.com et CHeKT pour la vidéosurveillance à distance",
+   "ids": [
+    "fc7d510e0ac37c15",
+    "0c6f28e8395ca8ae",
+    "1406d93edb96098c",
+    "2ca36fa7a9760e0c",
+    "08b6215266f62fcf"
    ]
   },
   {
@@ -406,50 +461,11 @@
    ]
   },
   {
-   "sujet": "Violences alléguées d'agents de sécurité privée contre des étudiants à Grenoble",
-   "ids": [
-    "1b75b77740194f46",
-    "1ef0d606849113ae",
-    "af7fdd066b68d38e",
-    "73f89052639e2b1e"
-   ]
-  },
-  {
-   "sujet": "Annulation du bouclier de sécurité régional en Île-de-France",
-   "ids": [
-    "c9c7a3f676fba552",
-    "a8f793d6e8a8d774",
-    "fa8622da246a6bb7"
-   ]
-  },
-  {
    "sujet": "Grève des agents de vidéoprotection à Nantes",
    "ids": [
+    "086b8e4275223609",
     "1afc4699de658e71",
-    "0fe8e2e177dd9783",
-    "086b8e4275223609"
-   ]
-  },
-  {
-   "sujet": "Référendum sur la vidéoprotection à Quimperlé",
-   "ids": [
-    "803e2cc5db9e4fb4",
-    "d6641c5ec8cda695",
-    "c5dd7c584a271fc2",
-    "591405be04aec536",
-    "8362bc30be2abe33",
-    "4bcf03ce271e8476",
-    "fc62bee80999f7d3",
-    "12227c1206648651"
-   ]
-  },
-  {
-   "sujet": "Limerick : avenir du service de vidéosurveillance de Moyross",
-   "ids": [
-    "58ce16065b71e4bc",
-    "3cc691d7b6c65f7c",
-    "64463f370afc09a8",
-    "cd1e06a769cfdb66"
+    "0fe8e2e177dd9783"
    ]
   },
   {
@@ -458,6 +474,14 @@
     "a3ae974338afc5df",
     "dcd709e1fc30ec7f",
     "385f9a06670ce064"
+   ]
+  },
+  {
+   "sujet": "Annulation du bouclier de sécurité régional en Île-de-France",
+   "ids": [
+    "a8f793d6e8a8d774",
+    "fa8622da246a6bb7",
+    "c9c7a3f676fba552"
    ]
   },
   {
@@ -482,13 +506,6 @@
    ]
   },
   {
-   "sujet": "Pont-l'Abbé : vidéoprotection et accès de la gendarmerie",
-   "ids": [
-    "12e3526b0c5f709a",
-    "9f5988da8f6018f1"
-   ]
-  },
-  {
    "sujet": "Réseau de 87 caméras départementales de l'Eure relié à la gendarmerie",
    "ids": [
     "702a3ed8e7d3b19f",
@@ -497,19 +514,27 @@
    ]
   },
   {
-   "sujet": "Westfield et exploitation des données de vidéosurveillance des clients",
+   "sujet": "Limerick : avenir du service de vidéosurveillance de Moyross",
    "ids": [
-    "4ed266667d181a64",
-    "7fd4355083f44cd3",
-    "fc720144e152f50a",
-    "fdb254200f023b61"
+    "58ce16065b71e4bc",
+    "3cc691d7b6c65f7c",
+    "64463f370afc09a8",
+    "cd1e06a769cfdb66"
    ]
   },
   {
-   "sujet": "Cyberattaque contre Eurexpo Lyon",
+   "sujet": "Pont-l'Abbé : vidéoprotection et accès de la gendarmerie",
    "ids": [
-    "e1eabbc79e1b0ca9",
-    "ba01466c1765adc9"
+    "12e3526b0c5f709a",
+    "9f5988da8f6018f1"
+   ]
+  },
+  {
+   "sujet": "Rapport IDFM sur la sûreté des transports et vingt-deux mesures",
+   "ids": [
+    "06ee892a4b142518",
+    "9b0b548d458c0351",
+    "56ccf9ba7fb5b0ce"
    ]
   },
   {
@@ -520,36 +545,61 @@
    ]
   },
   {
-   "sujet": "Partenariat Alarm.com et CHeKT pour la vidéosurveillance à distance",
+   "sujet": "Enquête Verisure sur les cambriolages en décembre",
    "ids": [
-    "fc7d510e0ac37c15",
-    "0c6f28e8395ca8ae",
-    "2ca36fa7a9760e0c",
-    "1406d93edb96098c",
-    "08b6215266f62fcf"
+    "9acace9ec86042ae",
+    "d382bafecb7c4a7a"
    ]
   },
   {
-   "sujet": "Intégration TotalMedia et CHeKT",
+   "sujet": "Enquête Verisure sur le sentiment d'insécurité des entrepreneurs",
    "ids": [
-    "0996201a6c0e0c0c",
-    "be96d1073fef9063",
-    "5b1da32f6e765f10"
+    "a1ab71fe70080635",
+    "686c6aadb4c5edfd"
    ]
   },
   {
-   "sujet": "Remorques solaires IA pour un tournoi de golf à Garden City",
+   "sujet": "Accord Securitas et syndicat polonais OPZZ KP",
    "ids": [
-    "5ba3bf56bd7b633d",
-    "acc3044fd69818a3"
+    "2ec77d9bce721527",
+    "b03bff494ec9824c"
    ]
   },
   {
-   "sujet": "Station de supervision XpertEye d'AMA",
+   "sujet": "Contrôles de la SIA au Royaume-Uni",
    "ids": [
-    "318b5884319a73ce",
-    "82f9f7038c5a7b20",
-    "0f389bdad1780c9e"
+    "a2f1790e76feb296",
+    "9282e38c706ae1ea"
+   ]
+  },
+  {
+   "sujet": "Sanction de Sicuritalia pour géolocalisation des agents",
+   "ids": [
+    "a076919722305b2d",
+    "3a615018c94eed6c",
+    "d589a2c50b515622"
+   ]
+  },
+  {
+   "sujet": "Licence obligatoire pour les agents de sécurité privée",
+   "ids": [
+    "44120421a64a3d94",
+    "ef1466de729be7e6"
+   ]
+  },
+  {
+   "sujet": "Référendum sur la vidéoprotection à Quimperlé",
+   "ids": [
+    "803e2cc5db9e4fb4",
+    "d6641c5ec8cda695",
+    "c5dd7c584a271fc2"
+   ]
+  },
+  {
+   "sujet": "Cyberattaque contre Eurexpo Lyon",
+   "ids": [
+    "e1eabbc79e1b0ca9",
+    "ba01466c1765adc9"
    ]
   },
   {
@@ -568,68 +618,11 @@
    ]
   },
   {
-   "sujet": "Enquête Verisure sur le sentiment d'insécurité des entrepreneurs",
+   "sujet": "Station de supervision XpertEye d'AMA",
    "ids": [
-    "a1ab71fe70080635",
-    "686c6aadb4c5edfd"
-   ]
-  },
-  {
-   "sujet": "Enquête Verisure sur les cambriolages en décembre",
-   "ids": [
-    "9acace9ec86042ae",
-    "d382bafecb7c4a7a"
-   ]
-  },
-  {
-   "sujet": "Sanction de Sicuritalia pour géolocalisation des agents",
-   "ids": [
-    "a076919722305b2d",
-    "3a615018c94eed6c",
-    "d589a2c50b515622"
-   ]
-  },
-  {
-   "sujet": "Accord Securitas et syndicat polonais OPZZ KP",
-   "ids": [
-    "2ec77d9bce721527",
-    "b03bff494ec9824c"
-   ]
-  },
-  {
-   "sujet": "Contrôles de la SIA au Royaume-Uni",
-   "ids": [
-    "a2f1790e76feb296",
-    "9282e38c706ae1ea"
-   ]
-  },
-  {
-   "sujet": "Licence obligatoire pour les agents de sécurité privée",
-   "ids": [
-    "44120421a64a3d94",
-    "ef1466de729be7e6"
-   ]
-  },
-  {
-   "sujet": "Reconnaissance faciale dans les transports franciliens",
-   "ids": [
-    "c434abb7f17071f1",
-    "3edced1e0ff5a541"
-   ]
-  },
-  {
-   "sujet": "Rapport IDFM sur la sûreté des transports et vingt-deux mesures",
-   "ids": [
-    "06ee892a4b142518",
-    "9b0b548d458c0351",
-    "56ccf9ba7fb5b0ce"
-   ]
-  },
-  {
-   "sujet": "Grève des agents de sécurité G4S en Écosse",
-   "ids": [
-    "e05428a03d0ccced",
-    "51752e895c3d735e"
+    "318b5884319a73ce",
+    "82f9f7038c5a7b20",
+    "0f389bdad1780c9e"
    ]
   },
   {
@@ -637,6 +630,27 @@
    "ids": [
     "a128e61c3bec120b",
     "aba87e844764ab2d"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Ducey",
+   "ids": [
+    "1f0c839cdf1af065",
+    "e1d06150659244b3"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Chelles",
+   "ids": [
+    "353bca65b5d545c5",
+    "8c64aae8d4ab4f06"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Sourdeval",
+   "ids": [
+    "a3c63f7a79e08494",
+    "df6f37109aa6bc3e"
    ]
   }
  ]
