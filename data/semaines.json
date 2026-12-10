@@ -449,19 +449,19 @@
   "lundi": "2026-12-07",
   "titre": "Semaine du 7 au 13 décembre 2026",
   "en_cours": true,
-  "maj": "2026-12-09",
-  "synthese": "Force Ouvrière rapporte la mobilisation du 25 novembre de six organisations de la prévention-sécurité, qui réclament 10 % d'augmentation alors que les employeurs proposent 1 %. Depuis le 1er décembre, le SMIC a progressé de 1,6 % et le premier échelon de la grille IDCC 1351 passe sous ce minimum. La date limite du 15 décembre pour ouvrir les négociations, citée par FO, n'est pas confirmée.\n\nPour votre centre, cela impose de vérifier la grille appliquée, la paie au regard du SMIC et les accords de modulation du temps de travail, qui peuvent modifier les plannings de nuit. Côté réglementation, rien n'est encore obligatoire : un rapport commandé par Île-de-France Mobilités propose un statut d'agent de sécurité privée des transports, et le ministère de l'Intérieur annonce le Beauvau de la sécurité privée, lancé à Rennes. Nous n'en avons lu que le titre : calendrier et thèmes restent à connaître.\n\nLes annonces de télésurveillance vidéo (Alarm.com, ImageDeep, Genetec, DMP, TotalMedia) émanent d'éditeurs, souvent hors de France. Avant toute comparaison avec vos outils, vérifiez leur disponibilité, leur compatibilité avec vos plateformes et leur conformité aux référentiels APSAD.",
+  "maj": "2026-12-10",
+  "synthese": "Selon Force Ouvrière, les agents de prévention-sécurité ont été mobilisés le 25 novembre : les syndicats réclament 10 % d'augmentation, les employeurs proposent 1 %. Après la hausse du SMIC de 1,6 % au 1er décembre, le premier échelon de la grille IDCC 1351 passe sous le minimum. Le ministère de l'Intérieur viserait aussi des mesures réglementaires issues du Beauvau de la sécurité privée, mais seul le titre a été lu : le contenu et le calendrier restent inconnus.\n\nVérifiez la grille salariale de votre centre et l'existence d'accords de modulation du temps de travail, qui touchent les plannings de nuit. Le CERT-FR signale une vulnérabilité dans Axis OS : contrôlez si vos caméras Axis sont concernées. Les alarmes vidéo et levées de doute présentées par Alarm.com, ImageDeep ou Genetec sont des annonces commerciales, pour certaines hors de France ; elles sont à évaluer sans modifier vos procédures pour l'instant.\n\nLa date du 15 décembre pour l'ouverture des négociations de branche, selon FO, n'est pas confirmée. Le rapport d'Île-de-France Mobilités ne formule que des propositions, dont un statut d'agent des transports publics. Avant d'adapter vos procédures au Beauvau, lisez le compte rendu officiel.",
   "articles": [
+   "e0f50143de43a4ae",
    "00e8043fe32d0ac3",
    "06ee892a4b142518",
    "fc7d510e0ac37c15",
-   "465b68fb52614e63",
+   "58034d2e3c6e6cf3",
+   "9de6b7a4476cebab",
    "a600ea934adb52f5",
    "3f726abbbfa852ad",
    "f59404fb32c87e80",
-   "294b092510db7301",
-   "a48250952ef679ed",
-   "0996201a6c0e0c0c"
+   "294b092510db7301"
   ],
   "echeances": [
    "56fdbcdbef7270ed",
@@ -480,6 +480,7 @@
    "80d422a29ea56429",
    "00e8043fe32d0ac3",
    "721db7e8582842ae",
+   "e05428a03d0ccced",
    "66f41483a5535dbd",
    "d6641c5ec8cda695",
    "9e8dbbad0034428b",
