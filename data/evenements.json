@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11",
+ "maj": "2026-12-12",
  "version": 2,
  "groupes": [
   {
@@ -297,6 +297,13 @@
    ]
   },
   {
+   "sujet": "Cyberattaque contre Eurexpo Lyon",
+   "ids": [
+    "e1eabbc79e1b0ca9",
+    "ba01466c1765adc9"
+   ]
+  },
+  {
    "sujet": "Cyberattaque des systèmes de froid des supermarchés, attribution à l'Iran",
    "ids": [
     "9ec9d32946fd9b31",
@@ -308,12 +315,14 @@
     "d85503e75dd3cfa5",
     "b87eeead312dda11",
     "61a576410c7282a3",
-    "a1dee662f5e96b41",
-    "7a72bb00895efd7e",
-    "a2cb1b80d63ed32a",
-    "fa648798b0050816",
     "1873ac4d574a1cd0",
-    "1cc695ead6a080d6"
+    "1cc695ead6a080d6",
+    "7a72bb00895efd7e",
+    "fa648798b0050816",
+    "a2cb1b80d63ed32a",
+    "c242c49a8042341e",
+    "e1e0677f47468a59",
+    "591b017b81649499"
    ]
   },
   {
@@ -322,7 +331,8 @@
     "609998e79413741a",
     "edac8178fb52bcc3",
     "e0f50143de43a4ae",
-    "465b68fb52614e63"
+    "465b68fb52614e63",
+    "a2b459f24af91092"
    ]
   },
   {
@@ -333,75 +343,41 @@
    ]
   },
   {
-   "sujet": "Le Royaume-Uni attribue à l'Iran une cyberattaque industrielle de juillet",
+   "sujet": "Grève des agents de sécurité G4S en Écosse",
    "ids": [
-    "854d8a7c040819b3",
-    "5ccba6d41a239860",
-    "b5a94796222e2226",
-    "8ce80abac497e25c",
-    "f8a850c4fb83a26c",
-    "c5e6b006f3f020b2",
-    "ef73e1fd6404c16f"
+    "e05428a03d0ccced",
+    "51752e895c3d735e"
    ]
   },
   {
-   "sujet": "Rumeur et annonce de rachat d'ADT par Thrive Holdings, financement par dette via Abode Parent",
+   "sujet": "Grève des agents de sécurité Securitas à Naval Group Lorient",
    "ids": [
-    "cf15f43e89e84603",
-    "979b2b762be9225d",
-    "43c9c76931a5a300",
-    "489348dbbdc5e82e",
-    "f54576962a93c585",
-    "ef3a37175692bd32"
+    "a66d5b587c3412ec",
+    "9be9520a8022f5b1"
    ]
   },
   {
-   "sujet": "Vote des actionnaires et suites du rachat d'ADT par Thrive Holdings",
+   "sujet": "Grève des agents de vidéoprotection à Nantes",
    "ids": [
-    "3735f64c1ddba61b",
-    "03a09853af87136d",
-    "09e53558878780b9",
-    "754442fcf5b04188",
-    "b832af5744fa18e8"
+    "086b8e4275223609",
+    "1afc4699de658e71",
+    "0fe8e2e177dd9783"
    ]
   },
   {
-   "sujet": "Sollicitations de consentement des porteurs d'obligations ADT",
+   "sujet": "Cahors : vidéoprotection et conseil municipal du 7 décembre",
    "ids": [
-    "2d3d780223f74181",
-    "85140ba2f1d02d23",
-    "48981e52655d8e72",
-    "3d7a0726cc9da97c",
-    "bcc9af6f90ccdfd2",
-    "9209463a7c80f0b5",
-    "fbd3674bada9be8c",
-    "8d81e8c348ffd8ec",
-    "327ed95723430601",
-    "157911d291d56b83"
-   ]
-  },
-  {
-   "sujet": "Fin anticipée du délai antitrust FTC pour le rachat d'ADT",
-   "ids": [
-    "13f316a58a631567",
-    "0b40bd28b150213c",
-    "3814a02de59f0b55",
-    "1a96b094e115feca"
-   ]
-  },
-  {
-   "sujet": "Note Fitch BB pour ADT après le rachat",
-   "ids": [
-    "18f61b0687b587bb",
-    "9cb366667cf7a42c",
-    "a6872804a198d6c8"
+    "a3ae974338afc5df",
+    "dcd709e1fc30ec7f",
+    "385f9a06670ce064"
    ]
   },
   {
    "sujet": "Vidéoprotection à Chelles",
    "ids": [
     "353bca65b5d545c5",
-    "8c64aae8d4ab4f06"
+    "8c64aae8d4ab4f06",
+    "74fced54d6c713fe"
    ]
   },
   {
@@ -426,13 +402,6 @@
    ]
   },
   {
-   "sujet": "Vidéoprotection à Nogent-sur-Seine",
-   "ids": [
-    "c3d171cae7b8d656",
-    "437a1bd0a878631b"
-   ]
-  },
-  {
    "sujet": "Vidéoprotection à Baud",
    "ids": [
     "fcbdc915cdafdb2e",
@@ -440,90 +409,17 @@
    ]
   },
   {
-   "sujet": "Cahors : vidéoprotection et conseil municipal du 7 décembre",
+   "sujet": "Vidéoprotection à Nogent-sur-Seine",
    "ids": [
-    "a3ae974338afc5df",
-    "dcd709e1fc30ec7f",
-    "385f9a06670ce064"
+    "c3d171cae7b8d656",
+    "437a1bd0a878631b"
    ]
   },
   {
-   "sujet": "Annulation du bouclier de sécurité régional en Île-de-France",
+   "sujet": "Vidéoprotection à Pont-l'Abbé et accès de la gendarmerie",
    "ids": [
-    "a8f793d6e8a8d774",
-    "fa8622da246a6bb7",
-    "c9c7a3f676fba552"
-   ]
-  },
-  {
-   "sujet": "Remorques solaires IA pour un tournoi de golf à Garden City",
-   "ids": [
-    "5ba3bf56bd7b633d",
-    "acc3044fd69818a3"
-   ]
-  },
-  {
-   "sujet": "Cyberattaque contre Woolworths (Australie)",
-   "ids": [
-    "6118f86d21864d72",
-    "e70d1c7d98ade583"
-   ]
-  },
-  {
-   "sujet": "Grève des agents de sécurité G4S en Écosse",
-   "ids": [
-    "e05428a03d0ccced",
-    "51752e895c3d735e"
-   ]
-  },
-  {
-   "sujet": "Violences alléguées d'agents de sécurité privée contre des étudiants à Grenoble",
-   "ids": [
-    "af7fdd066b68d38e",
-    "73f89052639e2b1e",
-    "1b75b77740194f46",
-    "1ef0d606849113ae"
-   ]
-  },
-  {
-   "sujet": "Grève des agents de vidéoprotection à Nantes",
-   "ids": [
-    "086b8e4275223609",
-    "1afc4699de658e71",
-    "0fe8e2e177dd9783"
-   ]
-  },
-  {
-   "sujet": "Partenariat Alarm.com et CHeKT pour la vidéosurveillance à distance",
-   "ids": [
-    "fc7d510e0ac37c15",
-    "0c6f28e8395ca8ae",
-    "1406d93edb96098c",
-    "2ca36fa7a9760e0c",
-    "08b6215266f62fcf"
-   ]
-  },
-  {
-   "sujet": "Intégration TotalMedia et CHeKT",
-   "ids": [
-    "0996201a6c0e0c0c",
-    "be96d1073fef9063",
-    "5b1da32f6e765f10"
-   ]
-  },
-  {
-   "sujet": "Station de supervision XpertEye d'AMA",
-   "ids": [
-    "318b5884319a73ce",
-    "82f9f7038c5a7b20",
-    "0f389bdad1780c9e"
-   ]
-  },
-  {
-   "sujet": "Acquisition d'Atlantic Security Systems par Pye-Barker",
-   "ids": [
-    "e0f344732588ebf5",
-    "da08347ec3acac42"
+    "12e3526b0c5f709a",
+    "9f5988da8f6018f1"
    ]
   },
   {
@@ -544,18 +440,65 @@
    ]
   },
   {
-   "sujet": "Sanction de Sicuritalia pour géolocalisation des agents",
+   "sujet": "Partenariat Alarm.com et CHeKT pour la vidéosurveillance à distance",
    "ids": [
-    "a076919722305b2d",
-    "3a615018c94eed6c",
-    "d589a2c50b515622"
+    "fc7d510e0ac37c15",
+    "0c6f28e8395ca8ae",
+    "2ca36fa7a9760e0c",
+    "08b6215266f62fcf",
+    "1406d93edb96098c"
    ]
   },
   {
-   "sujet": "Contrôles de la SIA au Royaume-Uni",
+   "sujet": "Intégration TotalMedia et CHeKT",
    "ids": [
-    "a2f1790e76feb296",
-    "9282e38c706ae1ea"
+    "0996201a6c0e0c0c",
+    "be96d1073fef9063",
+    "5b1da32f6e765f10"
+   ]
+  },
+  {
+   "sujet": "Rachat d'ADT par Thrive Holdings et suites",
+   "ids": [
+    "cf15f43e89e84603",
+    "979b2b762be9225d",
+    "43c9c76931a5a300",
+    "489348dbbdc5e82e",
+    "ef3a37175692bd32",
+    "f54576962a93c585",
+    "3735f64c1ddba61b",
+    "03a09853af87136d",
+    "09e53558878780b9",
+    "754442fcf5b04188",
+    "b832af5744fa18e8",
+    "13f316a58a631567",
+    "0b40bd28b150213c",
+    "3814a02de59f0b55",
+    "1a96b094e115feca",
+    "8a312ff8bec32b66",
+    "f896d09ce2d85776",
+    "2d3d780223f74181",
+    "85140ba2f1d02d23",
+    "48981e52655d8e72",
+    "3d7a0726cc9da97c",
+    "bcc9af6f90ccdfd2",
+    "9209463a7c80f0b5",
+    "18f61b0687b587bb",
+    "9cb366667cf7a42c",
+    "a6872804a198d6c8",
+    "ac37e21847769568"
+   ]
+  },
+  {
+   "sujet": "Le Royaume-Uni attribue à l'Iran une cyberattaque industrielle de juillet",
+   "ids": [
+    "854d8a7c040819b3",
+    "5ccba6d41a239860",
+    "b5a94796222e2226",
+    "8ce80abac497e25c",
+    "f8a850c4fb83a26c",
+    "c5e6b006f3f020b2",
+    "ef73e1fd6404c16f"
    ]
   },
   {
@@ -577,17 +520,27 @@
    ]
   },
   {
-   "sujet": "Pont-l'Abbé : vidéoprotection et accès de la gendarmerie",
+   "sujet": "Cyberattaque contre Woolworths (Australie)",
    "ids": [
-    "12e3526b0c5f709a",
-    "9f5988da8f6018f1"
+    "6118f86d21864d72",
+    "e70d1c7d98ade583"
    ]
   },
   {
-   "sujet": "Fête des Lumières à Lyon : dispositif de sécurité et agents privés",
+   "sujet": "Violences alléguées d'agents de sécurité privée contre des étudiants à Grenoble",
    "ids": [
-    "04ab2cb1d6d01282",
-    "c9ac4a608db00ba8"
+    "af7fdd066b68d38e",
+    "73f89052639e2b1e",
+    "1b75b77740194f46",
+    "1ef0d606849113ae"
+   ]
+  },
+  {
+   "sujet": "Annulation du bouclier de sécurité régional en Île-de-France",
+   "ids": [
+    "a8f793d6e8a8d774",
+    "fa8622da246a6bb7",
+    "c9c7a3f676fba552"
    ]
   },
   {
@@ -613,32 +566,11 @@
    ]
   },
   {
-   "sujet": "Accord Securitas et syndicat polonais OPZZ KP",
+   "sujet": "Westfield et exploitation des données de vidéosurveillance des clients",
    "ids": [
-    "2ec77d9bce721527",
-    "b03bff494ec9824c"
-   ]
-  },
-  {
-   "sujet": "Licence obligatoire pour les agents de sécurité privée",
-   "ids": [
-    "44120421a64a3d94",
-    "ef1466de729be7e6"
-   ]
-  },
-  {
-   "sujet": "Cyberattaque contre Eurexpo Lyon",
-   "ids": [
-    "e1eabbc79e1b0ca9",
-    "ba01466c1765adc9"
-   ]
-  },
-  {
-   "sujet": "Référendum sur la vidéoprotection à Quimperlé",
-   "ids": [
-    "803e2cc5db9e4fb4",
-    "d6641c5ec8cda695",
-    "c5dd7c584a271fc2"
+    "7fd4355083f44cd3",
+    "fc720144e152f50a",
+    "fdb254200f023b61"
    ]
   },
   {
@@ -649,11 +581,104 @@
    ]
   },
   {
-   "sujet": "Westfield et exploitation des données de vidéosurveillance des clients",
+   "sujet": "Accord Securitas et syndicat polonais OPZZ KP",
    "ids": [
-    "7fd4355083f44cd3",
-    "fc720144e152f50a",
-    "fdb254200f023b61"
+    "2ec77d9bce721527",
+    "b03bff494ec9824c"
+   ]
+  },
+  {
+   "sujet": "Sicuritalia sanctionnée pour géolocalisation des agents",
+   "ids": [
+    "3a615018c94eed6c",
+    "d589a2c50b515622",
+    "a076919722305b2d"
+   ]
+  },
+  {
+   "sujet": "Fête des Lumières à Lyon : dispositif de sécurité et agents privés",
+   "ids": [
+    "04ab2cb1d6d01282",
+    "c9ac4a608db00ba8"
+   ]
+  },
+  {
+   "sujet": "Acquisition d'Atlantic Security Systems par Pye-Barker",
+   "ids": [
+    "e0f344732588ebf5",
+    "da08347ec3acac42"
+   ]
+  },
+  {
+   "sujet": "Remorques solaires IA pour un tournoi de golf à Garden City",
+   "ids": [
+    "5ba3bf56bd7b633d",
+    "acc3044fd69818a3"
+   ]
+  },
+  {
+   "sujet": "Station de supervision XpertEye d'AMA",
+   "ids": [
+    "82f9f7038c5a7b20",
+    "0f389bdad1780c9e",
+    "318b5884319a73ce"
+   ]
+  },
+  {
+   "sujet": "Contrôles de la SIA au Royaume-Uni",
+   "ids": [
+    "a2f1790e76feb296",
+    "9282e38c706ae1ea"
+   ]
+  },
+  {
+   "sujet": "Référendum sur la vidéoprotection à Quimperlé",
+   "ids": [
+    "c01106254406bbbb",
+    "803e2cc5db9e4fb4"
+   ]
+  },
+  {
+   "sujet": "Piratage du fisc et mise en demeure de la CNIL",
+   "ids": [
+    "34b1fd158b5d7b85",
+    "fc897af6d3281ea3",
+    "19299426396b28eb"
+   ]
+  },
+  {
+   "sujet": "Débat au Congrès américain sur la neutralisation des drones",
+   "ids": [
+    "f766f05b436278e7",
+    "701e9ea942ad6273"
+   ]
+  },
+  {
+   "sujet": "Licence obligatoire pour les agents de sécurité privée",
+   "ids": [
+    "44120421a64a3d94",
+    "ef1466de729be7e6"
+   ]
+  },
+  {
+   "sujet": "Proposition de loi sur la vidéosurveillance algorithmique",
+   "ids": [
+    "a1a804bd9012d5b1",
+    "41b7a0ede710f0a2"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à TEMIS (Besançon)",
+   "ids": [
+    "6d43a885ee2decd3",
+    "26531d1fe99e7676"
+   ]
+  },
+  {
+   "sujet": "Bell et a.p.i. Alarm : services de sécurité pour petites entreprises",
+   "ids": [
+    "da6b6aff6b7919b9",
+    "360d797b715c1066"
    ]
   }
  ]
