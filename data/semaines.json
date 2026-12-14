@@ -525,10 +525,19 @@
   "lundi": "2026-12-14",
   "titre": "Semaine du 14 au 20 décembre 2026",
   "en_cours": true,
-  "maj": "2026-12-14",
-  "synthese": "Sud Radio rapporte l'annonce, par le ministre délégué Jean-Didier Berger, d'un Beauvau de la sécurité privée, une concertation nationale. Il y défend une meilleure complémentarité entre police nationale, police municipale et agents de sécurité privée, et veut que les 200 000 agents disposent du statut, du recrutement, du contrôle et de la professionnalisation nécessaires. Ouest-France reprend la même information, sans qu'il s'agisse d'une confirmation indépendante. Seul le début de l'article a été lu : l'extrait ne donne ni calendrier ni mesure précise.\n\nPour un centre de télésurveillance, rien n'est encore décidé ni imposé. Cette concertation concerne les entreprises et les agents de sécurité privée, et peut aboutir à des changements en matière de contrôle, de statut et de formation.\n\nAucune échéance n'est connue à ce stade. Il est conseillé de suivre les travaux du Beauvau et de préparer une veille sur les mesures de contrôle et de formation, en vérifiant le calendrier, le périmètre et les propositions officielles, qui restent à confirmer. Le sujet est à anticiper, sans caractère d'urgence immédiate.",
+  "maj": "2026-12-15",
+  "synthese": "Cette semaine est dominée par la menace sur les équipements connectés. L'Union européenne a sanctionné trois Iraniens liés aux Gardiens de la révolution et une entité, en réponse à la cyberattaque d'octobre qui a porté jusqu'à 50 degrés des frigos de supermarchés en France. Iran conteste ces accusations. Selon TRT World, une seconde attaque aurait suivi, sans revendication à ce jour. Côté réglementation, GPMSE rapporte un accord en commission mixte paritaire, le 10 décembre, sur le projet de loi relatif à la résilience des infrastructures critiques et à la cybersécurité. Le texte n'est ni voté ni publié.\n\nPour votre centre, cela impose de revoir la liste des équipements techniques surveillés et la procédure de traitement des alarmes de température en masse. Anticipez aussi le référentiel ReCyF et la loi NIS2 sans les tenir pour acquis, car leur champ d'application reste à confirmer. La future doctrine de contrôle du CNAPS pourra aussi modifier vos attentes, mais cette information vient d'une source non officielle.\n\nÉchéance à retenir : la date limite de candidature au poste de référent doctrine de contrôle du CNAPS est fixée au 11 janvier 2027, selon 83-629.fr, à confirmer auprès du CNAPS. Lisez également le communiqué du ministère de l'Intérieur sur le Beauvau de la sécurité privée : seul le titre a été lu, et le calendrier comme les thèmes restent inconnus.",
   "articles": [
-   "2b5a37e349c145c8"
+   "b8117f062c18a82e",
+   "22435d8cef6f7839",
+   "6d24d44facdd08c8",
+   "5fa24cc9ac61a83e",
+   "da8a7d375be72767",
+   "83d01fda4f461940",
+   "75f2f19b3e186741",
+   "26d1b8ea50937318",
+   "589522372abf9153",
+   "8c6facf71f4680c2"
   ],
   "echeances": [
    "56fdbcdbef7270ed",
@@ -566,6 +575,7 @@
    "be340d8345a15214",
    "06c6f13e91a52748",
    "09e53558878780b9",
+   "64463f370afc09a8",
    "b53f93978047de56",
    "6f5153a508cb30b2",
    "c94c79c05c01666d",
@@ -578,6 +588,7 @@
    "b91a114fb89d3991",
    "709443176dc07fd0",
    "366e547b68359e55",
+   "da8a7d375be72767",
    "4242e7055222482c",
    "6a27a73b7176bedd"
   ]
