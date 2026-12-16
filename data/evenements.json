@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15",
+ "maj": "2026-12-16",
  "version": 2,
  "groupes": [
   {
@@ -347,26 +347,32 @@
    ]
   },
   {
-   "sujet": "Beauvau de la sécurité privée",
+   "sujet": "Avenir du service de vidéosurveillance de Limerick",
    "ids": [
-    "b8117f062c18a82e",
-    "2b5a37e349c145c8",
-    "97df066d5d10be6b",
-    "0e25761a9fc865ff",
-    "d717824245994b48",
-    "2708556c34dbc099",
-    "8b4264af18b9a643",
-    "59930d1ba702e2d3",
-    "a2b459f24af91092",
-    "609998e79413741a",
-    "edac8178fb52bcc3",
-    "e0f50143de43a4ae",
-    "465b68fb52614e63"
+    "58ce16065b71e4bc",
+    "3cc691d7b6c65f7c"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Baud",
+   "ids": [
+    "fcbdc915cdafdb2e",
+    "856e38fae477328e"
+   ]
+  },
+  {
+   "sujet": "Interdiction du paiement des rançongiciels au Royaume-Uni",
+   "ids": [
+    "7162a96d8a92f96a",
+    "2d0ec44ace156574"
    ]
   },
   {
    "sujet": "Sanctions de l'UE contre des Iraniens pour la cyberattaque des supermarchés",
    "ids": [
+    "e2ec454b98ad66cd",
+    "f9dd8a924618604c",
+    "2fca1db38ae2ff56",
     "22435d8cef6f7839",
     "90fb72e29e81b43c",
     "504321f742d91ce2",
@@ -382,6 +388,7 @@
   {
    "sujet": "Cyberattaque des systèmes de froid des supermarchés",
    "ids": [
+    "6d24d44facdd08c8",
     "e1e0677f47468a59",
     "591b017b81649499",
     "9ec9d32946fd9b31",
@@ -392,40 +399,26 @@
     "883bcea7a8b52bdd",
     "d85503e75dd3cfa5",
     "7a72bb00895efd7e",
-    "a2cb1b80d63ed32a",
-    "fa648798b0050816",
     "61a576410c7282a3",
-    "6d24d44facdd08c8"
+    "a2cb1b80d63ed32a"
    ]
   },
   {
-   "sujet": "Piratage du fisc et mise en demeure de la CNIL",
+   "sujet": "Beauvau de la sécurité privée",
    "ids": [
-    "34b1fd158b5d7b85",
-    "fc897af6d3281ea3",
-    "19299426396b28eb"
-   ]
-  },
-  {
-   "sujet": "Nomination de Rémi Bastille à la direction du CNAPS",
-   "ids": [
-    "adaa316f84c4d64a",
-    "0e1ecb0dd908ad39"
-   ]
-  },
-  {
-   "sujet": "Grève des agents de sécurité à Naval Group Lorient",
-   "ids": [
-    "a66d5b587c3412ec",
-    "9be9520a8022f5b1"
-   ]
-  },
-  {
-   "sujet": "Grève des agents G4S en Écosse et litige salarial",
-   "ids": [
-    "f280c4ad88991439",
-    "e05428a03d0ccced",
-    "51752e895c3d735e"
+    "b8117f062c18a82e",
+    "0e25761a9fc865ff",
+    "d717824245994b48",
+    "2708556c34dbc099",
+    "8b4264af18b9a643",
+    "59930d1ba702e2d3",
+    "2b5a37e349c145c8",
+    "97df066d5d10be6b",
+    "a2b459f24af91092",
+    "609998e79413741a",
+    "edac8178fb52bcc3",
+    "e0f50143de43a4ae",
+    "465b68fb52614e63"
    ]
   },
   {
@@ -441,32 +434,26 @@
    ]
   },
   {
-   "sujet": "Rachat d'ADT par Thrive Holdings et suites",
+   "sujet": "Rachat d'ADT par Thrive Holdings et financement",
    "ids": [
     "3ff6752b3bc17190",
     "94b310954b51c5be",
-    "cf15f43e89e84603",
     "8a312ff8bec32b66",
     "f896d09ce2d85776",
-    "ac37e21847769568",
     "3735f64c1ddba61b",
+    "cf15f43e89e84603",
+    "979b2b762be9225d",
+    "43c9c76931a5a300",
+    "489348dbbdc5e82e",
     "2d3d780223f74181",
     "85140ba2f1d02d23",
     "48981e52655d8e72",
     "3d7a0726cc9da97c",
+    "ac37e21847769568",
     "f54576962a93c585",
     "18f61b0687b587bb",
-    "13f316a58a631567",
-    "0b40bd28b150213c",
-    "3814a02de59f0b55",
-    "1a96b094e115feca",
-    "979b2b762be9225d",
-    "43c9c76931a5a300",
-    "489348dbbdc5e82e",
-    "ef3a37175692bd32",
     "bcc9af6f90ccdfd2",
-    "bdd20c4b9eb41b69",
-    "03a09853af87136d"
+    "ef3a37175692bd32"
    ]
   },
   {
@@ -478,18 +465,18 @@
    ]
   },
   {
-   "sujet": "Vidéoprotection à Saint-Hilaire-du-Harcouët",
-   "ids": [
-    "5e637fe130e1a46e",
-    "1b0d052ff15f4bb5"
-   ]
-  },
-  {
    "sujet": "Vidéoprotection à TEMIS (Besançon)",
    "ids": [
     "765226841462ff78",
     "6d43a885ee2decd3",
     "26531d1fe99e7676"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Saint-Hilaire-du-Harcouët",
+   "ids": [
+    "5e637fe130e1a46e",
+    "1b0d052ff15f4bb5"
    ]
   },
   {
@@ -500,17 +487,18 @@
    ]
   },
   {
-   "sujet": "Vidéoprotection à Ducey",
+   "sujet": "Grève des agents de sécurité à Naval Group Lorient",
    "ids": [
-    "1f0c839cdf1af065",
-    "e1d06150659244b3"
+    "a66d5b587c3412ec",
+    "9be9520a8022f5b1"
    ]
   },
   {
-   "sujet": "Vidéoprotection à Ergué-Gabéric",
+   "sujet": "Grève des agents G4S en Écosse et litige salarial",
    "ids": [
-    "53258f83d25a83d6",
-    "021753cf8719401a"
+    "f280c4ad88991439",
+    "e05428a03d0ccced",
+    "51752e895c3d735e"
    ]
   },
   {
@@ -530,88 +518,25 @@
    ]
   },
   {
-   "sujet": "Avenir du service de vidéosurveillance de Limerick",
+   "sujet": "Vidéoprotection à Ducey",
    "ids": [
-    "58ce16065b71e4bc",
-    "3cc691d7b6c65f7c"
+    "1f0c839cdf1af065",
+    "e1d06150659244b3"
    ]
   },
   {
-   "sujet": "Vidéoprotection à Nogent-sur-Seine",
+   "sujet": "Piratage du fisc et mise en demeure de la CNIL",
    "ids": [
-    "c3d171cae7b8d656",
-    "437a1bd0a878631b"
+    "34b1fd158b5d7b85",
+    "fc897af6d3281ea3",
+    "19299426396b28eb"
    ]
   },
   {
-   "sujet": "Vidéoprotection à Baud",
+   "sujet": "Nomination de Rémi Bastille à la direction du CNAPS",
    "ids": [
-    "fcbdc915cdafdb2e",
-    "856e38fae477328e"
-   ]
-  },
-  {
-   "sujet": "Partenariat Alarm.com et CHeKT pour la vidéosurveillance à distance",
-   "ids": [
-    "fc7d510e0ac37c15",
-    "0c6f28e8395ca8ae"
-   ]
-  },
-  {
-   "sujet": "Bell et a.p.i. Alarm : services de sécurité pour petites entreprises",
-   "ids": [
-    "da6b6aff6b7919b9",
-    "360d797b715c1066"
-   ]
-  },
-  {
-   "sujet": "Remorques solaires IA pour un tournoi de golf à Garden City",
-   "ids": [
-    "5ba3bf56bd7b633d",
-    "acc3044fd69818a3"
-   ]
-  },
-  {
-   "sujet": "Cyberattaques contre les systèmes de l'État grec",
-   "ids": [
-    "84a07708f46b46f4",
-    "46300e8fd569e1ab",
-    "23a055b4bf1a8af8"
-   ]
-  },
-  {
-   "sujet": "Violences alléguées d'agents de sécurité privée à Grenoble",
-   "ids": [
-    "af7fdd066b68d38e",
-    "73f89052639e2b1e"
-   ]
-  },
-  {
-   "sujet": "Interdiction du paiement des rançongiciels au Royaume-Uni",
-   "ids": [
-    "7162a96d8a92f96a",
-    "2d0ec44ace156574"
-   ]
-  },
-  {
-   "sujet": "Proposition de loi sur la vidéosurveillance algorithmique",
-   "ids": [
-    "a1a804bd9012d5b1",
-    "41b7a0ede710f0a2"
-   ]
-  },
-  {
-   "sujet": "Cyberattaque contre Atlas Copco",
-   "ids": [
-    "75f2f19b3e186741",
-    "dfc7de7213a96566"
-   ]
-  },
-  {
-   "sujet": "Rapport Genetec sur la sécurité physique",
-   "ids": [
-    "f1bb1f61843457a8",
-    "b985bcaad3309e35"
+    "adaa316f84c4d64a",
+    "0e1ecb0dd908ad39"
    ]
   },
   {
@@ -622,10 +547,52 @@
    ]
   },
   {
-   "sujet": "Débat au Congrès américain sur la neutralisation des drones",
+   "sujet": "Microsoft alerte sur une cyberattaque contre les infrastructures vitales",
    "ids": [
-    "f766f05b436278e7",
-    "701e9ea942ad6273"
+    "984c0a6b37c6c7a6",
+    "371985509e59fc2d"
+   ]
+  },
+  {
+   "sujet": "Cyberattaques contre les systèmes de l'État grec",
+   "ids": [
+    "84a07708f46b46f4",
+    "46300e8fd569e1ab"
+   ]
+  },
+  {
+   "sujet": "Remorques solaires IA pour un tournoi de golf à Garden City",
+   "ids": [
+    "5ba3bf56bd7b633d",
+    "acc3044fd69818a3"
+   ]
+  },
+  {
+   "sujet": "Bell et a.p.i. Alarm : services de sécurité pour petites entreprises",
+   "ids": [
+    "da6b6aff6b7919b9",
+    "360d797b715c1066"
+   ]
+  },
+  {
+   "sujet": "Rapport Genetec sur la sécurité physique",
+   "ids": [
+    "f1bb1f61843457a8",
+    "b985bcaad3309e35"
+   ]
+  },
+  {
+   "sujet": "Cyberattaque contre Atlas Copco",
+   "ids": [
+    "75f2f19b3e186741",
+    "dfc7de7213a96566"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Pluguffan",
+   "ids": [
+    "987cfad10843b3e4",
+    "85c9f476ddd1d950"
    ]
   },
   {
@@ -636,10 +603,52 @@
    ]
   },
   {
-   "sujet": "Microsoft alerte sur une cyberattaque contre les infrastructures vitales",
+   "sujet": "Cyberattaque contre Woolworths",
    "ids": [
-    "984c0a6b37c6c7a6",
-    "371985509e59fc2d"
+    "598833dbd3b84214",
+    "6118f86d21864d72"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection autour d'Aurillac",
+   "ids": [
+    "14da681f022748af",
+    "c7406d19e1fe0452"
+   ]
+  },
+  {
+   "sujet": "INORIX (newsletter GPMSE)",
+   "ids": [
+    "b0e001fbb1e47c7e",
+    "566205639c0dcaa3"
+   ]
+  },
+  {
+   "sujet": "PSB Industries et la télésurveillance à distance",
+   "ids": [
+    "5f00aa3eb539e1ad",
+    "c4c3e09c9c4fc119"
+   ]
+  },
+  {
+   "sujet": "Départ à la retraite de Jim McMullen (COPS Monitoring)",
+   "ids": [
+    "07410743aab5f6ab",
+    "a9ad1d0495cc89bd"
+   ]
+  },
+  {
+   "sujet": "Débat au Congrès américain sur la neutralisation des drones",
+   "ids": [
+    "f766f05b436278e7",
+    "701e9ea942ad6273"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Ergué-Gabéric",
+   "ids": [
+    "53258f83d25a83d6",
+    "021753cf8719401a"
    ]
   }
  ]
