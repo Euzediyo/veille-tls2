@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17",
+ "maj": "2026-12-18",
  "version": 2,
  "groupes": [
   {
@@ -380,27 +380,26 @@
     "395d088a462afff0",
     "e2ec454b98ad66cd",
     "f9dd8a924618604c",
+    "2fca1db38ae2ff56",
     "22435d8cef6f7839",
     "90fb72e29e81b43c",
     "504321f742d91ce2",
-    "2fca1db38ae2ff56",
-    "d2cd596afcd733bc",
-    "162a1ea90efc2d22",
-    "bf6724dac4a1b866",
     "36dc659f263e8742",
     "eaec1106ae328b33",
-    "c242c49a8042341e",
-    "b87eeead312dda11",
+    "d2cd596afcd733bc",
+    "bf6724dac4a1b866",
+    "162a1ea90efc2d22",
     "6d24d44facdd08c8",
+    "c242c49a8042341e",
     "e1e0677f47468a59",
     "591b017b81649499",
     "9ec9d32946fd9b31",
     "67ab96edcc7ff718",
     "021871fedcfe047a",
     "2f0e52da5fc7a822",
+    "1a571395eaaffe10",
     "883bcea7a8b52bdd",
     "d85503e75dd3cfa5",
-    "1a571395eaaffe10",
     "61a576410c7282a3"
    ]
   },
@@ -409,7 +408,8 @@
    "ids": [
     "6aac6fc88ba69bf3",
     "598833dbd3b84214",
-    "6118f86d21864d72"
+    "6118f86d21864d72",
+    "25fa8923b592f207"
    ]
   },
   {
@@ -417,6 +417,48 @@
    "ids": [
     "75f2f19b3e186741",
     "dfc7de7213a96566"
+   ]
+  },
+  {
+   "sujet": "Beauvau de la sécurité privée",
+   "ids": [
+    "d88a57d5a1a99d1b",
+    "b8117f062c18a82e",
+    "0e25761a9fc865ff",
+    "d717824245994b48",
+    "2708556c34dbc099",
+    "8b4264af18b9a643",
+    "59930d1ba702e2d3",
+    "2b5a37e349c145c8",
+    "97df066d5d10be6b",
+    "a2b459f24af91092",
+    "609998e79413741a",
+    "edac8178fb52bcc3",
+    "e0f50143de43a4ae",
+    "465b68fb52614e63"
+   ]
+  },
+  {
+   "sujet": "Rachat d'ADT par Thrive Holdings et financement",
+   "ids": [
+    "75b14c8ad2a02150",
+    "3ff6752b3bc17190",
+    "94b310954b51c5be",
+    "3735f64c1ddba61b",
+    "8a312ff8bec32b66",
+    "f896d09ce2d85776",
+    "ac37e21847769568",
+    "cf15f43e89e84603",
+    "979b2b762be9225d",
+    "43c9c76931a5a300",
+    "489348dbbdc5e82e",
+    "2d3d780223f74181",
+    "85140ba2f1d02d23",
+    "48981e52655d8e72",
+    "3d7a0726cc9da97c",
+    "f54576962a93c585",
+    "18f61b0687b587bb",
+    "ef3a37175692bd32"
    ]
   },
   {
@@ -432,77 +474,11 @@
    ]
   },
   {
-   "sujet": "Beauvau de la sécurité privée",
-   "ids": [
-    "d88a57d5a1a99d1b",
-    "b8117f062c18a82e",
-    "0e25761a9fc865ff",
-    "d717824245994b48",
-    "2708556c34dbc099",
-    "8b4264af18b9a643",
-    "59930d1ba702e2d3",
-    "2b5a37e349c145c8",
-    "97df066d5d10be6b",
-    "465b68fb52614e63",
-    "609998e79413741a",
-    "edac8178fb52bcc3",
-    "a2b459f24af91092",
-    "e0f50143de43a4ae"
-   ]
-  },
-  {
-   "sujet": "Rachat d'ADT par Thrive Holdings et financement",
-   "ids": [
-    "75b14c8ad2a02150",
-    "3ff6752b3bc17190",
-    "94b310954b51c5be",
-    "8a312ff8bec32b66",
-    "f896d09ce2d85776",
-    "ac37e21847769568",
-    "bcc9af6f90ccdfd2",
-    "3735f64c1ddba61b",
-    "18f61b0687b587bb",
-    "cf15f43e89e84603",
-    "979b2b762be9225d",
-    "43c9c76931a5a300",
-    "489348dbbdc5e82e",
-    "2d3d780223f74181",
-    "85140ba2f1d02d23",
-    "48981e52655d8e72",
-    "3d7a0726cc9da97c",
-    "f54576962a93c585",
-    "ef3a37175692bd32"
-   ]
-  },
-  {
-   "sujet": "Microsoft alerte sur une cyberattaque contre les infrastructures vitales",
-   "ids": [
-    "984c0a6b37c6c7a6",
-    "371985509e59fc2d"
-   ]
-  },
-  {
    "sujet": "Piratage du fisc et mise en demeure de la CNIL",
    "ids": [
     "34b1fd158b5d7b85",
     "fc897af6d3281ea3",
     "19299426396b28eb"
-   ]
-  },
-  {
-   "sujet": "Grève des agents de sécurité à Naval Group Lorient",
-   "ids": [
-    "a66d5b587c3412ec",
-    "9be9520a8022f5b1"
-   ]
-  },
-  {
-   "sujet": "Grève des agents G4S au Royaume-Uni",
-   "ids": [
-    "f280c4ad88991439",
-    "e05428a03d0ccced",
-    "51752e895c3d735e",
-    "e9e0ed81f572426e"
    ]
   },
   {
@@ -513,17 +489,34 @@
    ]
   },
   {
-   "sujet": "Convention de sécurité du centre Jaude à Clermont-Ferrand",
+   "sujet": "Grève des agents G4S au Royaume-Uni",
    "ids": [
-    "83d01fda4f461940",
-    "c03bb1ffd9e4289e"
+    "e9e0ed81f572426e",
+    "f280c4ad88991439",
+    "e05428a03d0ccced",
+    "51752e895c3d735e"
    ]
   },
   {
-   "sujet": "Newsletter GPMSE sur INORIX",
+   "sujet": "Grève des agents de sécurité à Naval Group Lorient",
    "ids": [
-    "b0e001fbb1e47c7e",
-    "566205639c0dcaa3"
+    "a66d5b587c3412ec",
+    "9be9520a8022f5b1"
+   ]
+  },
+  {
+   "sujet": "Prévisions et mégatendances 2027 de la SIA",
+   "ids": [
+    "19b689f4d9b50695",
+    "a446d2e47838df96",
+    "e741046153142361"
+   ]
+  },
+  {
+   "sujet": "Négociations salariales de la branche prévention-sécurité",
+   "ids": [
+    "904897bb5f4a38ce",
+    "00e8043fe32d0ac3"
    ]
   },
   {
@@ -534,32 +527,29 @@
    ]
   },
   {
-   "sujet": "Vidéoprotection à TEMIS (Besançon)",
+   "sujet": "Quimperlé : vote sur la vidéoprotection de flux",
    "ids": [
-    "765226841462ff78",
-    "6d43a885ee2decd3",
-    "26531d1fe99e7676"
+    "ccee91ba84c4a39b",
+    "a87793fcea9f6a38",
+    "874171bdc1ec12dc",
+    "4991bb11d4d276ae",
+    "29d767ca024e82d6",
+    "c01106254406bbbb"
    ]
   },
   {
-   "sujet": "Vidéoprotection autour d'Aurillac",
+   "sujet": "Breil-sur-Roya : recours rejeté contre la vidéoprotection",
    "ids": [
-    "14da681f022748af",
-    "c7406d19e1fe0452"
+    "59085f39f9255768",
+    "847c7f424147e8bc",
+    "80ab798b077122e3"
    ]
   },
   {
-   "sujet": "Vidéoprotection à Pluguffan",
+   "sujet": "Inzinzac-Lochrist : caméras prévues en 2027",
    "ids": [
-    "987cfad10843b3e4",
-    "85c9f476ddd1d950"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection à Saint-Hilaire-du-Harcouët",
-   "ids": [
-    "5e637fe130e1a46e",
-    "1b0d052ff15f4bb5"
+    "21e1accd5ea3c688",
+    "54ee7849a942d5b8"
    ]
   },
   {
@@ -571,10 +561,46 @@
    ]
   },
   {
+   "sujet": "Vidéoprotection à Pluguffan",
+   "ids": [
+    "987cfad10843b3e4",
+    "85c9f476ddd1d950"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à TEMIS (Besançon)",
+   "ids": [
+    "765226841462ff78",
+    "6d43a885ee2decd3",
+    "26531d1fe99e7676"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Saint-Hilaire-du-Harcouët",
+   "ids": [
+    "5e637fe130e1a46e",
+    "1b0d052ff15f4bb5"
+   ]
+  },
+  {
    "sujet": "Vidéoprotection à Ducey",
    "ids": [
     "1f0c839cdf1af065",
     "e1d06150659244b3"
+   ]
+  },
+  {
+   "sujet": "Projet de 87 caméras à Eu (Seine-Maritime)",
+   "ids": [
+    "81744ffdae781b91",
+    "d70127a828562911"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection autour d'Aurillac",
+   "ids": [
+    "14da681f022748af",
+    "c7406d19e1fe0452"
    ]
   },
   {
@@ -594,31 +620,10 @@
    ]
   },
   {
-   "sujet": "Projet de 87 caméras à Eu (Seine-Maritime)",
+   "sujet": "Vidéosurveillance à Caen",
    "ids": [
-    "81744ffdae781b91",
-    "d70127a828562911"
-   ]
-  },
-  {
-   "sujet": "Remorques solaires IA pour un tournoi de golf à Garden City",
-   "ids": [
-    "5ba3bf56bd7b633d",
-    "acc3044fd69818a3"
-   ]
-  },
-  {
-   "sujet": "Rapport Genetec sur la sécurité physique",
-   "ids": [
-    "f1bb1f61843457a8",
-    "b985bcaad3309e35"
-   ]
-  },
-  {
-   "sujet": "Débat au Congrès américain sur la neutralisation des drones",
-   "ids": [
-    "f766f05b436278e7",
-    "701e9ea942ad6273"
+    "d8788868e3cc8e3a",
+    "b739a4d99b8c6550"
    ]
   },
   {
@@ -636,11 +641,10 @@
    ]
   },
   {
-   "sujet": "Prévisions et mégatendances 2027 de la SIA",
+   "sujet": "Convention de sécurité du centre Jaude à Clermont-Ferrand",
    "ids": [
-    "19b689f4d9b50695",
-    "a446d2e47838df96",
-    "e741046153142361"
+    "83d01fda4f461940",
+    "c03bb1ffd9e4289e"
    ]
   },
   {
@@ -651,17 +655,45 @@
    ]
   },
   {
-   "sujet": "Négociations salariales de la branche prévention-sécurité",
+   "sujet": "Débat au Congrès américain sur la neutralisation des drones",
    "ids": [
-    "904897bb5f4a38ce",
-    "00e8043fe32d0ac3"
+    "f766f05b436278e7",
+    "701e9ea942ad6273"
    ]
   },
   {
-   "sujet": "Vidéosurveillance à Caen",
+   "sujet": "Microsoft alerte sur une cyberattaque contre les infrastructures vitales",
    "ids": [
-    "d8788868e3cc8e3a",
-    "b739a4d99b8c6550"
+    "984c0a6b37c6c7a6",
+    "371985509e59fc2d"
+   ]
+  },
+  {
+   "sujet": "Rapport Genetec sur la sécurité physique",
+   "ids": [
+    "f1bb1f61843457a8",
+    "b985bcaad3309e35"
+   ]
+  },
+  {
+   "sujet": "Remorques solaires IA pour un tournoi de golf à Garden City",
+   "ids": [
+    "5ba3bf56bd7b633d",
+    "acc3044fd69818a3"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Ergué-Gabéric",
+   "ids": [
+    "53258f83d25a83d6",
+    "021753cf8719401a"
+   ]
+  },
+  {
+   "sujet": "Agents de sécurité privée à Trèbes et palpations",
+   "ids": [
+    "d15b14a1cc963e5d",
+    "589522372abf9153"
    ]
   }
  ]
