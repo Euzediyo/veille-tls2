@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18",
+ "maj": "2026-12-19",
  "version": 2,
  "groupes": [
   {
@@ -375,6 +375,57 @@
    ]
   },
   {
+   "sujet": "Rumeur de rachat de Verisure par CVC",
+   "ids": [
+    "cedd677bbf3158df",
+    "541f610172880e8f",
+    "8f6086b127de155d",
+    "a1facf02c2ceb234",
+    "082899c7839a8b82",
+    "ef318a0ce3280f37",
+    "c2725d2a7ce8aaa4",
+    "5e98a06b278b24de",
+    "5e1f6d65420c4fce",
+    "ad3566643180a2bc",
+    "d85f47ae14d86e40",
+    "3386452fbfd3c210",
+    "a7af68fff4a2c043"
+   ]
+  },
+  {
+   "sujet": "Procès de Gims le 4 mai 2027",
+   "ids": [
+    "8cdee812c79059d9",
+    "cd7548d2fb4b66cc",
+    "2d126c02277b62a9",
+    "9a22b58dea3e223e"
+   ]
+  },
+  {
+   "sujet": "Rachat d'ADT par Thrive Holdings et financement",
+   "ids": [
+    "5ca8b94479eeceed",
+    "75b14c8ad2a02150",
+    "3ff6752b3bc17190",
+    "94b310954b51c5be",
+    "cf15f43e89e84603",
+    "3735f64c1ddba61b",
+    "979b2b762be9225d",
+    "43c9c76931a5a300",
+    "489348dbbdc5e82e",
+    "ef3a37175692bd32",
+    "8a312ff8bec32b66",
+    "f896d09ce2d85776",
+    "2d3d780223f74181",
+    "85140ba2f1d02d23",
+    "48981e52655d8e72",
+    "3d7a0726cc9da97c",
+    "f54576962a93c585",
+    "18f61b0687b587bb",
+    "ac37e21847769568"
+   ]
+  },
+  {
    "sujet": "Cyberattaque des systèmes de froid des supermarchés et sanctions de l'UE contre des Iraniens",
    "ids": [
     "395d088a462afff0",
@@ -384,32 +435,34 @@
     "22435d8cef6f7839",
     "90fb72e29e81b43c",
     "504321f742d91ce2",
+    "6d24d44facdd08c8",
+    "bf6724dac4a1b866",
     "36dc659f263e8742",
     "eaec1106ae328b33",
     "d2cd596afcd733bc",
-    "bf6724dac4a1b866",
     "162a1ea90efc2d22",
-    "6d24d44facdd08c8",
     "c242c49a8042341e",
     "e1e0677f47468a59",
     "591b017b81649499",
     "9ec9d32946fd9b31",
     "67ab96edcc7ff718",
+    "1a571395eaaffe10",
     "021871fedcfe047a",
     "2f0e52da5fc7a822",
-    "1a571395eaaffe10",
     "883bcea7a8b52bdd",
     "d85503e75dd3cfa5",
-    "61a576410c7282a3"
+    "b87eeead312dda11"
    ]
   },
   {
-   "sujet": "Cyberattaque contre Woolworths",
+   "sujet": "Cyberattaque contre Woolworths en Australie",
    "ids": [
+    "21fc5eae2b3d1a9c",
+    "aa82d46e8c76f4af",
+    "25fa8923b592f207",
     "6aac6fc88ba69bf3",
     "598833dbd3b84214",
-    "6118f86d21864d72",
-    "25fa8923b592f207"
+    "6118f86d21864d72"
    ]
   },
   {
@@ -431,34 +484,134 @@
     "59930d1ba702e2d3",
     "2b5a37e349c145c8",
     "97df066d5d10be6b",
-    "a2b459f24af91092",
-    "609998e79413741a",
+    "465b68fb52614e63",
     "edac8178fb52bcc3",
-    "e0f50143de43a4ae",
-    "465b68fb52614e63"
+    "609998e79413741a",
+    "a2b459f24af91092",
+    "e0f50143de43a4ae"
    ]
   },
   {
-   "sujet": "Rachat d'ADT par Thrive Holdings et financement",
+   "sujet": "Breil-sur-Roya : recours rejeté contre la vidéoprotection",
    "ids": [
-    "75b14c8ad2a02150",
-    "3ff6752b3bc17190",
-    "94b310954b51c5be",
-    "3735f64c1ddba61b",
-    "8a312ff8bec32b66",
-    "f896d09ce2d85776",
-    "ac37e21847769568",
-    "cf15f43e89e84603",
-    "979b2b762be9225d",
-    "43c9c76931a5a300",
-    "489348dbbdc5e82e",
-    "2d3d780223f74181",
-    "85140ba2f1d02d23",
-    "48981e52655d8e72",
-    "3d7a0726cc9da97c",
-    "f54576962a93c585",
-    "18f61b0687b587bb",
-    "ef3a37175692bd32"
+    "59085f39f9255768",
+    "847c7f424147e8bc",
+    "80ab798b077122e3"
+   ]
+  },
+  {
+   "sujet": "Quimperlé : vote sur la vidéoprotection de flux",
+   "ids": [
+    "ccee91ba84c4a39b",
+    "a87793fcea9f6a38",
+    "874171bdc1ec12dc",
+    "4991bb11d4d276ae",
+    "29d767ca024e82d6",
+    "c01106254406bbbb"
+   ]
+  },
+  {
+   "sujet": "Inzinzac-Lochrist : caméras prévues en 2027",
+   "ids": [
+    "21e1accd5ea3c688",
+    "54ee7849a942d5b8"
+   ]
+  },
+  {
+   "sujet": "Prévisions et mégatendances 2027 de la SIA",
+   "ids": [
+    "19b689f4d9b50695",
+    "a446d2e47838df96",
+    "e741046153142361"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Pluguffan",
+   "ids": [
+    "987cfad10843b3e4",
+    "85c9f476ddd1d950"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection dans la zone de TEMIS (Besançon)",
+   "ids": [
+    "765226841462ff78",
+    "6d43a885ee2decd3",
+    "26531d1fe99e7676"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection autour d'Aurillac",
+   "ids": [
+    "14da681f022748af",
+    "c7406d19e1fe0452"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Chelles",
+   "ids": [
+    "74fced54d6c713fe",
+    "353bca65b5d545c5",
+    "8c64aae8d4ab4f06"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Saint-Hilaire-du-Harcouët",
+   "ids": [
+    "5e637fe130e1a46e",
+    "1b0d052ff15f4bb5"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Ducey",
+   "ids": [
+    "1f0c839cdf1af065",
+    "e1d06150659244b3"
+   ]
+  },
+  {
+   "sujet": "Conseil municipal de Cahors et vidéoprotection",
+   "ids": [
+    "a3ae974338afc5df",
+    "dcd709e1fc30ec7f",
+    "385f9a06670ce064"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Saint-Vougay",
+   "ids": [
+    "b20ef061f6d9394f",
+    "85eb6c0675736db6"
+   ]
+  },
+  {
+   "sujet": "Vidéosurveillance à Caen",
+   "ids": [
+    "d8788868e3cc8e3a",
+    "b739a4d99b8c6550"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Ergué-Gabéric",
+   "ids": [
+    "53258f83d25a83d6",
+    "021753cf8719401a"
+   ]
+  },
+  {
+   "sujet": "Grève des agents de sécurité à Naval Group Lorient",
+   "ids": [
+    "a66d5b587c3412ec",
+    "9be9520a8022f5b1"
+   ]
+  },
+  {
+   "sujet": "Grève des agents G4S au Royaume-Uni",
+   "ids": [
+    "e9e0ed81f572426e",
+    "f280c4ad88991439",
+    "e05428a03d0ccced",
+    "51752e895c3d735e"
    ]
   },
   {
@@ -471,6 +624,13 @@
     "f8a850c4fb83a26c",
     "c5e6b006f3f020b2",
     "ef73e1fd6404c16f"
+   ]
+  },
+  {
+   "sujet": "Microsoft alerte sur une cyberattaque contre les infrastructures vitales",
+   "ids": [
+    "984c0a6b37c6c7a6",
+    "371985509e59fc2d"
    ]
   },
   {
@@ -489,162 +649,10 @@
    ]
   },
   {
-   "sujet": "Grève des agents G4S au Royaume-Uni",
+   "sujet": "Rapport Genetec sur la sécurité physique",
    "ids": [
-    "e9e0ed81f572426e",
-    "f280c4ad88991439",
-    "e05428a03d0ccced",
-    "51752e895c3d735e"
-   ]
-  },
-  {
-   "sujet": "Grève des agents de sécurité à Naval Group Lorient",
-   "ids": [
-    "a66d5b587c3412ec",
-    "9be9520a8022f5b1"
-   ]
-  },
-  {
-   "sujet": "Prévisions et mégatendances 2027 de la SIA",
-   "ids": [
-    "19b689f4d9b50695",
-    "a446d2e47838df96",
-    "e741046153142361"
-   ]
-  },
-  {
-   "sujet": "Négociations salariales de la branche prévention-sécurité",
-   "ids": [
-    "904897bb5f4a38ce",
-    "00e8043fe32d0ac3"
-   ]
-  },
-  {
-   "sujet": "Départ à la retraite de Jim McMullen (COPS Monitoring)",
-   "ids": [
-    "07410743aab5f6ab",
-    "a9ad1d0495cc89bd"
-   ]
-  },
-  {
-   "sujet": "Quimperlé : vote sur la vidéoprotection de flux",
-   "ids": [
-    "ccee91ba84c4a39b",
-    "a87793fcea9f6a38",
-    "874171bdc1ec12dc",
-    "4991bb11d4d276ae",
-    "29d767ca024e82d6",
-    "c01106254406bbbb"
-   ]
-  },
-  {
-   "sujet": "Breil-sur-Roya : recours rejeté contre la vidéoprotection",
-   "ids": [
-    "59085f39f9255768",
-    "847c7f424147e8bc",
-    "80ab798b077122e3"
-   ]
-  },
-  {
-   "sujet": "Inzinzac-Lochrist : caméras prévues en 2027",
-   "ids": [
-    "21e1accd5ea3c688",
-    "54ee7849a942d5b8"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection à Chelles",
-   "ids": [
-    "74fced54d6c713fe",
-    "353bca65b5d545c5",
-    "8c64aae8d4ab4f06"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection à Pluguffan",
-   "ids": [
-    "987cfad10843b3e4",
-    "85c9f476ddd1d950"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection à TEMIS (Besançon)",
-   "ids": [
-    "765226841462ff78",
-    "6d43a885ee2decd3",
-    "26531d1fe99e7676"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection à Saint-Hilaire-du-Harcouët",
-   "ids": [
-    "5e637fe130e1a46e",
-    "1b0d052ff15f4bb5"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection à Ducey",
-   "ids": [
-    "1f0c839cdf1af065",
-    "e1d06150659244b3"
-   ]
-  },
-  {
-   "sujet": "Projet de 87 caméras à Eu (Seine-Maritime)",
-   "ids": [
-    "81744ffdae781b91",
-    "d70127a828562911"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection autour d'Aurillac",
-   "ids": [
-    "14da681f022748af",
-    "c7406d19e1fe0452"
-   ]
-  },
-  {
-   "sujet": "Conseil municipal de Cahors et vidéoprotection",
-   "ids": [
-    "a3ae974338afc5df",
-    "dcd709e1fc30ec7f",
-    "385f9a06670ce064"
-   ]
-  },
-  {
-   "sujet": "Annulation du bouclier de sécurité régional en Île-de-France",
-   "ids": [
-    "a8f793d6e8a8d774",
-    "fa8622da246a6bb7",
-    "c9c7a3f676fba552"
-   ]
-  },
-  {
-   "sujet": "Vidéosurveillance à Caen",
-   "ids": [
-    "d8788868e3cc8e3a",
-    "b739a4d99b8c6550"
-   ]
-  },
-  {
-   "sujet": "PSB Industries et la télésurveillance à distance",
-   "ids": [
-    "5f00aa3eb539e1ad",
-    "c4c3e09c9c4fc119"
-   ]
-  },
-  {
-   "sujet": "Bell et a.p.i. Alarm : services de sécurité pour petites entreprises",
-   "ids": [
-    "da6b6aff6b7919b9",
-    "360d797b715c1066"
-   ]
-  },
-  {
-   "sujet": "Convention de sécurité du centre Jaude à Clermont-Ferrand",
-   "ids": [
-    "83d01fda4f461940",
-    "c03bb1ffd9e4289e"
+    "f1bb1f61843457a8",
+    "b985bcaad3309e35"
    ]
   },
   {
@@ -662,17 +670,10 @@
    ]
   },
   {
-   "sujet": "Microsoft alerte sur une cyberattaque contre les infrastructures vitales",
+   "sujet": "Bell et a.p.i. Alarm : services de sécurité pour petites entreprises",
    "ids": [
-    "984c0a6b37c6c7a6",
-    "371985509e59fc2d"
-   ]
-  },
-  {
-   "sujet": "Rapport Genetec sur la sécurité physique",
-   "ids": [
-    "f1bb1f61843457a8",
-    "b985bcaad3309e35"
+    "da6b6aff6b7919b9",
+    "360d797b715c1066"
    ]
   },
   {
@@ -683,17 +684,52 @@
    ]
   },
   {
-   "sujet": "Vidéoprotection à Ergué-Gabéric",
-   "ids": [
-    "53258f83d25a83d6",
-    "021753cf8719401a"
-   ]
-  },
-  {
    "sujet": "Agents de sécurité privée à Trèbes et palpations",
    "ids": [
     "d15b14a1cc963e5d",
     "589522372abf9153"
+   ]
+  },
+  {
+   "sujet": "Annulation du bouclier de sécurité régional en Île-de-France",
+   "ids": [
+    "a8f793d6e8a8d774",
+    "fa8622da246a6bb7"
+   ]
+  },
+  {
+   "sujet": "Convention de sécurité du centre Jaude à Clermont-Ferrand",
+   "ids": [
+    "83d01fda4f461940",
+    "c03bb1ffd9e4289e"
+   ]
+  },
+  {
+   "sujet": "Départ à la retraite de Jim McMullen (COPS Monitoring)",
+   "ids": [
+    "07410743aab5f6ab",
+    "a9ad1d0495cc89bd"
+   ]
+  },
+  {
+   "sujet": "PSB Industries et la télésurveillance à distance",
+   "ids": [
+    "5f00aa3eb539e1ad",
+    "c4c3e09c9c4fc119"
+   ]
+  },
+  {
+   "sujet": "Projet de 87 caméras à Eu (Seine-Maritime)",
+   "ids": [
+    "81744ffdae781b91",
+    "d70127a828562911"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Bruz",
+   "ids": [
+    "35f2f9a30bdb59ec",
+    "65a856a85b441330"
    ]
   }
  ]
