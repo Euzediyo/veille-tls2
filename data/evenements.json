@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19",
+ "maj": "2026-12-20",
  "version": 2,
  "groupes": [
   {
@@ -375,8 +375,39 @@
    ]
   },
   {
+   "sujet": "Conseil municipal de Cahors et vidéoprotection",
+   "ids": [
+    "a3ae974338afc5df",
+    "dcd709e1fc30ec7f",
+    "385f9a06670ce064"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Ergué-Gabéric",
+   "ids": [
+    "53258f83d25a83d6",
+    "021753cf8719401a"
+   ]
+  },
+  {
+   "sujet": "Remorques solaires IA pour un tournoi de golf à Garden City",
+   "ids": [
+    "5ba3bf56bd7b633d",
+    "acc3044fd69818a3"
+   ]
+  },
+  {
+   "sujet": "Annulation du bouclier de sécurité régional en Île-de-France",
+   "ids": [
+    "a8f793d6e8a8d774",
+    "fa8622da246a6bb7"
+   ]
+  },
+  {
    "sujet": "Rumeur de rachat de Verisure par CVC",
    "ids": [
+    "56443a2ecdb829e9",
+    "70607da91332ae9c",
     "cedd677bbf3158df",
     "541f610172880e8f",
     "8f6086b127de155d",
@@ -395,6 +426,7 @@
   {
    "sujet": "Procès de Gims le 4 mai 2027",
    "ids": [
+    "5f70be66cfc6edeb",
     "8cdee812c79059d9",
     "cd7548d2fb4b66cc",
     "2d126c02277b62a9",
@@ -409,11 +441,11 @@
     "3ff6752b3bc17190",
     "94b310954b51c5be",
     "cf15f43e89e84603",
-    "3735f64c1ddba61b",
     "979b2b762be9225d",
     "43c9c76931a5a300",
     "489348dbbdc5e82e",
     "ef3a37175692bd32",
+    "3735f64c1ddba61b",
     "8a312ff8bec32b66",
     "f896d09ce2d85776",
     "2d3d780223f74181",
@@ -421,79 +453,13 @@
     "48981e52655d8e72",
     "3d7a0726cc9da97c",
     "f54576962a93c585",
-    "18f61b0687b587bb",
     "ac37e21847769568"
-   ]
-  },
-  {
-   "sujet": "Cyberattaque des systèmes de froid des supermarchés et sanctions de l'UE contre des Iraniens",
-   "ids": [
-    "395d088a462afff0",
-    "e2ec454b98ad66cd",
-    "f9dd8a924618604c",
-    "2fca1db38ae2ff56",
-    "22435d8cef6f7839",
-    "90fb72e29e81b43c",
-    "504321f742d91ce2",
-    "6d24d44facdd08c8",
-    "bf6724dac4a1b866",
-    "36dc659f263e8742",
-    "eaec1106ae328b33",
-    "d2cd596afcd733bc",
-    "162a1ea90efc2d22",
-    "c242c49a8042341e",
-    "e1e0677f47468a59",
-    "591b017b81649499",
-    "9ec9d32946fd9b31",
-    "67ab96edcc7ff718",
-    "1a571395eaaffe10",
-    "021871fedcfe047a",
-    "2f0e52da5fc7a822",
-    "883bcea7a8b52bdd",
-    "d85503e75dd3cfa5",
-    "b87eeead312dda11"
-   ]
-  },
-  {
-   "sujet": "Cyberattaque contre Woolworths en Australie",
-   "ids": [
-    "21fc5eae2b3d1a9c",
-    "aa82d46e8c76f4af",
-    "25fa8923b592f207",
-    "6aac6fc88ba69bf3",
-    "598833dbd3b84214",
-    "6118f86d21864d72"
-   ]
-  },
-  {
-   "sujet": "Cyberattaque contre Atlas Copco",
-   "ids": [
-    "75f2f19b3e186741",
-    "dfc7de7213a96566"
-   ]
-  },
-  {
-   "sujet": "Beauvau de la sécurité privée",
-   "ids": [
-    "d88a57d5a1a99d1b",
-    "b8117f062c18a82e",
-    "0e25761a9fc865ff",
-    "d717824245994b48",
-    "2708556c34dbc099",
-    "8b4264af18b9a643",
-    "59930d1ba702e2d3",
-    "2b5a37e349c145c8",
-    "97df066d5d10be6b",
-    "465b68fb52614e63",
-    "edac8178fb52bcc3",
-    "609998e79413741a",
-    "a2b459f24af91092",
-    "e0f50143de43a4ae"
    ]
   },
   {
    "sujet": "Breil-sur-Roya : recours rejeté contre la vidéoprotection",
    "ids": [
+    "79c80bb9d5ac5de1",
     "59085f39f9255768",
     "847c7f424147e8bc",
     "80ab798b077122e3"
@@ -511,111 +477,72 @@
    ]
   },
   {
-   "sujet": "Inzinzac-Lochrist : caméras prévues en 2027",
+   "sujet": "Cyberattaque des systèmes de froid des supermarchés et sanctions de l'UE contre des Iraniens",
    "ids": [
-    "21e1accd5ea3c688",
-    "54ee7849a942d5b8"
+    "395d088a462afff0",
+    "e2ec454b98ad66cd",
+    "f9dd8a924618604c",
+    "2fca1db38ae2ff56",
+    "6d24d44facdd08c8",
+    "e1e0677f47468a59",
+    "591b017b81649499",
+    "9ec9d32946fd9b31",
+    "67ab96edcc7ff718",
+    "021871fedcfe047a",
+    "2f0e52da5fc7a822",
+    "1a571395eaaffe10",
+    "883bcea7a8b52bdd",
+    "d85503e75dd3cfa5",
+    "b87eeead312dda11",
+    "c242c49a8042341e",
+    "bf6724dac4a1b866",
+    "22435d8cef6f7839",
+    "90fb72e29e81b43c",
+    "504321f742d91ce2",
+    "162a1ea90efc2d22",
+    "d2cd596afcd733bc",
+    "36dc659f263e8742",
+    "eaec1106ae328b33"
    ]
   },
   {
-   "sujet": "Prévisions et mégatendances 2027 de la SIA",
+   "sujet": "Cyberattaque contre Woolworths en Australie",
    "ids": [
-    "19b689f4d9b50695",
-    "a446d2e47838df96",
-    "e741046153142361"
+    "21fc5eae2b3d1a9c",
+    "aa82d46e8c76f4af",
+    "6aac6fc88ba69bf3",
+    "598833dbd3b84214",
+    "25fa8923b592f207",
+    "6118f86d21864d72"
    ]
   },
   {
-   "sujet": "Vidéoprotection à Pluguffan",
+   "sujet": "Beauvau de la sécurité privée",
    "ids": [
-    "987cfad10843b3e4",
-    "85c9f476ddd1d950"
+    "d88a57d5a1a99d1b",
+    "b8117f062c18a82e",
+    "0e25761a9fc865ff",
+    "d717824245994b48",
+    "2708556c34dbc099",
+    "8b4264af18b9a643",
+    "59930d1ba702e2d3",
+    "2b5a37e349c145c8",
+    "97df066d5d10be6b",
+    "a2b459f24af91092",
+    "609998e79413741a",
+    "edac8178fb52bcc3",
+    "e0f50143de43a4ae"
    ]
   },
   {
-   "sujet": "Vidéoprotection dans la zone de TEMIS (Besançon)",
+   "sujet": "Nomination de Rémi Bastille à la direction du CNAPS",
    "ids": [
-    "765226841462ff78",
-    "6d43a885ee2decd3",
-    "26531d1fe99e7676"
+    "adaa316f84c4d64a",
+    "0e1ecb0dd908ad39"
    ]
   },
   {
-   "sujet": "Vidéoprotection autour d'Aurillac",
-   "ids": [
-    "14da681f022748af",
-    "c7406d19e1fe0452"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection à Chelles",
-   "ids": [
-    "74fced54d6c713fe",
-    "353bca65b5d545c5",
-    "8c64aae8d4ab4f06"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection à Saint-Hilaire-du-Harcouët",
-   "ids": [
-    "5e637fe130e1a46e",
-    "1b0d052ff15f4bb5"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection à Ducey",
-   "ids": [
-    "1f0c839cdf1af065",
-    "e1d06150659244b3"
-   ]
-  },
-  {
-   "sujet": "Conseil municipal de Cahors et vidéoprotection",
-   "ids": [
-    "a3ae974338afc5df",
-    "dcd709e1fc30ec7f",
-    "385f9a06670ce064"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection à Saint-Vougay",
-   "ids": [
-    "b20ef061f6d9394f",
-    "85eb6c0675736db6"
-   ]
-  },
-  {
-   "sujet": "Vidéosurveillance à Caen",
-   "ids": [
-    "d8788868e3cc8e3a",
-    "b739a4d99b8c6550"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection à Ergué-Gabéric",
-   "ids": [
-    "53258f83d25a83d6",
-    "021753cf8719401a"
-   ]
-  },
-  {
-   "sujet": "Grève des agents de sécurité à Naval Group Lorient",
-   "ids": [
-    "a66d5b587c3412ec",
-    "9be9520a8022f5b1"
-   ]
-  },
-  {
-   "sujet": "Grève des agents G4S au Royaume-Uni",
-   "ids": [
-    "e9e0ed81f572426e",
-    "f280c4ad88991439",
-    "e05428a03d0ccced",
-    "51752e895c3d735e"
-   ]
-  },
-  {
-   "sujet": "Le Royaume-Uni attribue à l'Iran une cyberattaque industrielle de juillet",
+   "sujet": "Le Royaume-Uni attribue à l'Iran une cyberattaque industrielle",
    "ids": [
     "854d8a7c040819b3",
     "5ccba6d41a239860",
@@ -624,6 +551,13 @@
     "f8a850c4fb83a26c",
     "c5e6b006f3f020b2",
     "ef73e1fd6404c16f"
+   ]
+  },
+  {
+   "sujet": "Cyberattaque contre Atlas Copco",
+   "ids": [
+    "75f2f19b3e186741",
+    "dfc7de7213a96566"
    ]
   },
   {
@@ -642,24 +576,27 @@
    ]
   },
   {
-   "sujet": "Nomination de Rémi Bastille à la direction du CNAPS",
+   "sujet": "Grève des agents G4S au Royaume-Uni",
    "ids": [
-    "adaa316f84c4d64a",
-    "0e1ecb0dd908ad39"
+    "e9e0ed81f572426e",
+    "f280c4ad88991439",
+    "e05428a03d0ccced",
+    "51752e895c3d735e"
    ]
   },
   {
-   "sujet": "Rapport Genetec sur la sécurité physique",
+   "sujet": "Grève des agents de sécurité à Naval Group Lorient",
    "ids": [
-    "f1bb1f61843457a8",
-    "b985bcaad3309e35"
+    "a66d5b587c3412ec",
+    "9be9520a8022f5b1"
    ]
   },
   {
-   "sujet": "Vulnérabilités Home Assistant (orjson)",
+   "sujet": "Mégatendances et prévisions 2027 de la SIA",
    "ids": [
-    "cba0fd523f184f1c",
-    "80247e4053c80278"
+    "19b689f4d9b50695",
+    "a446d2e47838df96",
+    "e741046153142361"
    ]
   },
   {
@@ -670,41 +607,6 @@
    ]
   },
   {
-   "sujet": "Bell et a.p.i. Alarm : services de sécurité pour petites entreprises",
-   "ids": [
-    "da6b6aff6b7919b9",
-    "360d797b715c1066"
-   ]
-  },
-  {
-   "sujet": "Remorques solaires IA pour un tournoi de golf à Garden City",
-   "ids": [
-    "5ba3bf56bd7b633d",
-    "acc3044fd69818a3"
-   ]
-  },
-  {
-   "sujet": "Agents de sécurité privée à Trèbes et palpations",
-   "ids": [
-    "d15b14a1cc963e5d",
-    "589522372abf9153"
-   ]
-  },
-  {
-   "sujet": "Annulation du bouclier de sécurité régional en Île-de-France",
-   "ids": [
-    "a8f793d6e8a8d774",
-    "fa8622da246a6bb7"
-   ]
-  },
-  {
-   "sujet": "Convention de sécurité du centre Jaude à Clermont-Ferrand",
-   "ids": [
-    "83d01fda4f461940",
-    "c03bb1ffd9e4289e"
-   ]
-  },
-  {
    "sujet": "Départ à la retraite de Jim McMullen (COPS Monitoring)",
    "ids": [
     "07410743aab5f6ab",
@@ -712,10 +614,68 @@
    ]
   },
   {
-   "sujet": "PSB Industries et la télésurveillance à distance",
+   "sujet": "Vidéoprotection à Saint-Vougay",
    "ids": [
-    "5f00aa3eb539e1ad",
-    "c4c3e09c9c4fc119"
+    "b20ef061f6d9394f",
+    "85eb6c0675736db6"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Bruz",
+   "ids": [
+    "35f2f9a30bdb59ec",
+    "65a856a85b441330"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Pluguffan",
+   "ids": [
+    "987cfad10843b3e4",
+    "85c9f476ddd1d950"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Saint-Hilaire-du-Harcouët",
+   "ids": [
+    "5e637fe130e1a46e",
+    "1b0d052ff15f4bb5"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Ducey",
+   "ids": [
+    "1f0c839cdf1af065",
+    "e1d06150659244b3"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Chelles",
+   "ids": [
+    "74fced54d6c713fe",
+    "353bca65b5d545c5",
+    "8c64aae8d4ab4f06"
+   ]
+  },
+  {
+   "sujet": "Vidéosurveillance à Caen",
+   "ids": [
+    "d8788868e3cc8e3a",
+    "b739a4d99b8c6550"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection autour d'Aurillac",
+   "ids": [
+    "14da681f022748af",
+    "c7406d19e1fe0452"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection dans la zone de TEMIS (Besançon)",
+   "ids": [
+    "765226841462ff78",
+    "6d43a885ee2decd3",
+    "26531d1fe99e7676"
    ]
   },
   {
@@ -726,10 +686,38 @@
    ]
   },
   {
-   "sujet": "Vidéoprotection à Bruz",
+   "sujet": "Caméras de vidéoprotection à Inzinzac-Lochrist",
    "ids": [
-    "35f2f9a30bdb59ec",
-    "65a856a85b441330"
+    "21e1accd5ea3c688",
+    "54ee7849a942d5b8"
+   ]
+  },
+  {
+   "sujet": "Dix caméras de vidéoprotection à Houlgate",
+   "ids": [
+    "b2f64e0184c9395f",
+    "48f1c8298f201dea"
+   ]
+  },
+  {
+   "sujet": "Convention de sécurité du centre Jaude à Clermont-Ferrand",
+   "ids": [
+    "83d01fda4f461940",
+    "c03bb1ffd9e4289e"
+   ]
+  },
+  {
+   "sujet": "Agents de sécurité privée à Trèbes et palpations",
+   "ids": [
+    "d15b14a1cc963e5d",
+    "589522372abf9153"
+   ]
+  },
+  {
+   "sujet": "Nigeria : sécurité privée et tribunal de l'Oyo",
+   "ids": [
+    "cdc9443f4e3688cb",
+    "a8a7cbe648ce518a"
    ]
   }
  ]
