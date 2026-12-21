@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20",
+ "maj": "2026-12-21",
  "version": 2,
  "groupes": [
   {
@@ -404,33 +404,82 @@
    ]
   },
   {
+   "sujet": "Le Royaume-Uni attribue à l'Iran une cyberattaque industrielle",
+   "ids": [
+    "854d8a7c040819b3",
+    "5ccba6d41a239860",
+    "b5a94796222e2226",
+    "8ce80abac497e25c",
+    "f8a850c4fb83a26c",
+    "c5e6b006f3f020b2",
+    "ef73e1fd6404c16f"
+   ]
+  },
+  {
+   "sujet": "Cyberattaque des systèmes de froid des supermarchés et sanctions de l'UE contre des Iraniens",
+   "ids": [
+    "395d088a462afff0",
+    "e2ec454b98ad66cd",
+    "f9dd8a924618604c",
+    "2fca1db38ae2ff56",
+    "22435d8cef6f7839",
+    "90fb72e29e81b43c",
+    "504321f742d91ce2",
+    "36dc659f263e8742",
+    "eaec1106ae328b33",
+    "d2cd596afcd733bc",
+    "bf6724dac4a1b866",
+    "162a1ea90efc2d22",
+    "c242c49a8042341e",
+    "b87eeead312dda11",
+    "6d24d44facdd08c8",
+    "1a571395eaaffe10",
+    "021871fedcfe047a",
+    "2f0e52da5fc7a822",
+    "9ec9d32946fd9b31",
+    "67ab96edcc7ff718",
+    "883bcea7a8b52bdd",
+    "d85503e75dd3cfa5",
+    "e1e0677f47468a59",
+    "591b017b81649499",
+    "d15b14a1cc963e5d"
+   ]
+  },
+  {
+   "sujet": "Cyberattaque contre Woolworths en Australie",
+   "ids": [
+    "25fa8923b592f207",
+    "aa82d46e8c76f4af",
+    "21fc5eae2b3d1a9c",
+    "6aac6fc88ba69bf3",
+    "598833dbd3b84214"
+   ]
+  },
+  {
+   "sujet": "Cyberattaque contre Atlas Copco",
+   "ids": [
+    "75f2f19b3e186741",
+    "dfc7de7213a96566"
+   ]
+  },
+  {
    "sujet": "Rumeur de rachat de Verisure par CVC",
    "ids": [
     "56443a2ecdb829e9",
     "70607da91332ae9c",
-    "cedd677bbf3158df",
-    "541f610172880e8f",
     "8f6086b127de155d",
-    "a1facf02c2ceb234",
     "082899c7839a8b82",
     "ef318a0ce3280f37",
     "c2725d2a7ce8aaa4",
+    "cedd677bbf3158df",
+    "541f610172880e8f",
+    "a1facf02c2ceb234",
     "5e98a06b278b24de",
     "5e1f6d65420c4fce",
     "ad3566643180a2bc",
     "d85f47ae14d86e40",
     "3386452fbfd3c210",
     "a7af68fff4a2c043"
-   ]
-  },
-  {
-   "sujet": "Procès de Gims le 4 mai 2027",
-   "ids": [
-    "5f70be66cfc6edeb",
-    "8cdee812c79059d9",
-    "cd7548d2fb4b66cc",
-    "2d126c02277b62a9",
-    "9a22b58dea3e223e"
    ]
   },
   {
@@ -441,19 +490,20 @@
     "3ff6752b3bc17190",
     "94b310954b51c5be",
     "cf15f43e89e84603",
-    "979b2b762be9225d",
-    "43c9c76931a5a300",
-    "489348dbbdc5e82e",
-    "ef3a37175692bd32",
-    "3735f64c1ddba61b",
     "8a312ff8bec32b66",
     "f896d09ce2d85776",
-    "2d3d780223f74181",
-    "85140ba2f1d02d23",
-    "48981e52655d8e72",
-    "3d7a0726cc9da97c",
-    "f54576962a93c585",
     "ac37e21847769568"
+   ]
+  },
+  {
+   "sujet": "Procès de Gims le 4 mai 2027",
+   "ids": [
+    "5f70be66cfc6edeb",
+    "8cdee812c79059d9",
+    "cd7548d2fb4b66cc",
+    "2d126c02277b62a9",
+    "9a22b58dea3e223e",
+    "5e2eed86476b4397"
    ]
   },
   {
@@ -477,43 +527,24 @@
    ]
   },
   {
-   "sujet": "Cyberattaque des systèmes de froid des supermarchés et sanctions de l'UE contre des Iraniens",
+   "sujet": "Dix caméras de vidéoprotection à Houlgate",
    "ids": [
-    "395d088a462afff0",
-    "e2ec454b98ad66cd",
-    "f9dd8a924618604c",
-    "2fca1db38ae2ff56",
-    "6d24d44facdd08c8",
-    "e1e0677f47468a59",
-    "591b017b81649499",
-    "9ec9d32946fd9b31",
-    "67ab96edcc7ff718",
-    "021871fedcfe047a",
-    "2f0e52da5fc7a822",
-    "1a571395eaaffe10",
-    "883bcea7a8b52bdd",
-    "d85503e75dd3cfa5",
-    "b87eeead312dda11",
-    "c242c49a8042341e",
-    "bf6724dac4a1b866",
-    "22435d8cef6f7839",
-    "90fb72e29e81b43c",
-    "504321f742d91ce2",
-    "162a1ea90efc2d22",
-    "d2cd596afcd733bc",
-    "36dc659f263e8742",
-    "eaec1106ae328b33"
+    "b2f64e0184c9395f",
+    "48f1c8298f201dea"
    ]
   },
   {
-   "sujet": "Cyberattaque contre Woolworths en Australie",
+   "sujet": "Vidéoprotection à Saint-Vougay",
    "ids": [
-    "21fc5eae2b3d1a9c",
-    "aa82d46e8c76f4af",
-    "6aac6fc88ba69bf3",
-    "598833dbd3b84214",
-    "25fa8923b592f207",
-    "6118f86d21864d72"
+    "b20ef061f6d9394f",
+    "85eb6c0675736db6"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Bruz",
+   "ids": [
+    "35f2f9a30bdb59ec",
+    "65a856a85b441330"
    ]
   },
   {
@@ -526,62 +557,25 @@
     "2708556c34dbc099",
     "8b4264af18b9a643",
     "59930d1ba702e2d3",
-    "2b5a37e349c145c8",
-    "97df066d5d10be6b",
-    "a2b459f24af91092",
     "609998e79413741a",
     "edac8178fb52bcc3",
-    "e0f50143de43a4ae"
+    "a2b459f24af91092",
+    "2b5a37e349c145c8",
+    "97df066d5d10be6b"
    ]
   },
   {
-   "sujet": "Nomination de Rémi Bastille à la direction du CNAPS",
+   "sujet": "Nigeria : sécurité privée et tribunal de l'Oyo",
    "ids": [
-    "adaa316f84c4d64a",
-    "0e1ecb0dd908ad39"
-   ]
-  },
-  {
-   "sujet": "Le Royaume-Uni attribue à l'Iran une cyberattaque industrielle",
-   "ids": [
-    "854d8a7c040819b3",
-    "5ccba6d41a239860",
-    "b5a94796222e2226",
-    "8ce80abac497e25c",
-    "f8a850c4fb83a26c",
-    "c5e6b006f3f020b2",
-    "ef73e1fd6404c16f"
-   ]
-  },
-  {
-   "sujet": "Cyberattaque contre Atlas Copco",
-   "ids": [
-    "75f2f19b3e186741",
-    "dfc7de7213a96566"
-   ]
-  },
-  {
-   "sujet": "Microsoft alerte sur une cyberattaque contre les infrastructures vitales",
-   "ids": [
-    "984c0a6b37c6c7a6",
-    "371985509e59fc2d"
-   ]
-  },
-  {
-   "sujet": "Piratage du fisc et mise en demeure de la CNIL",
-   "ids": [
-    "34b1fd158b5d7b85",
-    "fc897af6d3281ea3",
-    "19299426396b28eb"
+    "cdc9443f4e3688cb",
+    "a8a7cbe648ce518a"
    ]
   },
   {
    "sujet": "Grève des agents G4S au Royaume-Uni",
    "ids": [
     "e9e0ed81f572426e",
-    "f280c4ad88991439",
-    "e05428a03d0ccced",
-    "51752e895c3d735e"
+    "f280c4ad88991439"
    ]
   },
   {
@@ -600,13 +594,6 @@
    ]
   },
   {
-   "sujet": "Débat au Congrès américain sur la neutralisation des drones",
-   "ids": [
-    "f766f05b436278e7",
-    "701e9ea942ad6273"
-   ]
-  },
-  {
    "sujet": "Départ à la retraite de Jim McMullen (COPS Monitoring)",
    "ids": [
     "07410743aab5f6ab",
@@ -614,17 +601,40 @@
    ]
   },
   {
-   "sujet": "Vidéoprotection à Saint-Vougay",
+   "sujet": "Nomination de Rémi Bastille à la direction du CNAPS",
    "ids": [
-    "b20ef061f6d9394f",
-    "85eb6c0675736db6"
+    "adaa316f84c4d64a",
+    "0e1ecb0dd908ad39"
    ]
   },
   {
-   "sujet": "Vidéoprotection à Bruz",
+   "sujet": "Piratage du fisc et mise en demeure de la CNIL",
    "ids": [
-    "35f2f9a30bdb59ec",
-    "65a856a85b441330"
+    "34b1fd158b5d7b85",
+    "fc897af6d3281ea3",
+    "19299426396b28eb"
+   ]
+  },
+  {
+   "sujet": "Microsoft alerte sur une cyberattaque contre les infrastructures vitales",
+   "ids": [
+    "984c0a6b37c6c7a6",
+    "371985509e59fc2d"
+   ]
+  },
+  {
+   "sujet": "Débat au Congrès américain sur la neutralisation des drones",
+   "ids": [
+    "f766f05b436278e7",
+    "701e9ea942ad6273"
+   ]
+  },
+  {
+   "sujet": "Chelles : deuxième phase de vidéoprotection avec 200 caméras",
+   "ids": [
+    "74fced54d6c713fe",
+    "353bca65b5d545c5",
+    "8c64aae8d4ab4f06"
    ]
   },
   {
@@ -635,10 +645,18 @@
    ]
   },
   {
-   "sujet": "Vidéoprotection à Saint-Hilaire-du-Harcouët",
+   "sujet": "Vidéosurveillance à Caen",
    "ids": [
-    "5e637fe130e1a46e",
-    "1b0d052ff15f4bb5"
+    "d8788868e3cc8e3a",
+    "b739a4d99b8c6550"
+   ]
+  },
+  {
+   "sujet": "Projet de 87 caméras à Eu (Seine-Maritime)",
+   "ids": [
+    "81744ffdae781b91",
+    "d70127a828562911",
+    "74f8d73bc4e1f15e"
    ]
   },
   {
@@ -649,18 +667,17 @@
    ]
   },
   {
-   "sujet": "Vidéoprotection à Chelles",
+   "sujet": "Vidéoprotection à Saint-Hilaire-du-Harcouët",
    "ids": [
-    "74fced54d6c713fe",
-    "353bca65b5d545c5",
-    "8c64aae8d4ab4f06"
+    "5e637fe130e1a46e",
+    "1b0d052ff15f4bb5"
    ]
   },
   {
-   "sujet": "Vidéosurveillance à Caen",
+   "sujet": "Convention de sécurité du centre Jaude à Clermont-Ferrand",
    "ids": [
-    "d8788868e3cc8e3a",
-    "b739a4d99b8c6550"
+    "83d01fda4f461940",
+    "c03bb1ffd9e4289e"
    ]
   },
   {
@@ -679,45 +696,10 @@
    ]
   },
   {
-   "sujet": "Projet de 87 caméras à Eu (Seine-Maritime)",
-   "ids": [
-    "81744ffdae781b91",
-    "d70127a828562911"
-   ]
-  },
-  {
    "sujet": "Caméras de vidéoprotection à Inzinzac-Lochrist",
    "ids": [
     "21e1accd5ea3c688",
     "54ee7849a942d5b8"
-   ]
-  },
-  {
-   "sujet": "Dix caméras de vidéoprotection à Houlgate",
-   "ids": [
-    "b2f64e0184c9395f",
-    "48f1c8298f201dea"
-   ]
-  },
-  {
-   "sujet": "Convention de sécurité du centre Jaude à Clermont-Ferrand",
-   "ids": [
-    "83d01fda4f461940",
-    "c03bb1ffd9e4289e"
-   ]
-  },
-  {
-   "sujet": "Agents de sécurité privée à Trèbes et palpations",
-   "ids": [
-    "d15b14a1cc963e5d",
-    "589522372abf9153"
-   ]
-  },
-  {
-   "sujet": "Nigeria : sécurité privée et tribunal de l'Oyo",
-   "ids": [
-    "cdc9443f4e3688cb",
-    "a8a7cbe648ce518a"
    ]
   }
  ]
