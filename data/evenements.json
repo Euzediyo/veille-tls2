@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21",
+ "maj": "2026-12-22",
  "version": 2,
  "groupes": [
   {
@@ -416,64 +416,37 @@
    ]
   },
   {
-   "sujet": "Cyberattaque des systèmes de froid des supermarchés et sanctions de l'UE contre des Iraniens",
+   "sujet": "Nomination de Rémi Bastille à la direction du CNAPS",
    "ids": [
-    "395d088a462afff0",
-    "e2ec454b98ad66cd",
-    "f9dd8a924618604c",
-    "2fca1db38ae2ff56",
-    "22435d8cef6f7839",
-    "90fb72e29e81b43c",
-    "504321f742d91ce2",
-    "36dc659f263e8742",
-    "eaec1106ae328b33",
-    "d2cd596afcd733bc",
-    "bf6724dac4a1b866",
-    "162a1ea90efc2d22",
-    "c242c49a8042341e",
-    "b87eeead312dda11",
-    "6d24d44facdd08c8",
-    "1a571395eaaffe10",
-    "021871fedcfe047a",
-    "2f0e52da5fc7a822",
-    "9ec9d32946fd9b31",
-    "67ab96edcc7ff718",
-    "883bcea7a8b52bdd",
-    "d85503e75dd3cfa5",
-    "e1e0677f47468a59",
-    "591b017b81649499",
-    "d15b14a1cc963e5d"
+    "adaa316f84c4d64a",
+    "0e1ecb0dd908ad39"
    ]
   },
   {
-   "sujet": "Cyberattaque contre Woolworths en Australie",
+   "sujet": "Vidéoprotection à Ducey",
    "ids": [
-    "25fa8923b592f207",
-    "aa82d46e8c76f4af",
-    "21fc5eae2b3d1a9c",
-    "6aac6fc88ba69bf3",
-    "598833dbd3b84214"
+    "1f0c839cdf1af065",
+    "e1d06150659244b3"
    ]
   },
   {
-   "sujet": "Cyberattaque contre Atlas Copco",
+   "sujet": "Rachat de Verisure par CVC",
    "ids": [
-    "75f2f19b3e186741",
-    "dfc7de7213a96566"
-   ]
-  },
-  {
-   "sujet": "Rumeur de rachat de Verisure par CVC",
-   "ids": [
+    "ef08c50a16bddf8e",
+    "cbfe8cf8df29b13d",
+    "c291bbde1261901c",
+    "b52b5adf8c4a499f",
+    "8ba873071d5358ac",
+    "d66edf5e2e4b74bf",
     "56443a2ecdb829e9",
     "70607da91332ae9c",
+    "cedd677bbf3158df",
+    "541f610172880e8f",
     "8f6086b127de155d",
+    "a1facf02c2ceb234",
     "082899c7839a8b82",
     "ef318a0ce3280f37",
     "c2725d2a7ce8aaa4",
-    "cedd677bbf3158df",
-    "541f610172880e8f",
-    "a1facf02c2ceb234",
     "5e98a06b278b24de",
     "5e1f6d65420c4fce",
     "ad3566643180a2bc",
@@ -489,62 +462,73 @@
     "75b14c8ad2a02150",
     "3ff6752b3bc17190",
     "94b310954b51c5be",
-    "cf15f43e89e84603",
     "8a312ff8bec32b66",
     "f896d09ce2d85776",
-    "ac37e21847769568"
+    "ac37e21847769568",
+    "278a8f36ddc98a6a"
+   ]
+  },
+  {
+   "sujet": "Enquêtes de cabinets d'actions sur les rachats ADT, BRZE, CBNK",
+   "ids": [
+    "c91e8d3d40a2f23d",
+    "65020c500ffd7372"
+   ]
+  },
+  {
+   "sujet": "Cyberattaque des systèmes de froid des supermarchés et sanctions de l'UE contre des Iraniens",
+   "ids": [
+    "395d088a462afff0",
+    "e2ec454b98ad66cd",
+    "f9dd8a924618604c",
+    "2fca1db38ae2ff56",
+    "22435d8cef6f7839",
+    "90fb72e29e81b43c",
+    "504321f742d91ce2",
+    "6d24d44facdd08c8",
+    "bf6724dac4a1b866",
+    "36dc659f263e8742",
+    "eaec1106ae328b33",
+    "d2cd596afcd733bc",
+    "162a1ea90efc2d22",
+    "c242c49a8042341e",
+    "e1e0677f47468a59",
+    "591b017b81649499"
+   ]
+  },
+  {
+   "sujet": "Cyberattaque contre Woolworths en Australie",
+   "ids": [
+    "21fc5eae2b3d1a9c",
+    "aa82d46e8c76f4af",
+    "25fa8923b592f207",
+    "6aac6fc88ba69bf3",
+    "598833dbd3b84214"
+   ]
+  },
+  {
+   "sujet": "Cyberattaque contre Atlas Copco",
+   "ids": [
+    "75f2f19b3e186741",
+    "dfc7de7213a96566"
+   ]
+  },
+  {
+   "sujet": "Microsoft alerte sur une cyberattaque contre les infrastructures vitales",
+   "ids": [
+    "984c0a6b37c6c7a6",
+    "371985509e59fc2d"
    ]
   },
   {
    "sujet": "Procès de Gims le 4 mai 2027",
    "ids": [
+    "5e2eed86476b4397",
     "5f70be66cfc6edeb",
     "8cdee812c79059d9",
     "cd7548d2fb4b66cc",
     "2d126c02277b62a9",
-    "9a22b58dea3e223e",
-    "5e2eed86476b4397"
-   ]
-  },
-  {
-   "sujet": "Breil-sur-Roya : recours rejeté contre la vidéoprotection",
-   "ids": [
-    "79c80bb9d5ac5de1",
-    "59085f39f9255768",
-    "847c7f424147e8bc",
-    "80ab798b077122e3"
-   ]
-  },
-  {
-   "sujet": "Quimperlé : vote sur la vidéoprotection de flux",
-   "ids": [
-    "ccee91ba84c4a39b",
-    "a87793fcea9f6a38",
-    "874171bdc1ec12dc",
-    "4991bb11d4d276ae",
-    "29d767ca024e82d6",
-    "c01106254406bbbb"
-   ]
-  },
-  {
-   "sujet": "Dix caméras de vidéoprotection à Houlgate",
-   "ids": [
-    "b2f64e0184c9395f",
-    "48f1c8298f201dea"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection à Saint-Vougay",
-   "ids": [
-    "b20ef061f6d9394f",
-    "85eb6c0675736db6"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection à Bruz",
-   "ids": [
-    "35f2f9a30bdb59ec",
-    "65a856a85b441330"
+    "9a22b58dea3e223e"
    ]
   },
   {
@@ -557,18 +541,107 @@
     "2708556c34dbc099",
     "8b4264af18b9a643",
     "59930d1ba702e2d3",
-    "609998e79413741a",
-    "edac8178fb52bcc3",
-    "a2b459f24af91092",
     "2b5a37e349c145c8",
-    "97df066d5d10be6b"
+    "97df066d5d10be6b",
+    "a2b459f24af91092"
    ]
   },
   {
-   "sujet": "Nigeria : sécurité privée et tribunal de l'Oyo",
+   "sujet": "Recours contre la vidéoprotection de Breil-sur-Roya",
    "ids": [
-    "cdc9443f4e3688cb",
-    "a8a7cbe648ce518a"
+    "79c80bb9d5ac5de1",
+    "59085f39f9255768",
+    "847c7f424147e8bc",
+    "80ab798b077122e3"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection de flux à Quimperlé",
+   "ids": [
+    "ccee91ba84c4a39b",
+    "a87793fcea9f6a38",
+    "874171bdc1ec12dc",
+    "4991bb11d4d276ae",
+    "29d767ca024e82d6",
+    "c01106254406bbbb"
+   ]
+  },
+  {
+   "sujet": "Caméras de vidéoprotection à Saint-James (Manche)",
+   "ids": [
+    "0aac3a68c70e3ab9",
+    "8db85a321a2011a8"
+   ]
+  },
+  {
+   "sujet": "Dix caméras de vidéoprotection à Houlgate",
+   "ids": [
+    "b2f64e0184c9395f",
+    "48f1c8298f201dea"
+   ]
+  },
+  {
+   "sujet": "Projet de 87 caméras à Eu (Seine-Maritime)",
+   "ids": [
+    "74f8d73bc4e1f15e",
+    "81744ffdae781b91"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Bruz",
+   "ids": [
+    "35f2f9a30bdb59ec",
+    "65a856a85b441330"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Saint-Vougay",
+   "ids": [
+    "b20ef061f6d9394f",
+    "85eb6c0675736db6"
+   ]
+  },
+  {
+   "sujet": "Caméras de vidéoprotection à Inzinzac-Lochrist",
+   "ids": [
+    "21e1accd5ea3c688",
+    "54ee7849a942d5b8"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Pluguffan",
+   "ids": [
+    "987cfad10843b3e4",
+    "85c9f476ddd1d950"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection dans la zone TEMIS à Besançon",
+   "ids": [
+    "765226841462ff78",
+    "6d43a885ee2decd3",
+    "26531d1fe99e7676"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection autour d'Aurillac",
+   "ids": [
+    "14da681f022748af",
+    "c7406d19e1fe0452"
+   ]
+  },
+  {
+   "sujet": "Vidéosurveillance à Caen",
+   "ids": [
+    "d8788868e3cc8e3a",
+    "b739a4d99b8c6550"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Saint-Hilaire-du-Harcouët",
+   "ids": [
+    "5e637fe130e1a46e",
+    "1b0d052ff15f4bb5"
    ]
   },
   {
@@ -586,11 +659,10 @@
    ]
   },
   {
-   "sujet": "Mégatendances et prévisions 2027 de la SIA",
+   "sujet": "Nigeria : sécurité privée armée et tribunal de l'Oyo",
    "ids": [
-    "19b689f4d9b50695",
-    "a446d2e47838df96",
-    "e741046153142361"
+    "cdc9443f4e3688cb",
+    "a8a7cbe648ce518a"
    ]
   },
   {
@@ -601,28 +673,6 @@
    ]
   },
   {
-   "sujet": "Nomination de Rémi Bastille à la direction du CNAPS",
-   "ids": [
-    "adaa316f84c4d64a",
-    "0e1ecb0dd908ad39"
-   ]
-  },
-  {
-   "sujet": "Piratage du fisc et mise en demeure de la CNIL",
-   "ids": [
-    "34b1fd158b5d7b85",
-    "fc897af6d3281ea3",
-    "19299426396b28eb"
-   ]
-  },
-  {
-   "sujet": "Microsoft alerte sur une cyberattaque contre les infrastructures vitales",
-   "ids": [
-    "984c0a6b37c6c7a6",
-    "371985509e59fc2d"
-   ]
-  },
-  {
    "sujet": "Débat au Congrès américain sur la neutralisation des drones",
    "ids": [
     "f766f05b436278e7",
@@ -630,76 +680,18 @@
    ]
   },
   {
-   "sujet": "Chelles : deuxième phase de vidéoprotection avec 200 caméras",
+   "sujet": "Mégatendances et prévisions 2027 de la SIA",
    "ids": [
-    "74fced54d6c713fe",
-    "353bca65b5d545c5",
-    "8c64aae8d4ab4f06"
+    "19b689f4d9b50695",
+    "a446d2e47838df96",
+    "e741046153142361"
    ]
   },
   {
-   "sujet": "Vidéoprotection à Pluguffan",
+   "sujet": "Offres promotionnelles de Verisure pour les fêtes",
    "ids": [
-    "987cfad10843b3e4",
-    "85c9f476ddd1d950"
-   ]
-  },
-  {
-   "sujet": "Vidéosurveillance à Caen",
-   "ids": [
-    "d8788868e3cc8e3a",
-    "b739a4d99b8c6550"
-   ]
-  },
-  {
-   "sujet": "Projet de 87 caméras à Eu (Seine-Maritime)",
-   "ids": [
-    "81744ffdae781b91",
-    "d70127a828562911",
-    "74f8d73bc4e1f15e"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection à Ducey",
-   "ids": [
-    "1f0c839cdf1af065",
-    "e1d06150659244b3"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection à Saint-Hilaire-du-Harcouët",
-   "ids": [
-    "5e637fe130e1a46e",
-    "1b0d052ff15f4bb5"
-   ]
-  },
-  {
-   "sujet": "Convention de sécurité du centre Jaude à Clermont-Ferrand",
-   "ids": [
-    "83d01fda4f461940",
-    "c03bb1ffd9e4289e"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection autour d'Aurillac",
-   "ids": [
-    "14da681f022748af",
-    "c7406d19e1fe0452"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection dans la zone de TEMIS (Besançon)",
-   "ids": [
-    "765226841462ff78",
-    "6d43a885ee2decd3",
-    "26531d1fe99e7676"
-   ]
-  },
-  {
-   "sujet": "Caméras de vidéoprotection à Inzinzac-Lochrist",
-   "ids": [
-    "21e1accd5ea3c688",
-    "54ee7849a942d5b8"
+    "c55ff9c01d73544e",
+    "37f7e79c170ef5e8"
    ]
   }
  ]
