@@ -156,7 +156,9 @@ def collect_pages(pages: list[dict], state: dict, report: list[str]) -> list[dic
             resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=TIMEOUT)
             resp.raise_for_status()
         except requests.RequestException as exc:
-            report.append(f"{name} : échec ({exc.__class__.__name__})")
+            code = getattr(exc.response, "status_code", None)
+            detail = f"{exc.__class__.__name__} {code}" if code else exc.__class__.__name__
+            report.append(f"{name} : échec ({detail})")
             continue
         soup = BeautifulSoup(resp.text, "html.parser")
         for tag in soup(["nav", "header", "footer", "script", "style"]):

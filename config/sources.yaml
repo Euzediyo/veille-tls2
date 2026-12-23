@@ -50,7 +50,9 @@ rss:
 
 pages:
   - nom: "CNPP — Ressources et actualités"
-    url: "https://www.cnpp.com/blog"
+    # cnpp.com/blog renvoie une erreur aux robots depuis le 27/11/2026 ; la page
+    # d'accueil liste les dernières actualités, qui sont toujours sous /blog/.
+    url: "https://www.cnpp.com/"
     lien_contient: "/blog/"
   - nom: "CNPP — Certification APSAD"
     url: "https://www.cnpp.com/tester-certifier/certifier-prestations-services-apsad"
