@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22",
+ "maj": "2026-12-23",
  "version": 2,
  "groupes": [
   {
@@ -430,6 +430,39 @@
    ]
   },
   {
+   "sujet": "Grève des agents de sécurité à Naval Group Lorient",
+   "ids": [
+    "a66d5b587c3412ec",
+    "9be9520a8022f5b1"
+   ]
+  },
+  {
+   "sujet": "Débat au Congrès américain sur la neutralisation des drones",
+   "ids": [
+    "f766f05b436278e7",
+    "701e9ea942ad6273"
+   ]
+  },
+  {
+   "sujet": "Cyberattaque des systèmes de froid des supermarchés et sanctions de l'UE contre des Iraniens",
+   "ids": [
+    "4e4db9c42222b60c",
+    "395d088a462afff0",
+    "e2ec454b98ad66cd",
+    "f9dd8a924618604c",
+    "2fca1db38ae2ff56",
+    "22435d8cef6f7839",
+    "90fb72e29e81b43c",
+    "504321f742d91ce2",
+    "6d24d44facdd08c8",
+    "bf6724dac4a1b866",
+    "36dc659f263e8742",
+    "eaec1106ae328b33",
+    "d2cd596afcd733bc",
+    "162a1ea90efc2d22"
+   ]
+  },
+  {
    "sujet": "Rachat de Verisure par CVC",
    "ids": [
     "ef08c50a16bddf8e",
@@ -452,20 +485,26 @@
     "ad3566643180a2bc",
     "d85f47ae14d86e40",
     "3386452fbfd3c210",
-    "a7af68fff4a2c043"
+    "a7af68fff4a2c043",
+    "38e1488fde25c22a"
+   ]
+  },
+  {
+   "sujet": "Offres promotionnelles de Verisure pour les fêtes",
+   "ids": [
+    "c55ff9c01d73544e",
+    "37f7e79c170ef5e8",
+    "59a0fac1b956e2ff"
    ]
   },
   {
    "sujet": "Rachat d'ADT par Thrive Holdings et financement",
    "ids": [
+    "278a8f36ddc98a6a",
     "5ca8b94479eeceed",
     "75b14c8ad2a02150",
     "3ff6752b3bc17190",
-    "94b310954b51c5be",
-    "8a312ff8bec32b66",
-    "f896d09ce2d85776",
-    "ac37e21847769568",
-    "278a8f36ddc98a6a"
+    "94b310954b51c5be"
    ]
   },
   {
@@ -473,51 +512,6 @@
    "ids": [
     "c91e8d3d40a2f23d",
     "65020c500ffd7372"
-   ]
-  },
-  {
-   "sujet": "Cyberattaque des systèmes de froid des supermarchés et sanctions de l'UE contre des Iraniens",
-   "ids": [
-    "395d088a462afff0",
-    "e2ec454b98ad66cd",
-    "f9dd8a924618604c",
-    "2fca1db38ae2ff56",
-    "22435d8cef6f7839",
-    "90fb72e29e81b43c",
-    "504321f742d91ce2",
-    "6d24d44facdd08c8",
-    "bf6724dac4a1b866",
-    "36dc659f263e8742",
-    "eaec1106ae328b33",
-    "d2cd596afcd733bc",
-    "162a1ea90efc2d22",
-    "c242c49a8042341e",
-    "e1e0677f47468a59",
-    "591b017b81649499"
-   ]
-  },
-  {
-   "sujet": "Cyberattaque contre Woolworths en Australie",
-   "ids": [
-    "21fc5eae2b3d1a9c",
-    "aa82d46e8c76f4af",
-    "25fa8923b592f207",
-    "6aac6fc88ba69bf3",
-    "598833dbd3b84214"
-   ]
-  },
-  {
-   "sujet": "Cyberattaque contre Atlas Copco",
-   "ids": [
-    "75f2f19b3e186741",
-    "dfc7de7213a96566"
-   ]
-  },
-  {
-   "sujet": "Microsoft alerte sur une cyberattaque contre les infrastructures vitales",
-   "ids": [
-    "984c0a6b37c6c7a6",
-    "371985509e59fc2d"
    ]
   },
   {
@@ -532,6 +526,16 @@
    ]
   },
   {
+   "sujet": "Cyberattaque contre Woolworths en Australie",
+   "ids": [
+    "21fc5eae2b3d1a9c",
+    "aa82d46e8c76f4af",
+    "6aac6fc88ba69bf3",
+    "598833dbd3b84214",
+    "25fa8923b592f207"
+   ]
+  },
+  {
    "sujet": "Beauvau de la sécurité privée",
    "ids": [
     "d88a57d5a1a99d1b",
@@ -542,8 +546,7 @@
     "8b4264af18b9a643",
     "59930d1ba702e2d3",
     "2b5a37e349c145c8",
-    "97df066d5d10be6b",
-    "a2b459f24af91092"
+    "97df066d5d10be6b"
    ]
   },
   {
@@ -562,8 +565,7 @@
     "a87793fcea9f6a38",
     "874171bdc1ec12dc",
     "4991bb11d4d276ae",
-    "29d767ca024e82d6",
-    "c01106254406bbbb"
+    "29d767ca024e82d6"
    ]
   },
   {
@@ -581,10 +583,25 @@
    ]
   },
   {
-   "sujet": "Projet de 87 caméras à Eu (Seine-Maritime)",
+   "sujet": "Mégatendances et prévisions 2027 de la SIA",
    "ids": [
-    "74f8d73bc4e1f15e",
-    "81744ffdae781b91"
+    "19b689f4d9b50695",
+    "a446d2e47838df96",
+    "e741046153142361"
+   ]
+  },
+  {
+   "sujet": "Cyberattaque contre Atlas Copco",
+   "ids": [
+    "75f2f19b3e186741",
+    "dfc7de7213a96566"
+   ]
+  },
+  {
+   "sujet": "Départ à la retraite de Jim McMullen (COPS Monitoring)",
+   "ids": [
+    "07410743aab5f6ab",
+    "a9ad1d0495cc89bd"
    ]
   },
   {
@@ -609,18 +626,10 @@
    ]
   },
   {
-   "sujet": "Vidéoprotection à Pluguffan",
+   "sujet": "Vidéosurveillance à Caen",
    "ids": [
-    "987cfad10843b3e4",
-    "85c9f476ddd1d950"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection dans la zone TEMIS à Besançon",
-   "ids": [
-    "765226841462ff78",
-    "6d43a885ee2decd3",
-    "26531d1fe99e7676"
+    "d8788868e3cc8e3a",
+    "b739a4d99b8c6550"
    ]
   },
   {
@@ -631,67 +640,18 @@
    ]
   },
   {
-   "sujet": "Vidéosurveillance à Caen",
+   "sujet": "Sept caméras de vidéoprotection à Livarot",
    "ids": [
-    "d8788868e3cc8e3a",
-    "b739a4d99b8c6550"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection à Saint-Hilaire-du-Harcouët",
-   "ids": [
-    "5e637fe130e1a46e",
-    "1b0d052ff15f4bb5"
-   ]
-  },
-  {
-   "sujet": "Grève des agents G4S au Royaume-Uni",
-   "ids": [
-    "e9e0ed81f572426e",
-    "f280c4ad88991439"
-   ]
-  },
-  {
-   "sujet": "Grève des agents de sécurité à Naval Group Lorient",
-   "ids": [
-    "a66d5b587c3412ec",
-    "9be9520a8022f5b1"
+    "d0563df37bb41260",
+    "d4309b9e10b144bc"
    ]
   },
   {
    "sujet": "Nigeria : sécurité privée armée et tribunal de l'Oyo",
    "ids": [
+    "58ae606d57874950",
     "cdc9443f4e3688cb",
     "a8a7cbe648ce518a"
-   ]
-  },
-  {
-   "sujet": "Départ à la retraite de Jim McMullen (COPS Monitoring)",
-   "ids": [
-    "07410743aab5f6ab",
-    "a9ad1d0495cc89bd"
-   ]
-  },
-  {
-   "sujet": "Débat au Congrès américain sur la neutralisation des drones",
-   "ids": [
-    "f766f05b436278e7",
-    "701e9ea942ad6273"
-   ]
-  },
-  {
-   "sujet": "Mégatendances et prévisions 2027 de la SIA",
-   "ids": [
-    "19b689f4d9b50695",
-    "a446d2e47838df96",
-    "e741046153142361"
-   ]
-  },
-  {
-   "sujet": "Offres promotionnelles de Verisure pour les fêtes",
-   "ids": [
-    "c55ff9c01d73544e",
-    "37f7e79c170ef5e8"
    ]
   }
  ]
