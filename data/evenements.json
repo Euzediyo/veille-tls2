@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23",
+ "maj": "2026-12-24",
  "version": 2,
  "groupes": [
   {
@@ -444,27 +444,45 @@
    ]
   },
   {
+   "sujet": "Beauvau de la sécurité privée",
+   "ids": [
+    "ff3ba69dea1aac82",
+    "2bd4dbe6038118a3",
+    "0e25761a9fc865ff",
+    "d717824245994b48",
+    "2708556c34dbc099",
+    "b8117f062c18a82e",
+    "2b5a37e349c145c8",
+    "97df066d5d10be6b",
+    "8b4264af18b9a643",
+    "59930d1ba702e2d3",
+    "d88a57d5a1a99d1b"
+   ]
+  },
+  {
    "sujet": "Cyberattaque des systèmes de froid des supermarchés et sanctions de l'UE contre des Iraniens",
    "ids": [
     "4e4db9c42222b60c",
     "395d088a462afff0",
     "e2ec454b98ad66cd",
-    "f9dd8a924618604c",
     "2fca1db38ae2ff56",
+    "f9dd8a924618604c",
+    "6d24d44facdd08c8",
     "22435d8cef6f7839",
     "90fb72e29e81b43c",
     "504321f742d91ce2",
-    "6d24d44facdd08c8",
-    "bf6724dac4a1b866",
     "36dc659f263e8742",
     "eaec1106ae328b33",
     "d2cd596afcd733bc",
-    "162a1ea90efc2d22"
+    "162a1ea90efc2d22",
+    "bf6724dac4a1b866",
+    "a814297721c1a6ec"
    ]
   },
   {
    "sujet": "Rachat de Verisure par CVC",
    "ids": [
+    "38e1488fde25c22a",
     "ef08c50a16bddf8e",
     "cbfe8cf8df29b13d",
     "c291bbde1261901c",
@@ -473,38 +491,31 @@
     "d66edf5e2e4b74bf",
     "56443a2ecdb829e9",
     "70607da91332ae9c",
-    "cedd677bbf3158df",
-    "541f610172880e8f",
-    "8f6086b127de155d",
     "a1facf02c2ceb234",
     "082899c7839a8b82",
     "ef318a0ce3280f37",
     "c2725d2a7ce8aaa4",
     "5e98a06b278b24de",
+    "8f6086b127de155d",
     "5e1f6d65420c4fce",
     "ad3566643180a2bc",
+    "cedd677bbf3158df",
+    "541f610172880e8f",
     "d85f47ae14d86e40",
     "3386452fbfd3c210",
-    "a7af68fff4a2c043",
-    "38e1488fde25c22a"
+    "a7af68fff4a2c043"
    ]
   },
   {
-   "sujet": "Offres promotionnelles de Verisure pour les fêtes",
-   "ids": [
-    "c55ff9c01d73544e",
-    "37f7e79c170ef5e8",
-    "59a0fac1b956e2ff"
-   ]
-  },
-  {
-   "sujet": "Rachat d'ADT par Thrive Holdings et financement",
+   "sujet": "Rachat d'ADT par Thrive Holdings et fusion",
    "ids": [
     "278a8f36ddc98a6a",
-    "5ca8b94479eeceed",
     "75b14c8ad2a02150",
+    "5ca8b94479eeceed",
     "3ff6752b3bc17190",
-    "94b310954b51c5be"
+    "94b310954b51c5be",
+    "79e585d918356a9a",
+    "26550c75514d3af9"
    ]
   },
   {
@@ -517,8 +528,8 @@
   {
    "sujet": "Procès de Gims le 4 mai 2027",
    "ids": [
-    "5e2eed86476b4397",
     "5f70be66cfc6edeb",
+    "5e2eed86476b4397",
     "8cdee812c79059d9",
     "cd7548d2fb4b66cc",
     "2d126c02277b62a9",
@@ -528,25 +539,11 @@
   {
    "sujet": "Cyberattaque contre Woolworths en Australie",
    "ids": [
-    "21fc5eae2b3d1a9c",
-    "aa82d46e8c76f4af",
     "6aac6fc88ba69bf3",
     "598833dbd3b84214",
+    "21fc5eae2b3d1a9c",
+    "aa82d46e8c76f4af",
     "25fa8923b592f207"
-   ]
-  },
-  {
-   "sujet": "Beauvau de la sécurité privée",
-   "ids": [
-    "d88a57d5a1a99d1b",
-    "b8117f062c18a82e",
-    "0e25761a9fc865ff",
-    "d717824245994b48",
-    "2708556c34dbc099",
-    "8b4264af18b9a643",
-    "59930d1ba702e2d3",
-    "2b5a37e349c145c8",
-    "97df066d5d10be6b"
    ]
   },
   {
@@ -576,10 +573,76 @@
    ]
   },
   {
+   "sujet": "Sept caméras de vidéoprotection à Livarot",
+   "ids": [
+    "d4309b9e10b144bc",
+    "d0563df37bb41260"
+   ]
+  },
+  {
    "sujet": "Dix caméras de vidéoprotection à Houlgate",
    "ids": [
     "b2f64e0184c9395f",
     "48f1c8298f201dea"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Saint-Vougay",
+   "ids": [
+    "b20ef061f6d9394f",
+    "85eb6c0675736db6"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection à Bruz",
+   "ids": [
+    "35f2f9a30bdb59ec",
+    "65a856a85b441330"
+   ]
+  },
+  {
+   "sujet": "Caméras de vidéoprotection à Inzinzac-Lochrist",
+   "ids": [
+    "21e1accd5ea3c688",
+    "54ee7849a942d5b8"
+   ]
+  },
+  {
+   "sujet": "Vidéoprotection autour d'Aurillac",
+   "ids": [
+    "14da681f022748af",
+    "c7406d19e1fe0452"
+   ]
+  },
+  {
+   "sujet": "Vidéosurveillance à Caen",
+   "ids": [
+    "d8788868e3cc8e3a",
+    "b739a4d99b8c6550"
+   ]
+  },
+  {
+   "sujet": "Débat sur la vidéoprotection à Mortain-Bocage",
+   "ids": [
+    "9a99ad19f19d885d",
+    "6d7c64e4e4be9750",
+    "4a1167deab0ec082"
+   ]
+  },
+  {
+   "sujet": "Saint-Joseph : projet de vidéoprotection",
+   "ids": [
+    "4715ce5aa982b9c3",
+    "2fd0b0f2a3802388"
+   ]
+  },
+  {
+   "sujet": "Stratégie 2027-2031 et Mondial 2030 de la DGSN (Maroc)",
+   "ids": [
+    "96815533586e3ec8",
+    "27d2e9c5e2a054b5",
+    "2a7ec67dee48815e",
+    "fae42b21c3d5bc3c"
    ]
   },
   {
@@ -591,13 +654,6 @@
    ]
   },
   {
-   "sujet": "Cyberattaque contre Atlas Copco",
-   "ids": [
-    "75f2f19b3e186741",
-    "dfc7de7213a96566"
-   ]
-  },
-  {
    "sujet": "Départ à la retraite de Jim McMullen (COPS Monitoring)",
    "ids": [
     "07410743aab5f6ab",
@@ -605,45 +661,11 @@
    ]
   },
   {
-   "sujet": "Vidéoprotection à Bruz",
+   "sujet": "Offres promotionnelles de Verisure pour les fêtes",
    "ids": [
-    "35f2f9a30bdb59ec",
-    "65a856a85b441330"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection à Saint-Vougay",
-   "ids": [
-    "b20ef061f6d9394f",
-    "85eb6c0675736db6"
-   ]
-  },
-  {
-   "sujet": "Caméras de vidéoprotection à Inzinzac-Lochrist",
-   "ids": [
-    "21e1accd5ea3c688",
-    "54ee7849a942d5b8"
-   ]
-  },
-  {
-   "sujet": "Vidéosurveillance à Caen",
-   "ids": [
-    "d8788868e3cc8e3a",
-    "b739a4d99b8c6550"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection autour d'Aurillac",
-   "ids": [
-    "14da681f022748af",
-    "c7406d19e1fe0452"
-   ]
-  },
-  {
-   "sujet": "Sept caméras de vidéoprotection à Livarot",
-   "ids": [
-    "d0563df37bb41260",
-    "d4309b9e10b144bc"
+    "59a0fac1b956e2ff",
+    "c55ff9c01d73544e",
+    "37f7e79c170ef5e8"
    ]
   },
   {
@@ -652,6 +674,20 @@
     "58ae606d57874950",
     "cdc9443f4e3688cb",
     "a8a7cbe648ce518a"
+   ]
+  },
+  {
+   "sujet": "Vols à l'étalage et IA chez Veesion",
+   "ids": [
+    "a37d29ef957c3342",
+    "f344ea5285452cad"
+   ]
+  },
+  {
+   "sujet": "Cyberattaque contre Atlas Copco",
+   "ids": [
+    "75f2f19b3e186741",
+    "dfc7de7213a96566"
    ]
   }
  ]
