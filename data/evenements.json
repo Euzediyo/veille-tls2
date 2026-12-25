@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24",
+ "maj": "2026-12-25",
  "version": 2,
  "groupes": [
   {
@@ -444,96 +444,24 @@
    ]
   },
   {
-   "sujet": "Beauvau de la sécurité privée",
-   "ids": [
-    "ff3ba69dea1aac82",
-    "2bd4dbe6038118a3",
-    "0e25761a9fc865ff",
-    "d717824245994b48",
-    "2708556c34dbc099",
-    "b8117f062c18a82e",
-    "2b5a37e349c145c8",
-    "97df066d5d10be6b",
-    "8b4264af18b9a643",
-    "59930d1ba702e2d3",
-    "d88a57d5a1a99d1b"
-   ]
-  },
-  {
    "sujet": "Cyberattaque des systèmes de froid des supermarchés et sanctions de l'UE contre des Iraniens",
    "ids": [
     "4e4db9c42222b60c",
+    "a814297721c1a6ec",
     "395d088a462afff0",
     "e2ec454b98ad66cd",
     "2fca1db38ae2ff56",
-    "f9dd8a924618604c",
     "6d24d44facdd08c8",
     "22435d8cef6f7839",
     "90fb72e29e81b43c",
     "504321f742d91ce2",
+    "f9dd8a924618604c",
+    "bf6724dac4a1b866",
     "36dc659f263e8742",
     "eaec1106ae328b33",
     "d2cd596afcd733bc",
     "162a1ea90efc2d22",
-    "bf6724dac4a1b866",
-    "a814297721c1a6ec"
-   ]
-  },
-  {
-   "sujet": "Rachat de Verisure par CVC",
-   "ids": [
-    "38e1488fde25c22a",
-    "ef08c50a16bddf8e",
-    "cbfe8cf8df29b13d",
-    "c291bbde1261901c",
-    "b52b5adf8c4a499f",
-    "8ba873071d5358ac",
-    "d66edf5e2e4b74bf",
-    "56443a2ecdb829e9",
-    "70607da91332ae9c",
-    "a1facf02c2ceb234",
-    "082899c7839a8b82",
-    "ef318a0ce3280f37",
-    "c2725d2a7ce8aaa4",
-    "5e98a06b278b24de",
-    "8f6086b127de155d",
-    "5e1f6d65420c4fce",
-    "ad3566643180a2bc",
-    "cedd677bbf3158df",
-    "541f610172880e8f",
-    "d85f47ae14d86e40",
-    "3386452fbfd3c210",
-    "a7af68fff4a2c043"
-   ]
-  },
-  {
-   "sujet": "Rachat d'ADT par Thrive Holdings et fusion",
-   "ids": [
-    "278a8f36ddc98a6a",
-    "75b14c8ad2a02150",
-    "5ca8b94479eeceed",
-    "3ff6752b3bc17190",
-    "94b310954b51c5be",
-    "79e585d918356a9a",
-    "26550c75514d3af9"
-   ]
-  },
-  {
-   "sujet": "Enquêtes de cabinets d'actions sur les rachats ADT, BRZE, CBNK",
-   "ids": [
-    "c91e8d3d40a2f23d",
-    "65020c500ffd7372"
-   ]
-  },
-  {
-   "sujet": "Procès de Gims le 4 mai 2027",
-   "ids": [
-    "5f70be66cfc6edeb",
-    "5e2eed86476b4397",
-    "8cdee812c79059d9",
-    "cd7548d2fb4b66cc",
-    "2d126c02277b62a9",
-    "9a22b58dea3e223e"
+    "28a040feab614627"
    ]
   },
   {
@@ -541,9 +469,97 @@
    "ids": [
     "6aac6fc88ba69bf3",
     "598833dbd3b84214",
-    "21fc5eae2b3d1a9c",
     "aa82d46e8c76f4af",
+    "21fc5eae2b3d1a9c",
     "25fa8923b592f207"
+   ]
+  },
+  {
+   "sujet": "Cyberattaque contre Atlas Copco",
+   "ids": [
+    "75f2f19b3e186741",
+    "dfc7de7213a96566"
+   ]
+  },
+  {
+   "sujet": "Rachat d'ADT par Thrive Holdings et fusion",
+   "ids": [
+    "79e585d918356a9a",
+    "26550c75514d3af9",
+    "278a8f36ddc98a6a",
+    "5ca8b94479eeceed",
+    "3ff6752b3bc17190",
+    "94b310954b51c5be",
+    "75b14c8ad2a02150"
+   ]
+  },
+  {
+   "sujet": "Enquêtes de cabinets d'actions sur les rachats ADT, BRZE, CBNK",
+   "ids": [
+    "c91e8d3d40a2f23d",
+    "65020c500ffd7372",
+    "c272b050619c951b"
+   ]
+  },
+  {
+   "sujet": "Rachat de Verisure par CVC",
+   "ids": [
+    "cbfe8cf8df29b13d",
+    "ef08c50a16bddf8e",
+    "b52b5adf8c4a499f",
+    "38e1488fde25c22a",
+    "d66edf5e2e4b74bf",
+    "c291bbde1261901c",
+    "8ba873071d5358ac",
+    "56443a2ecdb829e9",
+    "70607da91332ae9c",
+    "cedd677bbf3158df",
+    "541f610172880e8f",
+    "8f6086b127de155d",
+    "a1facf02c2ceb234",
+    "082899c7839a8b82",
+    "ef318a0ce3280f37",
+    "c2725d2a7ce8aaa4",
+    "5e98a06b278b24de",
+    "5e1f6d65420c4fce",
+    "ad3566643180a2bc",
+    "d85f47ae14d86e40",
+    "3386452fbfd3c210",
+    "a7af68fff4a2c043"
+   ]
+  },
+  {
+   "sujet": "Offres promotionnelles de Verisure pour les fêtes",
+   "ids": [
+    "59a0fac1b956e2ff",
+    "c55ff9c01d73544e",
+    "37f7e79c170ef5e8",
+    "e36613c9535f22da"
+   ]
+  },
+  {
+   "sujet": "Procès de Gims le 4 mai 2027",
+   "ids": [
+    "5f70be66cfc6edeb",
+    "8cdee812c79059d9",
+    "cd7548d2fb4b66cc",
+    "2d126c02277b62a9",
+    "9a22b58dea3e223e",
+    "5e2eed86476b4397"
+   ]
+  },
+  {
+   "sujet": "Beauvau de la sécurité privée",
+   "ids": [
+    "ff3ba69dea1aac82",
+    "2bd4dbe6038118a3",
+    "d88a57d5a1a99d1b",
+    "b8117f062c18a82e",
+    "0e25761a9fc865ff",
+    "d717824245994b48",
+    "2708556c34dbc099",
+    "8b4264af18b9a643",
+    "59930d1ba702e2d3"
    ]
   },
   {
@@ -551,8 +567,8 @@
    "ids": [
     "79c80bb9d5ac5de1",
     "59085f39f9255768",
-    "847c7f424147e8bc",
-    "80ab798b077122e3"
+    "80ab798b077122e3",
+    "847c7f424147e8bc"
    ]
   },
   {
@@ -566,17 +582,11 @@
    ]
   },
   {
-   "sujet": "Caméras de vidéoprotection à Saint-James (Manche)",
+   "sujet": "Débat sur la vidéoprotection à Mortain-Bocage",
    "ids": [
-    "0aac3a68c70e3ab9",
-    "8db85a321a2011a8"
-   ]
-  },
-  {
-   "sujet": "Sept caméras de vidéoprotection à Livarot",
-   "ids": [
-    "d4309b9e10b144bc",
-    "d0563df37bb41260"
+    "9a99ad19f19d885d",
+    "4a1167deab0ec082",
+    "6d7c64e4e4be9750"
    ]
   },
   {
@@ -587,17 +597,24 @@
    ]
   },
   {
-   "sujet": "Vidéoprotection à Saint-Vougay",
+   "sujet": "Saint-Joseph : projet de vidéoprotection",
    "ids": [
-    "b20ef061f6d9394f",
-    "85eb6c0675736db6"
+    "4715ce5aa982b9c3",
+    "2fd0b0f2a3802388"
    ]
   },
   {
-   "sujet": "Vidéoprotection à Bruz",
+   "sujet": "Caméras de vidéoprotection à Saint-James (Manche)",
    "ids": [
-    "35f2f9a30bdb59ec",
-    "65a856a85b441330"
+    "0aac3a68c70e3ab9",
+    "8db85a321a2011a8"
+   ]
+  },
+  {
+   "sujet": "Sept caméras de vidéoprotection à Livarot",
+   "ids": [
+    "d0563df37bb41260",
+    "d4309b9e10b144bc"
    ]
   },
   {
@@ -608,32 +625,10 @@
    ]
   },
   {
-   "sujet": "Vidéoprotection autour d'Aurillac",
+   "sujet": "Caméras de vidéoprotection à Saint-Sever (Calvados)",
    "ids": [
-    "14da681f022748af",
-    "c7406d19e1fe0452"
-   ]
-  },
-  {
-   "sujet": "Vidéosurveillance à Caen",
-   "ids": [
-    "d8788868e3cc8e3a",
-    "b739a4d99b8c6550"
-   ]
-  },
-  {
-   "sujet": "Débat sur la vidéoprotection à Mortain-Bocage",
-   "ids": [
-    "9a99ad19f19d885d",
-    "6d7c64e4e4be9750",
-    "4a1167deab0ec082"
-   ]
-  },
-  {
-   "sujet": "Saint-Joseph : projet de vidéoprotection",
-   "ids": [
-    "4715ce5aa982b9c3",
-    "2fd0b0f2a3802388"
+    "4933eeeff3343025",
+    "1a477e25cc5a6c7f"
    ]
   },
   {
@@ -661,11 +656,11 @@
    ]
   },
   {
-   "sujet": "Offres promotionnelles de Verisure pour les fêtes",
+   "sujet": "Telangana : vérification des antécédents des agents de sécurité",
    "ids": [
-    "59a0fac1b956e2ff",
-    "c55ff9c01d73544e",
-    "37f7e79c170ef5e8"
+    "2d13378ca6e8db93",
+    "5e3408ad5970e70b",
+    "a7bee65a48787e42"
    ]
   },
   {
@@ -677,6 +672,13 @@
    ]
   },
   {
+   "sujet": "Vidéoprotection à Bruz",
+   "ids": [
+    "35f2f9a30bdb59ec",
+    "65a856a85b441330"
+   ]
+  },
+  {
    "sujet": "Vols à l'étalage et IA chez Veesion",
    "ids": [
     "a37d29ef957c3342",
@@ -684,10 +686,24 @@
    ]
   },
   {
-   "sujet": "Cyberattaque contre Atlas Copco",
+   "sujet": "Agent de sécurité patrouillant dans un collège (Securitas)",
    "ids": [
-    "75f2f19b3e186741",
-    "dfc7de7213a96566"
+    "a9065c0d6dad8dab",
+    "783c6b6214208ef0"
+   ]
+  },
+  {
+   "sujet": "Extinction de la 2G en France",
+   "ids": [
+    "aeff21e79b0dc56b",
+    "00530a632c1c00d2"
+   ]
+  },
+  {
+   "sujet": "Security 101 rachète A&B Integrators à Raleigh",
+   "ids": [
+    "3be54f4bbab71b2b",
+    "1c96e8e23a3bb2e2"
    ]
   }
  ]
