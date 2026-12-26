@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25",
+ "maj": "2026-12-26",
  "version": 2,
  "groupes": [
   {
@@ -444,37 +444,6 @@
    ]
   },
   {
-   "sujet": "Cyberattaque des systèmes de froid des supermarchés et sanctions de l'UE contre des Iraniens",
-   "ids": [
-    "4e4db9c42222b60c",
-    "a814297721c1a6ec",
-    "395d088a462afff0",
-    "e2ec454b98ad66cd",
-    "2fca1db38ae2ff56",
-    "6d24d44facdd08c8",
-    "22435d8cef6f7839",
-    "90fb72e29e81b43c",
-    "504321f742d91ce2",
-    "f9dd8a924618604c",
-    "bf6724dac4a1b866",
-    "36dc659f263e8742",
-    "eaec1106ae328b33",
-    "d2cd596afcd733bc",
-    "162a1ea90efc2d22",
-    "28a040feab614627"
-   ]
-  },
-  {
-   "sujet": "Cyberattaque contre Woolworths en Australie",
-   "ids": [
-    "6aac6fc88ba69bf3",
-    "598833dbd3b84214",
-    "aa82d46e8c76f4af",
-    "21fc5eae2b3d1a9c",
-    "25fa8923b592f207"
-   ]
-  },
-  {
    "sujet": "Cyberattaque contre Atlas Copco",
    "ids": [
     "75f2f19b3e186741",
@@ -482,35 +451,47 @@
    ]
   },
   {
-   "sujet": "Rachat d'ADT par Thrive Holdings et fusion",
+   "sujet": "Cyberattaque des systèmes de froid des supermarchés et sanctions de l'UE contre des Iraniens",
    "ids": [
-    "79e585d918356a9a",
-    "26550c75514d3af9",
-    "278a8f36ddc98a6a",
-    "5ca8b94479eeceed",
-    "3ff6752b3bc17190",
-    "94b310954b51c5be",
-    "75b14c8ad2a02150"
+    "28a040feab614627",
+    "a814297721c1a6ec",
+    "4e4db9c42222b60c",
+    "395d088a462afff0",
+    "e2ec454b98ad66cd",
+    "f9dd8a924618604c",
+    "2fca1db38ae2ff56",
+    "c0976e13aa94b6ab",
+    "ddf5012a8af2d786",
+    "a8a784c747d29011"
    ]
   },
   {
-   "sujet": "Enquêtes de cabinets d'actions sur les rachats ADT, BRZE, CBNK",
+   "sujet": "Telangana : vérification des antécédents des agents de sécurité",
    "ids": [
-    "c91e8d3d40a2f23d",
-    "65020c500ffd7372",
-    "c272b050619c951b"
+    "2d13378ca6e8db93",
+    "5e3408ad5970e70b",
+    "a7bee65a48787e42",
+    "e6335dec75ed586b"
+   ]
+  },
+  {
+   "sujet": "Beauvau de la sécurité privée",
+   "ids": [
+    "ff3ba69dea1aac82",
+    "2bd4dbe6038118a3",
+    "d88a57d5a1a99d1b"
    ]
   },
   {
    "sujet": "Rachat de Verisure par CVC",
    "ids": [
-    "cbfe8cf8df29b13d",
-    "ef08c50a16bddf8e",
-    "b52b5adf8c4a499f",
     "38e1488fde25c22a",
-    "d66edf5e2e4b74bf",
+    "ef08c50a16bddf8e",
+    "cbfe8cf8df29b13d",
     "c291bbde1261901c",
+    "b52b5adf8c4a499f",
     "8ba873071d5358ac",
+    "d66edf5e2e4b74bf",
     "56443a2ecdb829e9",
     "70607da91332ae9c",
     "cedd677bbf3158df",
@@ -529,37 +510,43 @@
    ]
   },
   {
-   "sujet": "Offres promotionnelles de Verisure pour les fêtes",
+   "sujet": "Rachat d'ADT par Thrive Holdings et fusion",
    "ids": [
-    "59a0fac1b956e2ff",
-    "c55ff9c01d73544e",
-    "37f7e79c170ef5e8",
-    "e36613c9535f22da"
+    "6d0148dd3ea01ac2",
+    "79e585d918356a9a",
+    "26550c75514d3af9",
+    "278a8f36ddc98a6a",
+    "5ca8b94479eeceed",
+    "75b14c8ad2a02150"
+   ]
+  },
+  {
+   "sujet": "Enquêtes de cabinets d'actions sur les rachats ADT, BRZE, CBNK",
+   "ids": [
+    "c272b050619c951b",
+    "c91e8d3d40a2f23d",
+    "65020c500ffd7372"
    ]
   },
   {
    "sujet": "Procès de Gims le 4 mai 2027",
    "ids": [
+    "5e2eed86476b4397",
     "5f70be66cfc6edeb",
     "8cdee812c79059d9",
     "cd7548d2fb4b66cc",
     "2d126c02277b62a9",
-    "9a22b58dea3e223e",
-    "5e2eed86476b4397"
+    "9a22b58dea3e223e"
    ]
   },
   {
-   "sujet": "Beauvau de la sécurité privée",
+   "sujet": "Cyberattaque contre Woolworths en Australie",
    "ids": [
-    "ff3ba69dea1aac82",
-    "2bd4dbe6038118a3",
-    "d88a57d5a1a99d1b",
-    "b8117f062c18a82e",
-    "0e25761a9fc865ff",
-    "d717824245994b48",
-    "2708556c34dbc099",
-    "8b4264af18b9a643",
-    "59930d1ba702e2d3"
+    "21fc5eae2b3d1a9c",
+    "aa82d46e8c76f4af",
+    "25fa8923b592f207",
+    "6aac6fc88ba69bf3",
+    "598833dbd3b84214"
    ]
   },
   {
@@ -577,8 +564,36 @@
     "ccee91ba84c4a39b",
     "a87793fcea9f6a38",
     "874171bdc1ec12dc",
-    "4991bb11d4d276ae",
-    "29d767ca024e82d6"
+    "29d767ca024e82d6",
+    "4991bb11d4d276ae"
+   ]
+  },
+  {
+   "sujet": "Caméras à Saint-James (Manche)",
+   "ids": [
+    "0aac3a68c70e3ab9",
+    "8db85a321a2011a8"
+   ]
+  },
+  {
+   "sujet": "Caméras de vidéoprotection à Saint-Sever (Calvados)",
+   "ids": [
+    "4933eeeff3343025",
+    "1a477e25cc5a6c7f"
+   ]
+  },
+  {
+   "sujet": "Dix caméras de vidéoprotection à Houlgate",
+   "ids": [
+    "b2f64e0184c9395f",
+    "48f1c8298f201dea"
+   ]
+  },
+  {
+   "sujet": "Sept caméras de vidéoprotection à Livarot",
+   "ids": [
+    "d0563df37bb41260",
+    "d4309b9e10b144bc"
    ]
   },
   {
@@ -590,13 +605,6 @@
    ]
   },
   {
-   "sujet": "Dix caméras de vidéoprotection à Houlgate",
-   "ids": [
-    "b2f64e0184c9395f",
-    "48f1c8298f201dea"
-   ]
-  },
-  {
    "sujet": "Saint-Joseph : projet de vidéoprotection",
    "ids": [
     "4715ce5aa982b9c3",
@@ -604,17 +612,10 @@
    ]
   },
   {
-   "sujet": "Caméras de vidéoprotection à Saint-James (Manche)",
+   "sujet": "Vidéoprotection à Bruz",
    "ids": [
-    "0aac3a68c70e3ab9",
-    "8db85a321a2011a8"
-   ]
-  },
-  {
-   "sujet": "Sept caméras de vidéoprotection à Livarot",
-   "ids": [
-    "d0563df37bb41260",
-    "d4309b9e10b144bc"
+    "35f2f9a30bdb59ec",
+    "65a856a85b441330"
    ]
   },
   {
@@ -622,13 +623,6 @@
    "ids": [
     "21e1accd5ea3c688",
     "54ee7849a942d5b8"
-   ]
-  },
-  {
-   "sujet": "Caméras de vidéoprotection à Saint-Sever (Calvados)",
-   "ids": [
-    "4933eeeff3343025",
-    "1a477e25cc5a6c7f"
    ]
   },
   {
@@ -643,39 +637,9 @@
   {
    "sujet": "Mégatendances et prévisions 2027 de la SIA",
    "ids": [
-    "19b689f4d9b50695",
     "a446d2e47838df96",
+    "19b689f4d9b50695",
     "e741046153142361"
-   ]
-  },
-  {
-   "sujet": "Départ à la retraite de Jim McMullen (COPS Monitoring)",
-   "ids": [
-    "07410743aab5f6ab",
-    "a9ad1d0495cc89bd"
-   ]
-  },
-  {
-   "sujet": "Telangana : vérification des antécédents des agents de sécurité",
-   "ids": [
-    "2d13378ca6e8db93",
-    "5e3408ad5970e70b",
-    "a7bee65a48787e42"
-   ]
-  },
-  {
-   "sujet": "Nigeria : sécurité privée armée et tribunal de l'Oyo",
-   "ids": [
-    "58ae606d57874950",
-    "cdc9443f4e3688cb",
-    "a8a7cbe648ce518a"
-   ]
-  },
-  {
-   "sujet": "Vidéoprotection à Bruz",
-   "ids": [
-    "35f2f9a30bdb59ec",
-    "65a856a85b441330"
    ]
   },
   {
@@ -686,13 +650,6 @@
    ]
   },
   {
-   "sujet": "Agent de sécurité patrouillant dans un collège (Securitas)",
-   "ids": [
-    "a9065c0d6dad8dab",
-    "783c6b6214208ef0"
-   ]
-  },
-  {
    "sujet": "Extinction de la 2G en France",
    "ids": [
     "aeff21e79b0dc56b",
@@ -700,10 +657,34 @@
    ]
   },
   {
-   "sujet": "Security 101 rachète A&B Integrators à Raleigh",
+   "sujet": "Départ à la retraite de Jim McMullen (COPS Monitoring)",
    "ids": [
-    "3be54f4bbab71b2b",
-    "1c96e8e23a3bb2e2"
+    "07410743aab5f6ab",
+    "a9ad1d0495cc89bd"
+   ]
+  },
+  {
+   "sujet": "Agent de sécurité patrouillant dans un collège (Securitas)",
+   "ids": [
+    "a9065c0d6dad8dab",
+    "783c6b6214208ef0"
+   ]
+  },
+  {
+   "sujet": "Offres promotionnelles de Verisure pour les fêtes",
+   "ids": [
+    "e36613c9535f22da",
+    "59a0fac1b956e2ff",
+    "c55ff9c01d73544e",
+    "37f7e79c170ef5e8"
+   ]
+  },
+  {
+   "sujet": "Nigeria : sécurité privée armée et tribunal de l'Oyo",
+   "ids": [
+    "58ae606d57874950",
+    "cdc9443f4e3688cb",
+    "a8a7cbe648ce518a"
    ]
   }
  ]
